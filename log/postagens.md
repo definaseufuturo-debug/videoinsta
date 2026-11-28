@@ -298,3 +298,5 @@
 - 2026-11-28 06:56 | jesusislove | nada vencido (próximos: 12:00 bilhete-lancheira, 19:00 sapatinho)
 - 2026-11-28 11:55 | jil-2026-11-28-bilhete-lancheira | jesusislove | yt FVM0OjZ10lc
 - 2026-11-28 11:55 | cristao | nada na fila (Instagram @e_cosdafe sem vídeo para postar)
+- 2026-11-28 19:00 | cristao-2026-11-28-linguas | cristao | ok 18143105005712926 (run 46193910599: a 1ª chamada deu timeout no shell, mas o workflow terminou com sucesso; não repostei)
+- 2026-11-28 19:00 | jil-2026-11-28-sapatinho | jesusislove | yt v5FvxhLJLDk
