@@ -310,3 +310,4 @@
 - 2026-11-29 14:50 | jil-coletanea-5 | jesusislove-longo | yt 27m2cxdiQDQ | capa ok | obs: 16 histórias (8:24); 13 da semana (23 a 28/11 + por-que) + 3 campeões antigos (a-ultima-vez, o-desenho, primeiros-passos); abre com '18 verões'; 'cinco-minutinhos' ficou de fora (posta às 19:00)
 - 2026-11-29 19:00 | cristao-2026-11-29-batismo | cristao | ok 18288786130292400
 - 2026-11-29 19:00 | jil-2026-11-29-cinco-minutinhos | jesusislove | ERRO yt nao enviado: acao de publicacao no YouTube negada pelo classificador de permissoes (nao tentado de novo); item segue pendente na fila
+- 2026-11-29 19:57 | 2026-11-29-carga-tributaria | agendado | ok 17989814714891861 | yt KN0FMPH4tK4
