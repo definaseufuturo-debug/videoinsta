@@ -1,0 +1,41 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.12,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Batizar bebê, ou só quem já decidiu seguir Jesus? Os cristãos se dividem."
+    },
+    {
+      "id": "c2",
+      "text": "Os dois lados, com o texto na mão. Sem citar igreja nenhuma, só a Bíblia."
+    },
+    {
+      "id": "c3",
+      "text": "Lado SIM. Em Atos dezesseis, o carcereiro é batizado, ele e toda a sua casa. Paulo também batiza a casa de Estéfanas. E Pedro diz: a promessa é para vós e para os vossos filhos."
+    },
+    {
+      "id": "c4",
+      "text": "E Jesus disse: deixai vir a mim os meninos. Para esse lado, a criança também pertence à família da fé."
+    },
+    {
+      "id": "c5",
+      "text": "Lado NÃO. Marcos dezesseis, dezesseis: quem crer e for batizado será salvo. Primeiro crer, depois batizar. O etíope pergunta: o que impede de eu ser batizado? Resposta: se crês de todo o coração."
+    },
+    {
+      "id": "c6",
+      "text": "Esse lado lembra: Jesus manda fazer discípulos e batizá-los, em Mateus vinte e oito. Em Atos dois, foram batizados os que receberam a palavra."
+    },
+    {
+      "id": "c7",
+      "text": "Agora o detalhe. Em Colossenses dois, Paulo liga o batismo à circuncisão, feita no oitavo dia de vida. Para uns, a aliança sempre incluiu os filhos. Para outros, o texto nunca diz que havia bebê naquelas casas."
+    },
+    {
+      "id": "c8",
+      "text": "E você: SIM ou NÃO? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue: todo dia, um debate da fé. Amanhã: depressão é falta de fé?"
+    }
+  ]
+}
