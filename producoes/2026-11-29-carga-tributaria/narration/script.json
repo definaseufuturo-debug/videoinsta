@@ -1,0 +1,22 @@
+{
+  "voice": "pm_alex",
+  "speed": 1.12,
+  "lang": "pt-br",
+  "_comment": "DEBATE (dom): carga tributária do Brasil. Fontes: (1) OCDE/CEPAL/BID/CIAT, 'Estatísticas Tributárias na América Latina e no Caribe 2026' (comunicado de 05/05/2026): Brasil 33,7% do PIB em 2024, maior da região; média ALC 21,7%; diferença OCDE x ALC 12,3 p.p. (2) OCDE, Revenue Statistics 2025 (comunicado de 09/12/2025): média OCDE 34,1% do PIB em 2024; Dinamarca 45,2% (maior); México 18,3% (menor). (3) Tesouro Nacional, Boletim da Carga Tributária Bruta do Governo Geral 2025 (10/04/2026): 32,40% do PIB em 2025, maior da série iniciada em 2010 (Folha PE/O Globo). Metodologias diferentes (OCDE x Tesouro): não comparar entre si. Próximo da fila: taxa das blusinhas.",
+  "say": {},
+  "fish": {
+    "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+    "speed": 1.15,
+    "model": "s2.1-pro-free"
+  },
+  "clips": [
+    {"id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "O Brasil cobra trinta e três vírgula sete por cento do PIB em impostos. A média dos países ricos é trinta e quatro. O Brasil cobra imposto demais?"},
+    {"id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.4, "text": "Carga tributária é o que o governo arrecada em impostos, dividido pelo PIB. No Brasil: trinta e três vírgula sete. A média da América Latina: vinte e um vírgula sete."},
+    {"id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.4, "text": "Quem diz que é demais: são doze pontos a mais que a média da região. E em dois mil e vinte e cinco, pelo Tesouro, foram trinta e dois vírgula quatro por cento, o recorde desde dois mil e dez."},
+    {"id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.4, "text": "Quem diz que não: no clube dos países ricos, a média é trinta e quatro vírgula um. A Dinamarca cobra quarenta e cinco vírgula dois. O México, dezoito vírgula três."},
+    {"id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.4, "text": "O dado que incomoda os dois: o Brasil cobra quase o mesmo que os países ricos. Quem acha pouco, diga quem paga. Quem acha muito, diga o que cortar."},
+    {"id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.45, "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: a taxa das blusinhas protege ou pune? Segue pra não perder."}
+  ],
+  "tailAfterLastClip": 1.8,
+  "keywords": []
+}

@@ -301,3 +301,4 @@
 - 2026-11-28 19:00 | cristao-2026-11-28-linguas | cristao | ok 18143105005712926 (run 46193910599: a 1ª chamada deu timeout no shell, mas o workflow terminou com sucesso; não repostei)
 - 2026-11-28 19:00 | jil-2026-11-28-sapatinho | jesusislove | yt v5FvxhLJLDk
 - 2026-11-28 19:55 | 2026-11-28-salario-minimo | agendado | ok 18289937341292503 | yt 2Kyusf4MEto
+- 2026-11-29 00:25 | produção mindloop | 2026-11-29-carga-tributaria (dom, comércio/energia→DEBATE: carga tributária, 20:00, voz jovem, 49,5 s + CTA) na fila. Fontes: OCDE (2 comunicados) + Tesouro Nacional.

@@ -25,7 +25,7 @@
 - [x] Bets: proibiram (MP 1.394/2026, 25/09): acertaram ou vai piorar? (produzido 25/11)
 - [x] Rede social proibida para menor de 16 anos: certo ou exagero? (Austrália proibiu em dez/2025)
 - [x] Salário mínimo x salário mínimo necessário do DIEESE: dá pra viver? (produzido 28/11; DIEESE out/2026: R$ 7.992,47 = 4,93x o mínimo de R$ 1.621)
-- [ ] O Brasil cobra muito imposto? Carga tributária comparada com o mundo (OCDE, Receita)
+- [x] O Brasil cobra muito imposto? Carga tributária comparada com o mundo (OCDE, Receita) (produzido 29/11)
 - [ ] Taxa das blusinhas: protege a indústria ou pune o pobre? (imposto em compras internacionais)
 - [ ] Motorista de aplicativo devia ter carteira assinada?
 - [ ] Faculdade ainda vale a pena? Salário com e sem diploma (IBGE)
