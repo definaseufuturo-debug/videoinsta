@@ -307,3 +307,4 @@
 - 2026-11-29 06:55 | - | jesusislove | nada vencido agora (pendentes: 12:00 jil-2026-11-29-por-que, 19:00 jil-2026-11-29-cinco-minutinhos; reserva vazia)
 - 2026-11-29 11:56 | (nada na fila) | cristao | nada
 - 2026-11-29 11:56 | jil-2026-11-29-por-que | jesusislove | yt VaECL0-I1Xk
+- 2026-11-29 14:50 | jil-coletanea-5 | jesusislove-longo | yt 27m2cxdiQDQ | capa ok | obs: 16 histórias (8:24); 13 da semana (23 a 28/11 + por-que) + 3 campeões antigos (a-ultima-vez, o-desenho, primeiros-passos); abre com '18 verões'; 'cinco-minutinhos' ficou de fora (posta às 19:00)
