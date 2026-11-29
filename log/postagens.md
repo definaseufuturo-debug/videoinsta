@@ -302,3 +302,4 @@
 - 2026-11-28 19:00 | jil-2026-11-28-sapatinho | jesusislove | yt v5FvxhLJLDk
 - 2026-11-28 19:55 | 2026-11-28-salario-minimo | agendado | ok 18289937341292503 | yt 2Kyusf4MEto
 - 2026-11-29 00:25 | produção mindloop | 2026-11-29-carga-tributaria (dom, comércio/energia→DEBATE: carga tributária, 20:00, voz jovem, 49,5 s + CTA) na fila. Fontes: OCDE (2 comunicados) + Tesouro Nacional.
+- 2026-11-29 02:00 | produção cristao | cristao-2026-11-29-cachorrinho (07:00, A Bíblia que ninguém prega, lousa de giz, voz 4, 64 s + CTA) na fila
