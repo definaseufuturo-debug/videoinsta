@@ -305,3 +305,5 @@
 - 2026-11-29 02:00 | produção cristao | cristao-2026-11-29-cachorrinho (07:00, A Bíblia que ninguém prega, lousa de giz, voz 4, 64 s + CTA) na fila
 - 2026-11-29 06:55 | cristao-2026-11-29-cachorrinho | cristao | ok 18351801775264056
 - 2026-11-29 06:55 | - | jesusislove | nada vencido agora (pendentes: 12:00 jil-2026-11-29-por-que, 19:00 jil-2026-11-29-cinco-minutinhos; reserva vazia)
+- 2026-11-29 11:56 | (nada na fila) | cristao | nada
+- 2026-11-29 11:56 | jil-2026-11-29-por-que | jesusislove | yt VaECL0-I1Xk
