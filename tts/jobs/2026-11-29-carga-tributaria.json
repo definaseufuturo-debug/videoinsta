@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.15,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "O Brasil cobra trinta e três vírgula sete por cento do PIB em impostos. A média dos países ricos é trinta e quatro. O Brasil cobra imposto demais?"
+    },
+    {
+      "id": "c2",
+      "text": "Carga tributária é o que o governo arrecada em impostos, dividido pelo PIB. No Brasil: trinta e três vírgula sete. A média da América Latina: vinte e um vírgula sete."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz que é demais: são doze pontos a mais que a média da região. E em dois mil e vinte e cinco, pelo Tesouro, foram trinta e dois vírgula quatro por cento, o recorde desde dois mil e dez."
+    },
+    {
+      "id": "c4",
+      "text": "Quem diz que não: no clube dos países ricos, a média é trinta e quatro vírgula um. A Dinamarca cobra quarenta e cinco vírgula dois. O México, dezoito vírgula três."
+    },
+    {
+      "id": "c5",
+      "text": "O dado que incomoda os dois: o Brasil cobra quase o mesmo que os países ricos. Quem acha pouco, diga quem paga. Quem acha muito, diga o que cortar."
+    },
+    {
+      "id": "c6",
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: a taxa das blusinhas protege ou pune? Segue pra não perder."
+    }
+  ]
+}
