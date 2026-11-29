@@ -36,7 +36,7 @@
 - [x] Deus quer você rico? (3Jo 2 x 1Tm 6:9-10) — 26/11 ("cristao-2026-11-26-deus-rico", texto cinético SIM x NÃO, voz Fish 4, ~75 s + CTA)
 - [x] Precisa ir à igreja para ser salvo? Crente "desigrejado" (Hb 10:25 x Lc 23:43) — 27/11 ("cristao-2026-11-27-desigrejado", lousa de giz SIM x NÃO, voz Fish 4, 62 s + CTA)
 - [x] Falar em línguas ainda existe hoje? (At 2, 1Co 14 x 1Co 13:8) — 28/11 ('cristao-2026-11-28-linguas', lousa de giz SIM x NÃO, voz Fish 4, 62 s + CTA)
-- [ ] Batismo de criança ou só de adulto? (At 16:33 x Mc 16:16)
+- [x] Batismo de criança ou só de adulto? (At 16:33 x Mc 16:16) — 29/11 ("cristao-2026-11-29-batismo", lousa de giz SIM x NÃO, voz Fish 4, 61 s + CTA)
 - [ ] Depressão é falta de fé? (Elias em 1Rs 19, Sl 42) — com aviso de buscar ajuda
 - [ ] Divórcio: quando a Bíblia permite? (Mt 19:9, 1Co 7:15)
 - [ ] Natal: festa cristã ou pagã? (usar perto de dezembro)
