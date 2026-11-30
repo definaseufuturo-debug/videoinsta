@@ -1,29 +1,29 @@
 {
-  "status": "pronto",
+  "status": "pendente",
   "voice": "c9d3da0bdf61417d929dc67966e4befe",
-  "speed": 1.15,
+  "speed": 1.2,
   "model": "s2.1-pro-free",
   "language": "pt",
   "clips": [
     {
       "id": "c1",
-      "text": "Vinte por cento de imposto sumiram das compras internacionais de até cinquenta dólares. A taxa das blusinhas acabou. Foi acerto ou erro?"
+      "text": "Vinte por cento de imposto sumiram das compras de até cinquenta dólares. A taxa das blusinhas acabou. Foi acerto ou erro?"
     },
     {
       "id": "c2",
-      "text": "O fato: em doze de maio de dois mil e vinte e seis, uma medida provisória zerou o imposto federal nas compras de até cinquenta dólares. Acima disso, continua sessenta por cento. E o i cê eme ésse dos estados segue valendo."
+      "text": "Desde doze de maio, uma medida provisória zerou o imposto federal nessas compras. Acima de cinquenta dólares, continua sessenta por cento. E o i cê eme ésse também segue."
     },
     {
       "id": "c3",
-      "text": "Quem diz que acertou: segundo a éle cê a, setenta por cento desse imposto era pago pelas classes C, D e E. E o emprego no varejo e na indústria cresceu só zero vírgula nove por cento, contra três no país."
+      "text": "Quem diz que acertou: segundo a éle cê a, setenta por cento do imposto era pago pelas classes C, D e E. E o emprego do setor cresceu só zero vírgula nove, contra três no país."
     },
     {
       "id": "c4",
-      "text": "Quem diz que errou: segundo o i dê vê, o produto nacional carrega noventa e dois por cento de impostos, e o importado pequeno, nenhum federal. Para á bit e á biv, oitenta por cento das peças de roupa custam menos de cinquenta dólares."
+      "text": "Quem diz que errou: segundo o i dê vê, o produto nacional paga noventa e dois por cento de impostos, o importado, nenhum federal. Para á bit e á biv, oitenta por cento das peças custam menos de cinquenta dólares."
     },
     {
       "id": "c5",
-      "text": "O dado que incomoda os dois: o imposto não segurou o emprego, mas o fim também não zera a conta, porque o i cê eme ésse continua. Quem defende o fim: como proteger quem produz? Quem defende o imposto: por que o pobre paga mais?"
+      "text": "O dado que incomoda os dois: o imposto não segurou o emprego, e o fim não zera a conta, o i cê eme ésse continua. Defende o fim? Diga como proteger quem produz. Defende o imposto? Diga por que o pobre paga mais."
     },
     {
       "id": "c6",
