@@ -319,3 +319,4 @@
 - 2026-11-30 11:58 | cristao | nada pronto (proximo vazio; próximo: cristao-2026-11-30-depressao-fe às 19:00)
 - 2026-11-30 19:00 | cristao-2026-11-30-depressao-fe | cristao | ALERTA: API respondeu ok 18133353385830127 mas usuario=mindloop_u (esperado e_cosdafe). Post provavelmente foi ao @mindloop_u; token IG_TOKEN_CRISTAO parece ser do mindloop. Nao repostado; marcado como postado na fila cristao. Conferir segredo e apagar o post no @mindloop_u se for o caso.
 - 2026-11-30 19:00 | jil-2026-11-30-a-casa-fica-grande | jesusislove | yt scGbFekVSM0
+- 2026-11-30 19:10 | 2026-11-30-taxa-blusinhas | agendado | ok 18213063814371962 | yt tyLsMZPykxE
