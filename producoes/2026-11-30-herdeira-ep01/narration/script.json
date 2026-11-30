@@ -1,0 +1,16 @@
+{
+  "voice": "pf_dora",
+  "speed": 1.12,
+  "lang": "pt-br",
+  "_comment": "A Herdeira Desconhecida, episódio 1 (ficção; personagens e empresas inventados). Narração em 1ª pessoa, voz jovem.",
+  "fish": {"voice": "b1cab1f57b8d41aeb225d7d8bafc0806", "speed": 1.12, "model": "s2.1-pro-free"},
+  "clips": [
+    {"id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Um advogado me ligou numa terça e disse: você herdou quarenta por cento de um grupo de empresas. E a família inteira pediu que você não apareça."},
+    {"id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.4, "text": "Meu nome é Ana Clara. Tenho vinte e quatro anos, trabalho num café em Curitiba, e nunca tinha ouvido falar dos Vasconcelos."},
+    {"id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.4, "text": "Três dias depois, eu estava num escritório de vidro, de frente pra Odete. Ela não me cumprimentou. Olhou pro meu sapato e disse: sua mãe também pedia desculpa desse jeito."},
+    {"id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.4, "text": "Minha mãe morreu quando eu tinha três anos. Disseram que foi acidente. Ninguém da família foi ao enterro."},
+    {"id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.4, "text": "Então por que a assinatura do testamento do meu avô não bate com a dela? Quem falsificou o meu nome? Comenta A se foi a Odete. Comenta B se foi o Heitor."}
+  ],
+  "tailAfterLastClip": 1.8,
+  "keywords": []
+}
