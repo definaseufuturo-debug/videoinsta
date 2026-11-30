@@ -57,7 +57,7 @@
 - [x] Jesus amaldiçoou uma figueira que não tinha fruto (Mc 11:12-14) — 26/11 ("cristao-2026-11-26-figueira", texto cinético, voz Fish 4, 75 s + CTA)
 - [x] O voto de Jefté e a filha dele (Jz 11:30-40) — 27/11 ("cristao-2026-11-27-jefte", lousa de giz, voz Fish 4, 67 s + CTA)
 - [x] Jesus chamou uma mulher de "cachorrinho"? (Mt 15:21-28) — 29/11 ("cristao-2026-11-29-cachorrinho", lousa de giz, voz Fish 4, 64 s + CTA)
-- [ ] Deus endureceu o coração do faraó: e a liberdade dele? (Êx 9:12)
+- [x] Deus endureceu o coração do faraó: e a liberdade dele? (Êx 9:12) — 30/11 ("cristao-2026-11-30-farao-coracao", lousa de giz, voz Fish 4, 69 s + CTA)
 - [ ] O pecado que não tem perdão (Mt 12:31-32)
 - [ ] Judas foi para o céu ou para o inferno? (Mt 26:24, At 1:25)
 - [ ] Jesus virou a mesa no templo: cristão pode ficar irado? (Jo 2:13-17, Ef 4:26)
