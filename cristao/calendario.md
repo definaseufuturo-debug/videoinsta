@@ -37,7 +37,7 @@
 - [x] Precisa ir à igreja para ser salvo? Crente "desigrejado" (Hb 10:25 x Lc 23:43) — 27/11 ("cristao-2026-11-27-desigrejado", lousa de giz SIM x NÃO, voz Fish 4, 62 s + CTA)
 - [x] Falar em línguas ainda existe hoje? (At 2, 1Co 14 x 1Co 13:8) — 28/11 ('cristao-2026-11-28-linguas', lousa de giz SIM x NÃO, voz Fish 4, 62 s + CTA)
 - [x] Batismo de criança ou só de adulto? (At 16:33 x Mc 16:16) — 29/11 ("cristao-2026-11-29-batismo", lousa de giz SIM x NÃO, voz Fish 4, 61 s + CTA)
-- [ ] Depressão é falta de fé? (Elias em 1Rs 19, Sl 42) — com aviso de buscar ajuda
+- [x] Depressão é falta de fé? (Elias em 1Rs 19, Sl 42) — 30/11 ("cristao-2026-11-30-depressao-fe", lousa de giz SIM x NÃO, voz Fish 4, 64 s + CTA, com aviso e CVV 188)
 - [ ] Divórcio: quando a Bíblia permite? (Mt 19:9, 1Co 7:15)
 - [ ] Natal: festa cristã ou pagã? (usar perto de dezembro)
 - [ ] Sábado ou domingo: qual é o dia do Senhor? (Êx 20:8 x At 20:7)

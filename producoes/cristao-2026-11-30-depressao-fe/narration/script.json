@@ -1,0 +1,72 @@
+{
+  "voice": "pm_alex",
+  "speed": 1.1,
+  "lang": "pt-br",
+  "_comment": "Debate da fé (19:00): Depressão é falta de fé? Fp 4:6 e Mt 6:34 (leitura SIM: não andeis ansiosos); Sl 42:5 (ARC: 'Por que estás abatida, ó minha alma?... Espera em Deus'); 1Rs 18 (fogo do céu no Carmelo) e 1Rs 19:1-8 (Elias foge de Jezabel, senta sob um zimbro, 'Já basta, ó Senhor'; o anjo toca nele, dá pão e água, ele dorme, duas vezes); Cl 4:14 ('Lucas, o médico amado'). 2ª fonte: comentários bíblicos sobre 1Rs 19 (cuidado do corpo antes da palavra) e CVV (188, gratuito, 24 h) para apoio. Aviso: buscar ajuda médica não é falta de fé. Sem nome de pessoa/igreja, sem detalhar autoagressão.",
+  "say": {},
+  "fish": {
+    "voice": "a0a26a57cac94ea4918f05a2393b4259",
+    "speed": 1.12,
+    "model": "s2.1-pro-free"
+  },
+  "clips": [
+    {
+      "id": "c1",
+      "scene": 1,
+      "minStart": 0.3,
+      "gapAfterPrev": 0,
+      "text": "Depressão é falta de fé? Muitos cristãos já ouviram que sim. E muita gente sofre calada por causa disso."
+    },
+    {
+      "id": "c2",
+      "scene": 2,
+      "minStart": 0,
+      "gapAfterPrev": 0.7,
+      "text": "Lado sim: quem diz sim cita Filipenses quatro, seis: não andeis ansiosos por coisa alguma. E conclui que quem confia em Deus não se abate."
+    },
+    {
+      "id": "c3",
+      "scene": 3,
+      "minStart": 0,
+      "gapAfterPrev": 0.7,
+      "text": "Lado não: o Salmo quarenta e dois, cinco, pergunta: por que estás abatida, ó minha alma? E responde: espera em Deus. Um homem de fé falando com a própria tristeza, sem fingir que ela não existe."
+    },
+    {
+      "id": "c4",
+      "scene": 4,
+      "minStart": 0,
+      "gapAfterPrev": 0.7,
+      "text": "Agora olha o Elias. Primeiro Reis dezoito: fogo do céu, o maior milagre da vida dele. No capítulo seguinte, ele foge, senta debaixo de uma árvore e diz: já basta, Senhor."
+    },
+    {
+      "id": "c5",
+      "scene": 5,
+      "minStart": 0,
+      "gapAfterPrev": 0.7,
+      "text": "E repara na resposta de Deus. Sem sermão. Sem cobrar mais fé. Um anjo traz pão e água, e Elias dorme. Duas vezes. Primeiro o cuidado com o corpo, depois a conversa."
+    },
+    {
+      "id": "c6",
+      "scene": 6,
+      "minStart": 0,
+      "gapAfterPrev": 0.8,
+      "text": "O detalhe: Paulo chama Lucas de o médico amado, em Colossenses quatro, catorze. Procurar ajuda médica ou um psicólogo não é falta de fé."
+    },
+    {
+      "id": "c7",
+      "scene": 7,
+      "minStart": 0,
+      "gapAfterPrev": 0.8,
+      "text": "Se você está nesse lugar, fale com um médico ou psicólogo e com alguém de confiança. No Brasil, o CVV atende de graça, a qualquer hora, no cento e oitenta e oito."
+    },
+    {
+      "id": "c8",
+      "scene": 8,
+      "minStart": 0,
+      "gapAfterPrev": 0.8,
+      "text": "E você: sim ou não? Comenta com a sua resposta e o versículo. Marca quem precisa ouvir isso com cuidado. E segue a arroba e cosdafe: todo dia um debate da fé."
+    }
+  ],
+  "tailAfterLastClip": 2.2,
+  "keywords": []
+}
