@@ -1,0 +1,29 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.12,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Um advogado me ligou numa terça e disse: você herdou quarenta por cento de um grupo de empresas. E a família inteira pediu que você não apareça."
+    },
+    {
+      "id": "c2",
+      "text": "Meu nome é Ana Clara. Tenho vinte e quatro anos, trabalho num café em Curitiba, e nunca tinha ouvido falar dos Vasconcelos."
+    },
+    {
+      "id": "c3",
+      "text": "Três dias depois, eu estava num escritório de vidro, de frente pra Odete. Ela não me cumprimentou. Olhou pro meu sapato e disse: sua mãe também pedia desculpa desse jeito."
+    },
+    {
+      "id": "c4",
+      "text": "Minha mãe morreu quando eu tinha três anos. Disseram que foi acidente. Ninguém da família foi ao enterro."
+    },
+    {
+      "id": "c5",
+      "text": "Então por que a assinatura do testamento do meu avô não bate com a dela? Quem falsificou o meu nome? Comenta A se foi a Odete. Comenta B se foi o Heitor."
+    }
+  ]
+}
