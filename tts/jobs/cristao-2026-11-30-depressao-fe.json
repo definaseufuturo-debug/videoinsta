@@ -1,0 +1,41 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.12,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Depressão é falta de fé? Muitos cristãos já ouviram que sim. E muita gente sofre calada por causa disso."
+    },
+    {
+      "id": "c2",
+      "text": "Lado sim: quem diz sim cita Filipenses quatro, seis: não andeis ansiosos por coisa alguma. E conclui que quem confia em Deus não se abate."
+    },
+    {
+      "id": "c3",
+      "text": "Lado não: o Salmo quarenta e dois, cinco, pergunta: por que estás abatida, ó minha alma? E responde: espera em Deus. Um homem de fé falando com a própria tristeza, sem fingir que ela não existe."
+    },
+    {
+      "id": "c4",
+      "text": "Agora olha o Elias. Primeiro Reis dezoito: fogo do céu, o maior milagre da vida dele. No capítulo seguinte, ele foge, senta debaixo de uma árvore e diz: já basta, Senhor."
+    },
+    {
+      "id": "c5",
+      "text": "E repara na resposta de Deus. Sem sermão. Sem cobrar mais fé. Um anjo traz pão e água, e Elias dorme. Duas vezes. Primeiro o cuidado com o corpo, depois a conversa."
+    },
+    {
+      "id": "c6",
+      "text": "O detalhe: Paulo chama Lucas de o médico amado, em Colossenses quatro, catorze. Procurar ajuda médica ou um psicólogo não é falta de fé."
+    },
+    {
+      "id": "c7",
+      "text": "Se você está nesse lugar, fale com um médico ou psicólogo e com alguém de confiança. No Brasil, o CVV atende de graça, a qualquer hora, no cento e oitenta e oito."
+    },
+    {
+      "id": "c8",
+      "text": "E você: sim ou não? Comenta com a sua resposta e o versículo. Marca quem precisa ouvir isso com cuidado. E segue a arroba e cosdafe: todo dia um debate da fé."
+    }
+  ]
+}
