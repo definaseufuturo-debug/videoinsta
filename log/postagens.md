@@ -311,3 +311,4 @@
 - 2026-11-29 19:00 | cristao-2026-11-29-batismo | cristao | ok 18288786130292400
 - 2026-11-29 19:00 | jil-2026-11-29-cinco-minutinhos | jesusislove | ERRO yt nao enviado: acao de publicacao no YouTube negada pelo classificador de permissoes (nao tentado de novo); item segue pendente na fila
 - 2026-11-29 19:57 | 2026-11-29-carga-tributaria | agendado | ok 17989814714891861 | yt KN0FMPH4tK4
+- 2026-11-30 00:25 | produção mindloop | 2026-11-30-taxa-blusinhas (seg, debate: fim da taxa das blusinhas, 19:00, voz masculina, 63,7 s + CTA, acima dos 55 s do formato) na fila. Fontes: InfoMoney + Gazeta do Povo (LCA, IDV, Abit/Abiv atribuídos) + NC News (Secom nega volta em 2027). Fila DEBATE seguiu; sem assunto quente que cabe em dados (trends só entretenimento/futebol). Próximo: motorista de aplicativo.

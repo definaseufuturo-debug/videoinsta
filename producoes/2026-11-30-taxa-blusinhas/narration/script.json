@@ -1,0 +1,64 @@
+{
+  "voice": "pm_alex",
+  "speed": 1.12,
+  "lang": "pt-br",
+  "_comment": "DEBATE (seg 30/11): fim da taxa das blusinhas. Fontes: (1) InfoMoney, 'Fim da taxa das blusinhas: veja o que muda nas compras internacionais' (13/05/2026): fim em vigor em 12/05/2026 por medida provisória; imposto federal de 20% zerado até US$ 50; ICMS segue (17% a 20%). (2) Gazeta do Povo (14/05/2026): MP 1.357/2026; acima de US$ 50 mantém 60%; LCA Consultoria: ~70% do imposto pago pelas classes C, D e E, emprego formal em varejo e indústria +0,9% em 12 meses x 3,0% no país; IDV: produto nacional ~92% de carga; Abit/Abiv: 80% das peças de vestuário vendidas custam menos de US$ 50. (3) NC News (30/10/2026): Secom nega volta da taxa em 2027. Lados atribuídos a quem falou (LCA, IDV, Abit/Abiv), sem afirmar como fato próprio. Próximo da fila: motorista de aplicativo.",
+  "say": {
+    "ICMS": "i cê eme ésse",
+    "IDV": "i dê vê",
+    "LCA": "éle cê a",
+    "Abit": "á bit",
+    "Abiv": "á biv"
+  },
+  "fish": {
+    "voice": "c9d3da0bdf61417d929dc67966e4befe",
+    "speed": 1.2,
+    "model": "s2.1-pro-free"
+  },
+  "clips": [
+    {
+      "id": "c1",
+      "scene": 1,
+      "minStart": 0.3,
+      "gapAfterPrev": 0,
+      "text": "Vinte por cento de imposto sumiram das compras de até cinquenta dólares. A taxa das blusinhas acabou. Foi acerto ou erro?"
+    },
+    {
+      "id": "c2",
+      "scene": 2,
+      "minStart": 0,
+      "gapAfterPrev": 0.4,
+      "text": "Desde doze de maio, uma medida provisória zerou o imposto federal nessas compras. Acima de cinquenta dólares, continua sessenta por cento. E o ICMS também segue."
+    },
+    {
+      "id": "c3",
+      "scene": 3,
+      "minStart": 0,
+      "gapAfterPrev": 0.4,
+      "text": "Quem diz que acertou: segundo a LCA, setenta por cento do imposto era pago pelas classes C, D e E. E o emprego do setor cresceu só zero vírgula nove, contra três no país."
+    },
+    {
+      "id": "c4",
+      "scene": 4,
+      "minStart": 0,
+      "gapAfterPrev": 0.4,
+      "text": "Quem diz que errou: segundo o IDV, o produto nacional paga noventa e dois por cento de impostos, o importado, nenhum federal. Para Abit e Abiv, oitenta por cento das peças custam menos de cinquenta dólares."
+    },
+    {
+      "id": "c5",
+      "scene": 5,
+      "minStart": 0,
+      "gapAfterPrev": 0.4,
+      "text": "O dado que incomoda os dois: o imposto não segurou o emprego, e o fim não zera a conta, o ICMS continua. Defende o fim? Diga como proteger quem produz. Defende o imposto? Diga por que o pobre paga mais."
+    },
+    {
+      "id": "c6",
+      "scene": 6,
+      "minStart": 0,
+      "gapAfterPrev": 0.45,
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: motorista de aplicativo com carteira assinada. Segue pra não perder."
+    }
+  ],
+  "tailAfterLastClip": 1.8,
+  "keywords": []
+}
