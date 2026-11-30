@@ -315,3 +315,5 @@
 - 2026-11-30 | produção do dia: IG 07:00 farao-coracao, IG 19:00 depressao-fe, YT 12:00 mesa-cheia, YT 19:00 a-casa-fica-grande (enfileirados; obs.: jil-2026-11-29-cinco-minutinhos ainda aparecia pendente na fila)
 - 2026-11-30 06:58 | cristao-2026-11-30-farao-coracao | cristao | ok 18191302729419339
 - 2026-11-30 06:58 | jil-2026-11-29-cinco-minutinhos | jesusislove | yt uUjviSrHq_U
+- 2026-11-30 11:58 | jil-2026-11-30-mesa-cheia | jesusislove | yt LXoPT5_EvjM
+- 2026-11-30 11:58 | cristao | nada pronto (proximo vazio; próximo: cristao-2026-11-30-depressao-fe às 19:00)
