@@ -313,3 +313,5 @@
 - 2026-11-29 19:57 | 2026-11-29-carga-tributaria | agendado | ok 17989814714891861 | yt KN0FMPH4tK4
 - 2026-11-30 00:25 | produção mindloop | 2026-11-30-taxa-blusinhas (seg, debate: fim da taxa das blusinhas, 19:00, voz masculina, 63,7 s + CTA, acima dos 55 s do formato) na fila. Fontes: InfoMoney + Gazeta do Povo (LCA, IDV, Abit/Abiv atribuídos) + NC News (Secom nega volta em 2027). Fila DEBATE seguiu; sem assunto quente que cabe em dados (trends só entretenimento/futebol). Próximo: motorista de aplicativo.
 - 2026-11-30 | produção do dia: IG 07:00 farao-coracao, IG 19:00 depressao-fe, YT 12:00 mesa-cheia, YT 19:00 a-casa-fica-grande (enfileirados; obs.: jil-2026-11-29-cinco-minutinhos ainda aparecia pendente na fila)
+- 2026-11-30 06:58 | cristao-2026-11-30-farao-coracao | cristao | ok 18191302729419339
+- 2026-11-30 06:58 | jil-2026-11-29-cinco-minutinhos | jesusislove | yt uUjviSrHq_U
