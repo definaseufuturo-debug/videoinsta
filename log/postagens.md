@@ -326,3 +326,4 @@
 - 2026-12-01 06:56 | jesusislove | nada agora (proximo vazio; 12:00 solta-a-mao e 19:00 receita-da-vo ainda não venceram)
 - 2026-12-01 11:55 | jil-2026-12-01-solta-a-mao | jesusislove | yt k166q-LZy9o
 - 2026-12-01 11:55 | nada na fila cristao (Instagram)
+- 2026-12-01 18:52 | 2026-12-01-motorista-app | agendado | ok 18582852991078459 | yt CAN3iVWibsw
