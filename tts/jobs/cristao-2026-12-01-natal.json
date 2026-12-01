@@ -1,0 +1,41 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.12,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Natal: festa cristã ou festa pagã? Muita gente discute isso todo mês de dezembro."
+    },
+    {
+      "id": "c2",
+      "text": "Primeiro, o fato: a Bíblia não diz a data do nascimento de Jesus. Lucas dois, oito, fala de pastores no campo, de noite, cuidando dos rebanhos. E ninguém sabe o dia."
+    },
+    {
+      "id": "c3",
+      "text": "O vinte e cinco de dezembro aparece em Roma no século quarto, como o dia do nascimento de Jesus. E nessa mesma data, os romanos já tinham a festa do Sol Invicto."
+    },
+    {
+      "id": "c4",
+      "text": "Lado um: é pagã. A data foi colocada em cima de uma festa romana, e a Bíblia nunca mandou comemorar o aniversário de Jesus. Para quem pensa assim, o melhor é evitar."
+    },
+    {
+      "id": "c5",
+      "text": "Lado dois: é cristã. O que importa é o que se celebra: Lucas dois, onze, o Salvador que nasceu. E Paulo, em Romanos catorze, cinco e seis, diz que quem guarda um dia, para o Senhor o guarda."
+    },
+    {
+      "id": "c6",
+      "text": "Tem ainda uma terceira explicação: alguns historiadores defendem que antigos cristãos calcularam a concepção de Jesus em vinte e cinco de março e somaram nove meses. A data pode ter vindo de uma conta, e não de uma festa pagã."
+    },
+    {
+      "id": "c7",
+      "text": "O detalhe: Colossenses dois, dezesseis, diz que ninguém deve julgar você por causa de dia de festa. O texto não define a data do Natal, mas pede cuidado com o julgamento."
+    },
+    {
+      "id": "c8",
+      "text": "E você: Natal é festa cristã ou festa pagã? Comenta com a sua resposta e o versículo. Marca quem vai discordar. E segue a arroba e cosdafe: todo dia um debate da fé."
+    }
+  ]
+}
