@@ -1,0 +1,72 @@
+{
+  "voice": "pm_alex",
+  "speed": 1.1,
+  "lang": "pt-br",
+  "_comment": "A Bíblia que ninguém prega (07:00): o pecado sem perdão. Mt 12:31-32 (ARC: 'toda a sorte de pecado e blasfêmia será perdoada aos homens; mas a blasfêmia contra o Espírito não será perdoada... nem neste século nem no vindouro'; 'palavra contra o Filho do homem' será perdoada); contexto Mt 12:22-30 (cura do endemoninhado cego e mudo; fariseus: 'este não expulsa os demônios senão por Belzebu, príncipe dos demônios'); Mc 3:28-30 (v.30 'porque diziam: Está possuído de um espírito imundo'); Lc 12:10; Jo 21:15-19 (Pedro restaurado após negar 3x, Lc 22:54-62). 2ª fonte: comentários e dicionários bíblicos (atribuir a obra do Espírito ao maligno; leitura de rejeição final/impenitência). Duas leituras: pecado daquele momento x rejeição final. Sem nome de pessoa/igreja.",
+  "say": {},
+  "fish": {
+    "voice": "a0a26a57cac94ea4918f05a2393b4259",
+    "speed": 1.12,
+    "model": "s2.1-pro-free"
+  },
+  "clips": [
+    {
+      "id": "c1",
+      "scene": 1,
+      "minStart": 0.3,
+      "gapAfterPrev": 0,
+      "text": "Existe um pecado que Jesus disse que não tem perdão. Será que você já cometeu?"
+    },
+    {
+      "id": "c2",
+      "scene": 2,
+      "minStart": 0,
+      "gapAfterPrev": 0.7,
+      "text": "Mateus doze, trinta e um. Jesus diz: todo pecado e blasfêmia será perdoado aos homens, mas a blasfêmia contra o Espírito não será perdoada. Nem neste século, nem no vindouro."
+    },
+    {
+      "id": "c3",
+      "scene": 3,
+      "minStart": 0,
+      "gapAfterPrev": 0.7,
+      "text": "Calma, olha o contexto. Jesus tinha acabado de curar um homem possuído por demônios. E os fariseus disseram: ele só expulsa demônios com a ajuda do príncipe dos demônios."
+    },
+    {
+      "id": "c4",
+      "scene": 4,
+      "minStart": 0,
+      "gapAfterPrev": 0.7,
+      "text": "Marcos três, trinta, explica o motivo: eles diziam que Jesus estava possuído por um espírito imundo. Eles viram a obra de Deus e chamaram de obra do diabo."
+    },
+    {
+      "id": "c5",
+      "scene": 5,
+      "minStart": 0,
+      "gapAfterPrev": 0.7,
+      "text": "Lado um: é um pecado daquele momento, de quem vê o poder de Deus bem de perto e chama de maligno. Para muitos leitores, quem tem medo de ter cometido esse pecado mostra que ainda se importa com Deus."
+    },
+    {
+      "id": "c6",
+      "scene": 6,
+      "minStart": 0,
+      "gapAfterPrev": 0.8,
+      "text": "Lado dois: é a rejeição final. Quem recusa o Espírito até o fim fecha a única porta do perdão. Não é Deus que não quer perdoar, é a pessoa que fecha a porta."
+    },
+    {
+      "id": "c7",
+      "scene": 7,
+      "minStart": 0,
+      "gapAfterPrev": 0.8,
+      "text": "Agora o detalhe. No mesmo trecho, Jesus diz que uma palavra contra o Filho do Homem pode ser perdoada. Pedro negou Jesus três vezes e foi restaurado, em João vinte e um."
+    },
+    {
+      "id": "c8",
+      "scene": 8,
+      "minStart": 0,
+      "gapAfterPrev": 0.8,
+      "text": "E você: pecado sem perdão é um momento ou uma rejeição final? Comenta com a sua resposta e o versículo. Marca quem vai discordar. E segue a arroba e cosdafe: todo dia a Bíblia que ninguém prega."
+    }
+  ],
+  "tailAfterLastClip": 2.2,
+  "keywords": []
+}

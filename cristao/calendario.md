@@ -58,7 +58,7 @@
 - [x] O voto de Jefté e a filha dele (Jz 11:30-40) — 27/11 ("cristao-2026-11-27-jefte", lousa de giz, voz Fish 4, 67 s + CTA)
 - [x] Jesus chamou uma mulher de "cachorrinho"? (Mt 15:21-28) — 29/11 ("cristao-2026-11-29-cachorrinho", lousa de giz, voz Fish 4, 64 s + CTA)
 - [x] Deus endureceu o coração do faraó: e a liberdade dele? (Êx 9:12) — 30/11 ("cristao-2026-11-30-farao-coracao", lousa de giz, voz Fish 4, 69 s + CTA)
-- [ ] O pecado que não tem perdão (Mt 12:31-32)
+- [x] O pecado que não tem perdão (Mt 12:31-32) — 01/12 ("cristao-2026-12-01-pecado-sem-perdao", lousa de giz, voz Fish 4, 66 s + CTA)
 - [ ] Judas foi para o céu ou para o inferno? (Mt 26:24, At 1:25)
 - [ ] Jesus virou a mesa no templo: cristão pode ficar irado? (Jo 2:13-17, Ef 4:26)
 - [ ] "Não julgueis": cristão não pode julgar ninguém? (Mt 7:1 x Jo 7:24)
