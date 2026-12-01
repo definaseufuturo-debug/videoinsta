@@ -1,0 +1,26 @@
+{
+  "voice": "pf_dora",
+  "speed": 1.12,
+  "lang": "pt-br",
+  "_comment": "DEBATE (ter 01/12): motorista de aplicativo com carteira assinada. Fontes: (1) IBGE, PNAD Continua 'Trabalho por plataformas digitais 2025' (divulgada 04/09/2026), via Diario de Pernambuco/Estadao Conteudo e Diario do Transporte: 905 mil motoristas de carro em apps (+9,8% em 1 ano), renda mensal media R$ 2.873, 45,9 h/sem (vs 40,4), R$ 14,40/h (vs R$ 16,00, ~10% menor), 25,5% contribuem p/ previdencia, 33,4% por falta de outra opcao (dados do 3o tri/2025, estatistica experimental). (2) Gazeta do Povo (05/11/2025): Datafolha 30/10/2025 seis em dez motoristas de Uber nao querem carteira; estudo Ecoa/Amobitec (jul/2025, encomendado pelo setor) CLT +40% de custo e ate -25% de vagas; PGR a favor da autonomia; governo defende CLT; MPT fala em subordinacao algoritmica. STF: Tema 1.291 (RE 1.446.336 e RCL 64.018) suspenso, sem tese e sem data (Telesintese 27/08/2026; Barbieri Advogados, out/2026); OIT Convencao 193 aprovada 12/06/2026 (Conjur). Lados atribuidos a quem falou. Proximo da fila: faculdade ainda vale a pena.",
+  "say": {
+    "IBGE": "i bê gê é",
+    "STF": "ésse tê éfe",
+    "Datafolha": "data fólha"
+  },
+  "fish": {
+    "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+    "speed": 1.2,
+    "model": "s2.1-pro-free"
+  },
+  "clips": [
+    {"id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Novecentos e cinco mil brasileiros dirigem por aplicativo, como autônomos. Eles deviam ter carteira assinada?"},
+    {"id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.4, "text": "O IBGE contou em dois mil e vinte e cinco: quase quarenta e seis horas por semana, e dois mil oitocentos e setenta e três reais por mês. E o STF ainda não decidiu. O julgamento está suspenso."},
+    {"id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.4, "text": "Quem defende a carteira diz: eles ganham catorze reais e quarenta por hora, dez por cento menos que os outros. E só um em cada quatro contribui para a previdência."},
+    {"id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.4, "text": "Quem defende o autônomo cita o Datafolha: seis em cada dez motoristas não querem carteira. E um estudo do setor diz que a CLT cortaria até um quarto das vagas."},
+    {"id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.4, "text": "O dado que incomoda os dois: um terço está no aplicativo por falta de outra opção. Quem defende a carteira, diga como manter as vagas. Quem defende o autônomo, diga quem protege esse motorista."},
+    {"id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.45, "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: faculdade ainda vale a pena? Segue pra não perder."}
+  ],
+  "tailAfterLastClip": 1.8,
+  "keywords": []
+}

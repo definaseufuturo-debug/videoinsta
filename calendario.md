@@ -27,7 +27,7 @@
 - [x] Salário mínimo x salário mínimo necessário do DIEESE: dá pra viver? (produzido 28/11; DIEESE out/2026: R$ 7.992,47 = 4,93x o mínimo de R$ 1.621)
 - [x] O Brasil cobra muito imposto? Carga tributária comparada com o mundo (OCDE, Receita) (produzido 29/11)
 - [x] Taxa das blusinhas: o fim do imposto foi acerto ou erro? (produzido 30/11; zerada em 12/05/2026, MP 1.357/2026)
-- [ ] Motorista de aplicativo devia ter carteira assinada?
+- [x] Motorista de aplicativo devia ter carteira assinada? (produzido 01/12; IBGE PNAD plataformas 2025 + STF Tema 1.291 suspenso)
 - [ ] Faculdade ainda vale a pena? Salário com e sem diploma (IBGE)
 - [ ] Alugar ou comprar casa: a conta que ninguém faz
 - [ ] Horário de verão devia voltar? (economia de energia x rotina)
