@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Novecentos e cinco mil brasileiros dirigem por aplicativo, como autônomos. Eles deviam ter carteira assinada?"
+    },
+    {
+      "id": "c2",
+      "text": "O i bê gê é contou em dois mil e vinte e cinco: quase quarenta e seis horas por semana, e dois mil oitocentos e setenta e três reais por mês. E o ésse tê éfe ainda não decidiu. O julgamento está suspenso."
+    },
+    {
+      "id": "c3",
+      "text": "Quem defende a carteira diz: eles ganham catorze reais e quarenta por hora, dez por cento menos que os outros. E só um em cada quatro contribui para a previdência."
+    },
+    {
+      "id": "c4",
+      "text": "Quem defende o autônomo cita o data fólha: seis em cada dez motoristas não querem carteira. E um estudo do setor diz que a CLT cortaria até um quarto das vagas."
+    },
+    {
+      "id": "c5",
+      "text": "O dado que incomoda os dois: um terço está no aplicativo por falta de outra opção. Quem defende a carteira, diga como manter as vagas. Quem defende o autônomo, diga quem protege esse motorista."
+    },
+    {
+      "id": "c6",
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: faculdade ainda vale a pena? Segue pra não perder."
+    }
+  ]
+}
