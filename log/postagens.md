@@ -324,3 +324,5 @@
 - 2026-12-01 02:00 | produção cristã | cristao-2026-12-01-pecado-sem-perdao (IG 07:00, Bíblia que ninguém prega, Mt 12:31-32, 66 s) e cristao-2026-12-01-natal (IG 19:00, Debate da fé, Natal cristão ou pagão, 68 s) na fila; jil-2026-12-01-solta-a-mao (YT 12:00) e jil-2026-12-01-receita-da-vo (YT 19:00) na fila jesusislove. Seguido o CLAUDE.md atual (modo debate no IG, bonequinhos de palito no YT) em vez do pôster escuro do prompt agendado. Pendência anterior: token IG_TOKEN_CRISTAO posta no @mindloop_u (ver 30/11 19:00).
 - 2026-12-01 06:55 | cristao-2026-12-01-pecado-sem-perdao | cristao | ok 18150329356576285 (usuario e_cosdafe confirmado)
 - 2026-12-01 06:56 | jesusislove | nada agora (proximo vazio; 12:00 solta-a-mao e 19:00 receita-da-vo ainda não venceram)
+- 2026-12-01 11:55 | jil-2026-12-01-solta-a-mao | jesusislove | yt k166q-LZy9o
+- 2026-12-01 11:55 | nada na fila cristao (Instagram)
