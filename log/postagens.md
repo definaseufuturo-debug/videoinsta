@@ -327,3 +327,5 @@
 - 2026-12-01 11:55 | jil-2026-12-01-solta-a-mao | jesusislove | yt k166q-LZy9o
 - 2026-12-01 11:55 | nada na fila cristao (Instagram)
 - 2026-12-01 18:52 | 2026-12-01-motorista-app | agendado | ok 18582852991078459 | yt CAN3iVWibsw
+- 2026-12-01 22:03 | cristao-2026-12-01-natal | cristao | ok 18425170801152114 (workflow postou; resultado perdido por conflito no push, corrigido na mão)
+- 2026-12-01 22:03 | jil-2026-12-01-receita-da-vo | jesusislove | yt AZOIv1dPY_s
