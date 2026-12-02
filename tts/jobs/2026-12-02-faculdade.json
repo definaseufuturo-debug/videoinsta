@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Quem tem diploma ganha cento e sessenta e três por cento a mais. Então a faculdade ainda vale a pena?"
+    },
+    {
+      "id": "c2",
+      "text": "O i bê gê é mediu em dois mil e vinte e cinco: quem se formou ganha seis mil novecentos e quarenta e sete reais por mês. Quem parou no ensino médio, dois mil seiscentos e quarenta."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz que vale cita a o cê dê é: no Brasil, o diploma rende cento e quarenta e oito por cento a mais. Nos países ricos, a média é cinquenta e quatro."
+    },
+    {
+      "id": "c4",
+      "text": "Quem diz que não vale responde: a renda de quem se formou está treze por cento abaixo do recorde de dois mil e catorze. E um em cada quatro larga o curso no primeiro ano."
+    },
+    {
+      "id": "c5",
+      "text": "O dado que incomoda os dois: o diploma ainda paga mais de duas vezes e meia, mas esse bônus encolheu. Era cento e noventa por cento em dois mil e catorze."
+    },
+    {
+      "id": "c6",
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: alugar ou comprar casa. Segue pra não perder."
+    }
+  ]
+}
