@@ -329,3 +329,4 @@
 - 2026-12-01 18:52 | 2026-12-01-motorista-app | agendado | ok 18582852991078459 | yt CAN3iVWibsw
 - 2026-12-01 22:03 | cristao-2026-12-01-natal | cristao | ok 18425170801152114 (workflow postou; resultado perdido por conflito no push, corrigido na mão)
 - 2026-12-01 22:03 | jil-2026-12-01-receita-da-vo | jesusislove | yt AZOIv1dPY_s
+- 2026-12-02 00:35 | produção mindloop | 2026-12-02-faculdade (qua, debate: faculdade ainda vale a pena, 19:00, voz masculina, 50 s + CTA = 55 s) na fila. Fontes: IBGE PNAD Contínua (08/05/2026, via Folhapress/Jornal de Brasília) e OCDE Education at a Glance 2025 (via Agência Brasil/CNN Brasil). Sem assunto quente que cabe em dados. Próximo: alugar ou comprar casa.

@@ -1,0 +1,25 @@
+{
+  "voice": "pm_alex",
+  "speed": 1.12,
+  "lang": "pt-br",
+  "_comment": "DEBATE (qua 02/12): faculdade ainda vale a pena? Fontes: (1) IBGE, PNAD Continua, modulo divulgado 08/05/2026 (via Folhapress/Jornal de Brasilia): 2025 graduados R$ 6.947/mes (+3,9% vs 2024, 13,4% abaixo do recorde de 2014 R$ 8.023), ensino medio completo R$ 2.640, diferenca +163,1% (em 2014 era +189,8%); 25,5 mi de ocupados com superior (25,1%). (2) OCDE, Education at a Glance 2025 (via Agencia Brasil/CNN Brasil, 09/09/2025): premio do diploma no Brasil +148% vs media OCDE +54% (25-64 anos); 24% dos 25-34 concluem superior (OCDE 49%); 25% abandonam o bacharelado apos o 1o ano (OCDE 13%). Sem assunto quente que cabe em dados (trends so esporte/entretenimento). Proximo: alugar ou comprar casa.",
+  "say": {
+    "IBGE": "i bê gê é",
+    "OCDE": "o cê dê é"
+  },
+  "fish": {
+    "voice": "c9d3da0bdf61417d929dc67966e4befe",
+    "speed": 1.2,
+    "model": "s2.1-pro-free"
+  },
+  "clips": [
+    {"id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Quem tem diploma ganha cento e sessenta e três por cento a mais. Então a faculdade ainda vale a pena?"},
+    {"id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.4, "text": "O IBGE mediu em dois mil e vinte e cinco: quem se formou ganha seis mil novecentos e quarenta e sete reais por mês. Quem parou no ensino médio, dois mil seiscentos e quarenta."},
+    {"id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.4, "text": "Quem diz que vale cita a OCDE: no Brasil, o diploma rende cento e quarenta e oito por cento a mais. Nos países ricos, a média é cinquenta e quatro."},
+    {"id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.4, "text": "Quem diz que não vale responde: a renda de quem se formou está treze por cento abaixo do recorde de dois mil e catorze. E um em cada quatro larga o curso no primeiro ano."},
+    {"id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.4, "text": "O dado que incomoda os dois: o diploma ainda paga mais de duas vezes e meia, mas esse bônus encolheu. Era cento e noventa por cento em dois mil e catorze."},
+    {"id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.45, "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: alugar ou comprar casa. Segue pra não perder."}
+  ],
+  "tailAfterLastClip": 1.8,
+  "keywords": []
+}

@@ -28,7 +28,7 @@
 - [x] O Brasil cobra muito imposto? Carga tributária comparada com o mundo (OCDE, Receita) (produzido 29/11)
 - [x] Taxa das blusinhas: o fim do imposto foi acerto ou erro? (produzido 30/11; zerada em 12/05/2026, MP 1.357/2026)
 - [x] Motorista de aplicativo devia ter carteira assinada? (produzido 01/12; IBGE PNAD plataformas 2025 + STF Tema 1.291 suspenso)
-- [ ] Faculdade ainda vale a pena? Salário com e sem diploma (IBGE)
+- [x] Faculdade ainda vale a pena? Salário com e sem diploma (IBGE) (produzido 02/12; IBGE PNAD 2025 + OCDE EaG 2025)
 - [ ] Alugar ou comprar casa: a conta que ninguém faz
 - [ ] Horário de verão devia voltar? (economia de energia x rotina)
 - [ ] Home office ou presencial: quem produz mais? (estudos)
