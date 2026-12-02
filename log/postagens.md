@@ -330,3 +330,4 @@
 - 2026-12-01 22:03 | cristao-2026-12-01-natal | cristao | ok 18425170801152114 (workflow postou; resultado perdido por conflito no push, corrigido na mão)
 - 2026-12-01 22:03 | jil-2026-12-01-receita-da-vo | jesusislove | yt AZOIv1dPY_s
 - 2026-12-02 00:35 | produção mindloop | 2026-12-02-faculdade (qua, debate: faculdade ainda vale a pena, 19:00, voz masculina, 50 s + CTA = 55 s) na fila. Fontes: IBGE PNAD Contínua (08/05/2026, via Folhapress/Jornal de Brasília) e OCDE Education at a Glance 2025 (via Agência Brasil/CNN Brasil). Sem assunto quente que cabe em dados. Próximo: alugar ou comprar casa.
+- 2026-12-02 02:10 | produção cristão | 4 vídeos na fila: IG 07:00 judas, IG 19:00 divorcio (modo debate, lousa de giz, Fish voz 4); YT 12:00 carrinho-rolima e 19:00 cabelo-penteado (Momentos que passam). Prompt agendado citava Palavra da Manhã/pôster escuro, superado pelo CLAUDE.md (debate no IG, bonequinhos no YT). Versículos conferidos de memória, sem Bíblia aberta.

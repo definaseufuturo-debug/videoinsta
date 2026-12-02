@@ -1,0 +1,20 @@
+{
+  "voice": "pm_alex",
+  "speed": 1.1,
+  "lang": "pt-br",
+  "_comment": "Debate da fé (19:00): divórcio. Mt 19:9 (ARC: 'qualquer que repudiar sua mulher, não sendo por causa de prostituição, e casar com outra, comete adultério'); Mt 5:32; Mc 10:11-12; Ml 2:16 ('o Senhor odeia o repúdio'); 1Co 7:15 ('se o descrente se apartar, aparte-se; o irmão não está sujeito à servidão'); Êx 21:10-11 (sustento, vestuário e direitos conjugais que não podiam ser negados); Mt 19:8 ('por causa da dureza dos vossos corações Moisés vos permitiu repudiar... mas ao princípio não foi assim'); Gn 2:24. 2ª fonte: comentários bíblicos e dicionários (leitura restritiva: só infidelidade; leitura ampla: infidelidade + abandono + negligência/proteção). Aviso: buscar proteção diante de violência não é falta de fé. Sem nome de pessoa/igreja/denominação.",
+  "say": {},
+  "fish": { "voice": "a0a26a57cac94ea4918f05a2393b4259", "speed": 1.12, "model": "s2.1-pro-free" },
+  "clips": [
+    {"id":"c1","scene":1,"minStart":0.3,"gapAfterPrev":0,"text":"Divórcio: quando a Bíblia permite? Cristãos sérios respondem de jeitos diferentes."},
+    {"id":"c2","scene":2,"minStart":0,"gapAfterPrev":0.7,"text":"Mateus dezenove, nove. Jesus diz que quem manda a mulher embora, a não ser por infidelidade, e casa com outra, comete adultério. Jesus leva o casamento muito a sério."},
+    {"id":"c3","scene":3,"minStart":0,"gapAfterPrev":0.7,"text":"Lado um: só por infidelidade. Para quem pensa assim, Mateus dezenove, nove, e Mateus cinco, trinta e dois, abrem uma única exceção. E Malaquias dois, dezesseis, diz que Deus odeia o repúdio."},
+    {"id":"c4","scene":4,"minStart":0,"gapAfterPrev":0.7,"text":"Lado dois: a Bíblia vê outros casos. Primeira Coríntios sete, quinze: se quem não crê se separa, que se separe, e o irmão não fica preso. E Êxodo vinte e um, dez e onze, fala de comida, roupa e cuidado que o marido não podia negar."},
+    {"id":"c5","scene":5,"minStart":0,"gapAfterPrev":0.7,"text":"Muitos leitores dizem que a proteção da pessoa também conta. Quem sofre violência e busca ajuda e proteção não está faltando com a fé."},
+    {"id":"c6","scene":6,"minStart":0,"gapAfterPrev":0.7,"text":"Agora o detalhe. Em Mateus dezenove, oito, Jesus diz que Moisés permitiu o divórcio por causa da dureza do coração. Mas desde o princípio não foi assim. Ele volta para Gênesis dois, vinte e quatro."},
+    {"id":"c7","scene":7,"minStart":0,"gapAfterPrev":0.7,"text":"O centro do texto é o casamento como aliança. E quem já viveu um divórcio não é cristão de segunda classe. A graça também está na Bíblia."},
+    {"id":"c8","scene":8,"minStart":0,"gapAfterPrev":0.8,"text":"E você: sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue a arroba e cosdafe: todo dia um debate da fé."}
+  ],
+  "tailAfterLastClip": 2.2,
+  "keywords": []
+}
