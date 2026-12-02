@@ -337,3 +337,4 @@
 - 2026-12-02 11:56 | jil-2026-12-02-carrinho-rolima | jesusislove | yt FXGoO7RrjH8
 - 2026-12-02 19:01 | 2026-12-02-faculdade | agendado | ok 18115161539257263 | yt QpvwQXs7wgg
 - 2026-12-02 22:06 | cristao-2026-12-02-divorcio | cristao | ok 17878948623590584 (IG postado; resultado do ig-post não voltou no git por conflito com ig/jobs/job.json de outra execução)
+- 2026-12-02 22:08 | jil-2026-12-02-cabelo-penteado | jesusislove | yt akzB-pooZZU
