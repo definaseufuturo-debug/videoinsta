@@ -343,3 +343,4 @@
 - 2026-12-03 06:58 | cristao-2026-12-03-templo-ira | cristao | ok 18140738941721334 (publicado via ig/jobs/ig_cristao.json; o pedido demorou ~2 min)
 - 2026-12-03 14:56 | jil-2026-12-03-cadeira-do-avo | jesusislove | yt guqQUv7OeMs
 - 2026-12-03 14:56 | cristao | nada na fila do Instagram
+- 2026-12-03 18:57 | 2026-12-03-alugar-ou-comprar | agendado | ok 18032455382861789 | yt 58pfMvLcSh0
