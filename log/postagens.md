@@ -338,3 +338,4 @@
 - 2026-12-02 19:01 | 2026-12-02-faculdade | agendado | ok 18115161539257263 | yt QpvwQXs7wgg
 - 2026-12-02 22:06 | cristao-2026-12-02-divorcio | cristao | ok 17878948623590584 (IG postado; resultado do ig-post não voltou no git por conflito com ig/jobs/job.json de outra execução)
 - 2026-12-02 22:08 | jil-2026-12-02-cabelo-penteado | jesusislove | yt akzB-pooZZU
+- 2026-12-03 00:25 | 2026-12-03-alugar-ou-comprar | produção mindloop B3 | debate alugar ou comprar (qui, pilar poder militar substituído pelo modo debate; sem assunto quente em dados), Fish voz jovem, na fila 19:00
