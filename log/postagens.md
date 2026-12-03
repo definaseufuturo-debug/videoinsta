@@ -339,3 +339,4 @@
 - 2026-12-02 22:06 | cristao-2026-12-02-divorcio | cristao | ok 17878948623590584 (IG postado; resultado do ig-post não voltou no git por conflito com ig/jobs/job.json de outra execução)
 - 2026-12-02 22:08 | jil-2026-12-02-cabelo-penteado | jesusislove | yt akzB-pooZZU
 - 2026-12-03 00:25 | 2026-12-03-alugar-ou-comprar | produção mindloop B3 | debate alugar ou comprar (qui, pilar poder militar substituído pelo modo debate; sem assunto quente em dados), Fish voz jovem, na fila 19:00
+- 2026-12-03 02:10 | produção cristã | 4 vídeos na fila: IG 07:00 cristao-2026-12-03-templo-ira, IG 19:00 cristao-2026-12-03-sabado-domingo (modo debate, lousa de giz, Fish voz 4); YT 12:00 jil-2026-12-03-cadeira-do-avo e 19:00 jil-2026-12-03-boa-noite-porta (Momentos que passam). Prompt agendado cita Palavra da Manhã/pôster escuro, superado pelo CLAUDE.md. Versículos citados de memória (ARC); contexto conferido por busca web.
