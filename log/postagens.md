@@ -341,3 +341,5 @@
 - 2026-12-03 00:25 | 2026-12-03-alugar-ou-comprar | produção mindloop B3 | debate alugar ou comprar (qui, pilar poder militar substituído pelo modo debate; sem assunto quente em dados), Fish voz jovem, na fila 19:00
 - 2026-12-03 02:10 | produção cristã | 4 vídeos na fila: IG 07:00 cristao-2026-12-03-templo-ira, IG 19:00 cristao-2026-12-03-sabado-domingo (modo debate, lousa de giz, Fish voz 4); YT 12:00 jil-2026-12-03-cadeira-do-avo e 19:00 jil-2026-12-03-boa-noite-porta (Momentos que passam). Prompt agendado cita Palavra da Manhã/pôster escuro, superado pelo CLAUDE.md. Versículos citados de memória (ARC), sem abrir o texto bíblico; a busca web só devolveu links (páginas não lidas), então a 2ª fonte não foi conferida.
 - 2026-12-03 06:58 | cristao-2026-12-03-templo-ira | cristao | ok 18140738941721334 (publicado via ig/jobs/ig_cristao.json; o pedido demorou ~2 min)
+- 2026-12-03 14:56 | jil-2026-12-03-cadeira-do-avo | jesusislove | yt guqQUv7OeMs
+- 2026-12-03 14:56 | cristao | nada na fila do Instagram
