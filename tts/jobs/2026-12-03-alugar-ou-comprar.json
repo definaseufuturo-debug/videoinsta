@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "O aluguel subiu mais que o dobro da inflação. Então, alugar ou comprar a sua casa?"
+    },
+    {
+      "id": "c2",
+      "text": "O fípe záp mediu: em doze meses até julho, o aluguel subiu nove vírgula vinte e oito por cento. A inflação no mesmo período foi quatro vírgula quarenta e quatro."
+    },
+    {
+      "id": "c3",
+      "text": "Quem defende comprar diz: aluguel é dinheiro que não volta. O aluguel custa cerca de seis por cento do valor do imóvel por ano. Em dezessete anos, você já pagou uma casa inteira e não leva nada."
+    },
+    {
+      "id": "c4",
+      "text": "Quem defende alugar responde: a sélic está em treze vírgula setenta e cinco. A entrada aplicada rende mais que o dobro do que o aluguel custa. E comprar ainda tem condomínio, IPTU e manutenção."
+    },
+    {
+      "id": "c5",
+      "text": "O dado que incomoda os dois: o aluguel sobe o dobro da inflação, mas ainda custa menos da metade do que o juro paga. A conta muda quando o juro cair."
+    },
+    {
+      "id": "c6",
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: o horário de verão devia voltar? Segue pra não perder."
+    }
+  ]
+}
