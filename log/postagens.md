@@ -344,3 +344,6 @@
 - 2026-12-03 14:56 | jil-2026-12-03-cadeira-do-avo | jesusislove | yt guqQUv7OeMs
 - 2026-12-03 14:56 | cristao | nada na fila do Instagram
 - 2026-12-03 18:57 | 2026-12-03-alugar-ou-comprar | agendado | ok 18032455382861789 | yt 58pfMvLcSh0
+- 2026-12-03 19:06 | jil-2026-12-03-boa-noite-porta | jesusislove | yt _7P6L_e7K48 (rodada agendada 19:00)
+- 2026-12-03 19:06 | cristao-2026-12-03-sabado-domingo | cristao | ok 17995355451085242 (Instagram @e_cosdafe; resultado recuperado do log do Actions porque o commit de resultado falhou por conflito)
+- 2026-12-03 19:06 | ALERTA | ig-post: o run 47211465409 republicou ig/jobs/job.json (mindloop alugar-ou-comprar) como 18099588392502043, duplicata da 18032455382861789 no @mindloop_u. Conferir e apagar a duplicata pelo app, nada foi apagado por API
