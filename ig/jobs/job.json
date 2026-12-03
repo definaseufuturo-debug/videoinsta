@@ -1,13 +1,9 @@
 {
   "conta": "mindloop",
   "tipo": "video",
-  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-02-faculdade.mp4",
-  "caption": "Faculdade ainda vale a pena? 🎓\n\nQuem tem diploma ganha 163% a mais que quem parou no ensino médio (IBGE, 2025). Mas a renda dos formados está 13% abaixo do recorde de 2014 e 1 em cada 4 larga o curso no 1º ano.\n\n📊 Fontes: IBGE, PNAD Contínua (divulgada em 08/05/2026); OCDE, Education at a Glance 2025.\n🎨 Animação e narração feitas com IA.\n\n👇 A ou B? A = vale a pena, B = não vale. Comenta e marca quem pensa diferente.\nSegue a @mindloop_u: todo dia um assunto que divide o Brasil, explicado com dados.\n\n#debate #polemica #faculdade #educacao #economia #diploma #carreira #mindloop",
+  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-03-alugar-ou-comprar.mp4",
+  "caption": "Alugar ou comprar a sua casa? 🏠\n\nO aluguel subiu 9,28% em 12 meses, mais que o dobro da inflação (FipeZap, até julho de 2026). Quem defende comprar diz que aluguel é dinheiro que não volta; quem defende alugar lembra que a Selic está em 13,75% e a entrada aplicada rende mais que o dobro do que o aluguel custa.\n\n📊 Fontes: FipeZap via Suno Notícias (02/09/2026) e Exame (15/01/2026); Copom, Selic em 13,75% (04/11/2026). Conta simples, sem reajuste.\n🎨 Animação e narração feitas com IA.\n\n👇 A ou B? A = comprar, B = alugar. Comenta e marca quem pensa diferente.\nSegue a @mindloop_u: todo dia um assunto que divide o Brasil, explicado com dados.\n\n#debate #polemica #alugarOuComprar #imoveis #aluguel #financiamento #selic #mindloop",
   "share_to_feed": true,
-  "thumb_offset": 5200,
-  "status": "postado",
-  "usuario": "mindloop_u",
-  "host": "graph.facebook.com",
-  "media_id": "18115161539257263",
-  "processado_em": "2026-12-02T21:57:25Z"
+  "thumb_offset": 4200,
+  "status": "pendente"
 }
