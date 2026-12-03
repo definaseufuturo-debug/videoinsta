@@ -40,7 +40,7 @@
 - [x] Depressão é falta de fé? (Elias em 1Rs 19, Sl 42) — 30/11 ("cristao-2026-11-30-depressao-fe", lousa de giz SIM x NÃO, voz Fish 4, 64 s + CTA, com aviso e CVV 188)
 - [x] 02/12 19:00 ("cristao-2026-12-02-divorcio", lousa de giz, voz Fish 4, 66 s + CTA) Divórcio: quando a Bíblia permite? (Mt 19:9, 1Co 7:15)
 - [x] Natal: festa cristã ou pagã? — 01/12 ("cristao-2026-12-01-natal", lousa de giz SIM x NÃO, voz Fish 4, 68 s + CTA)
-- [ ] Sábado ou domingo: qual é o dia do Senhor? (Êx 20:8 x At 20:7)
+- [x] 03/12 19:00 ("cristao-2026-12-03-sabado-domingo", lousa de giz, voz Fish 4, 64 s + CTA) Sábado ou domingo: qual é o dia do Senhor? (Êx 20:8 x At 20:7)
 - [ ] Crente pode jogar na loteria ou em bet? (Pv 13:11, 1Tm 6:10)
 - [ ] O inferno é eterno? (Mt 25:46 x leituras diferentes)
 - [ ] Louvor virou show? Fumaça, luz e palco na igreja (Jo 4:24)
