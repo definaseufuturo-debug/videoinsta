@@ -1,0 +1,19 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate da fé (19:00): loteria e bet. At 1:23-26; Pv 16:33; Pv 13:11; 1Tm 6:9-10; 1Co 6:12 (ARC, citados de memória). 2a fonte: gotquestions.org/Portugues/Biblia-jogo-pecado.html (lido: sem proibição explícita; cita 1Tm 6:10, Pv 13:11, Pv 16:33, sortes dos apóstolos). Sem nome de marca ou casa de aposta. Com aviso de buscar ajuda.",
+ "say": {"bet": "béti"},
+ "fish": { "voice": "a0a26a57cac94ea4918f05a2393b4259", "speed": 1.1, "model": "s2.1-pro-free" },
+ "clips": [
+  {"id":"c1","scene":1,"minStart":0.3,"gapAfterPrev":0,"text":"Crente pode jogar na loteria, ou fazer uma bet? Essa pergunta já entrou em muita igreja."},
+  {"id":"c2","scene":2,"minStart":0,"gapAfterPrev":0.6,"text":"A Bíblia não cita loteria nem aposta pelo nome. Mas fala muito de sorte, de dinheiro rápido e de quem manda no seu coração."},
+  {"id":"c3","scene":3,"minStart":0,"gapAfterPrev":0.6,"text":"Lado sim: não há um versículo que proíba. E a Bíblia usa sortes: Matias foi escolhido assim, em Atos um, vinte e seis. Provérbios dezesseis, trinta e três, diz que a sorte se lança, mas a decisão vem do Senhor."},
+  {"id":"c4","scene":4,"minStart":0,"gapAfterPrev":0.6,"text":"Lado não: Provérbios treze, onze, diz que a riqueza vinda da vaidade diminui, mas quem ajunta com trabalho vê crescer. E Primeira Timóteo seis avisa: quem quer ficar rico cai em tentação e laço, porque o amor do dinheiro é a raiz de toda espécie de males."},
+  {"id":"c5","scene":5,"minStart":0,"gapAfterPrev":0.6,"text":"Agora o detalhe. Em Atos um, ninguém pagou para participar e ninguém ganhou dinheiro. Eles oraram e escolheram um apóstolo. Quem diz não lembra: sorteio não é o mesmo que aposta."},
+  {"id":"c6","scene":6,"minStart":0,"gapAfterPrev":0.6,"text":"E Paulo deixa um teste, em Primeira Coríntios seis, doze: não me deixarei dominar por nenhuma coisa. Se a aposta já tomou conta, procure ajuda. Isso não é falta de fé."},
+  {"id":"c7","scene":7,"minStart":0,"gapAfterPrev":0.8,"text":"E você: crente pode apostar, sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue a arroba e cosdafe: todo dia um debate da fé."}
+ ],
+ "tailAfterLastClip": 2.0,
+ "keywords": []
+}
