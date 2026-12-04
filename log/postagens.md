@@ -352,3 +352,4 @@
 - 2026-12-04 02:10 | ALERTA JesusIsLove | yt_stats: os Shorts de "Momentos que passam" desde 25/11 estão todos abaixo de 3 mil views (maior 2.377; maioria entre 2 e 1.200). A regra do calendário (6 seguidos abaixo de 3 mil: parar e avisar o Jonas) foi atingida; os 2 de hoje já estavam produzidos e ficaram na fila. Aguardando decisão do Jonas antes de seguir a fila.
 - 2026-12-04 06:56 | cristao-2026-12-04-nao-julgueis | cristao | ok 18141719956646796 (Instagram @e_cosdafe, 07:00 slot, postado fora do horário pelo atraso da rodada; job id 'job' em ig/jobs/job.json)
 - 2026-12-04 06:56 | — | jesusislove | nada na fila (proximo: nada)
+- 2026-12-04 11:53 | jil-2026-12-04-mochila-pesada | jesusislove | RETIDO: regra de parada do calendário (6 seguidos abaixo de 3 mil) segue sem decisão do Jonas desde o alerta de 02:10; vídeo fica na fila, não postado. Instagram cristao: fila vazia (proximo: nada). Aguardando decisão do Jonas.
