@@ -347,3 +347,4 @@
 - 2026-12-03 19:06 | jil-2026-12-03-boa-noite-porta | jesusislove | yt _7P6L_e7K48 (rodada agendada 19:00)
 - 2026-12-03 19:06 | cristao-2026-12-03-sabado-domingo | cristao | ok 17995355451085242 (Instagram @e_cosdafe; resultado recuperado do log do Actions porque o commit de resultado falhou por conflito)
 - 2026-12-03 19:06 | ALERTA | ig-post: o run 47211465409 republicou ig/jobs/job.json (mindloop alugar-ou-comprar) como 18099588392502043, duplicata da 18032455382861789 no @mindloop_u. Conferir e apagar a duplicata pelo app, nada foi apagado por API
+- 2026-12-04 00:25 | 2026-12-04-ultraprocessados-escola | produção mindloop B3 | debate (assunto quente ganhou da fila e do pilar de sexta): proibir ultraprocessados na escola (Senado 02/12), Fish voz masculina, 53,7 s com cartão, na fila 19:00. Horário de verão (prometido ontem) segue como próximo da fila e no CTA como 'amanhã'

@@ -1,0 +1,18 @@
+{
+  "voice": "pm_alex",
+  "speed": 1.12,
+  "lang": "pt-br",
+  "_comment": "DEBATE (sex 04/12): assunto quente ganha da fila. Fontes: (1) CAS do Senado aprovou em 02/12/2026 o PL 4.501/2020 (substitutivo) que proibe venda de ultraprocessados em escolas publicas e privadas; ainda falta turno suplementar na comissao e a Camara (O Povo 02/12/2026; O Tempo 02/12/2026; Jornal Opcao: ainda nao e lei). (2) Atlas Mundial da Obesidade 2026 (World Obesity Federation, 03/2026): Brasil 38,4% dos 5 a 19 anos com sobrepeso ou obesidade, ~17 milhoes; mundo 20,7% (IstoE Dinheiro; Estado de Minas). (3) Ceara: lei sancionada em 09/2025 zera ultraprocessados nas escolas publicas e privadas ate 2027 (Agencia Brasil; O Povo). (4) PeNSE 2019, estudo Nupens/USP: 64,6% dos alunos da rede publica estudam em escola sem cantina (nupens.fsp.usp.br); MDS no Senado Noticias 12/05/2026: cantina em ~22% das publicas e mais de 90% das privadas. (5) Idec 2025, SIMULACAO com POF 2017-18, 10 a 19 anos, restricao nas cantinas: bebidas adocadas -25%, ultraprocessados/guloseimas -8% (release Idec; ICL Noticias; ES Hoje). Percentual de queda de obesidade NAO usado porque as fontes divergem (13% x ate 8,9%).",
+  "say": { "Idec": "idéqui" },
+  "fish": { "voice": "c9d3da0bdf61417d929dc67966e4befe", "speed": 1.18, "model": "s2.1-pro-free" },
+  "clips": [
+    {"id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Proibir salgadinho e refrigerante na escola: certo ou exagero?"},
+    {"id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.4, "text": "Nesta quarta, uma comissão do Senado aprovou proibir a venda de ultraprocessados nas escolas. Ainda não é lei."},
+    {"id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.4, "text": "Lado A, proibir. No Brasil, trinta e oito por cento das crianças e adolescentes têm sobrepeso ou obesidade. Quase o dobro da média do mundo. E o Ceará já tem lei parecida."},
+    {"id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.4, "text": "Lado B, não proibir. Quem decide o lanche é a família. Na rede pública, quase dois em cada três alunos estudam em escola sem cantina. E quem vai fiscalizar?"},
+    {"id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.4, "text": "O dado que incomoda os dois: uma simulação do Idec prevê vinte e cinco por cento menos bebida adoçada, mas só oito por cento menos salgadinho e guloseima."},
+    {"id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.45, "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: o horário de verão devia voltar? Segue pra não perder."}
+  ],
+  "tailAfterLastClip": 1.8,
+  "keywords": []
+}
