@@ -353,3 +353,4 @@
 - 2026-12-04 06:56 | cristao-2026-12-04-nao-julgueis | cristao | ok 18141719956646796 (Instagram @e_cosdafe, 07:00 slot, postado fora do horário pelo atraso da rodada; job id 'job' em ig/jobs/job.json)
 - 2026-12-04 06:56 | — | jesusislove | nada na fila (proximo: nada)
 - 2026-12-04 11:53 | jil-2026-12-04-mochila-pesada | jesusislove | RETIDO: regra de parada do calendário (6 seguidos abaixo de 3 mil) segue sem decisão do Jonas desde o alerta de 02:10; vídeo fica na fila, não postado. Instagram cristao: fila vazia (proximo: nada). Aguardando decisão do Jonas.
+- 2026-12-04 19:00 | 2026-12-04-ultraprocessados-escola | agendado | ok 18156560854532086 | yt fIXlkjPkxV0
