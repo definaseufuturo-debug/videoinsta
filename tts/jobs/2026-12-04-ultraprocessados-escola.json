@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.18,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Proibir salgadinho e refrigerante na escola: certo ou exagero?"
+    },
+    {
+      "id": "c2",
+      "text": "Nesta quarta, uma comissão do Senado aprovou proibir a venda de ultraprocessados nas escolas. Ainda não é lei."
+    },
+    {
+      "id": "c3",
+      "text": "Lado A, proibir. No Brasil, trinta e oito por cento das crianças e adolescentes têm sobrepeso ou obesidade. Quase o dobro da média do mundo. E o Ceará já tem lei parecida."
+    },
+    {
+      "id": "c4",
+      "text": "Lado B, não proibir. Quem decide o lanche é a família. Na rede pública, quase dois em cada três alunos estudam em escola sem cantina. E quem vai fiscalizar?"
+    },
+    {
+      "id": "c5",
+      "text": "O dado que incomoda os dois: uma simulação do idéqui prevê vinte e cinco por cento menos bebida adoçada, mas só oito por cento menos salgadinho e guloseima."
+    },
+    {
+      "id": "c6",
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: o horário de verão devia voltar? Segue pra não perder."
+    }
+  ]
+}
