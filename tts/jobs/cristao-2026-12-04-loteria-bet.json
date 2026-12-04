@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.1,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Crente pode jogar na loteria, ou fazer uma béti? Essa pergunta já entrou em muita igreja."
+    },
+    {
+      "id": "c2",
+      "text": "A Bíblia não cita loteria nem aposta pelo nome. Mas fala muito de sorte, de dinheiro rápido e de quem manda no seu coração."
+    },
+    {
+      "id": "c3",
+      "text": "Lado sim: não há um versículo que proíba. E a Bíblia usa sortes: Matias foi escolhido assim, em Atos um, vinte e seis. Provérbios dezesseis, trinta e três, diz que a sorte se lança, mas a decisão vem do Senhor."
+    },
+    {
+      "id": "c4",
+      "text": "Lado não: Provérbios treze, onze, diz que a riqueza vinda da vaidade diminui, mas quem ajunta com trabalho vê crescer. E Primeira Timóteo seis avisa: quem quer ficar rico cai em tentação e laço."
+    },
+    {
+      "id": "c5",
+      "text": "Agora o detalhe. Em Atos um, ninguém pagou para participar e ninguém ganhou dinheiro. Eles oraram e escolheram um apóstolo. Quem diz não lembra: sorteio não é o mesmo que aposta."
+    },
+    {
+      "id": "c6",
+      "text": "E Paulo deixa um teste, em Primeira Coríntios seis, doze: não me deixarei dominar por nenhuma coisa. Se a aposta já tomou conta, procure ajuda. Isso não é falta de fé."
+    },
+    {
+      "id": "c7",
+      "text": "E você: crente pode apostar, sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue a arroba e cosdafe: todo dia um debate da fé."
+    }
+  ]
+}
