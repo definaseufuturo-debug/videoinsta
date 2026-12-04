@@ -1,5 +1,5 @@
 {
-  "status": "pronto",
+  "status": "pendente",
   "voice": "a0a26a57cac94ea4918f05a2393b4259",
   "speed": 1.12,
   "model": "s2.1-pro-free",
@@ -15,11 +15,11 @@
     },
     {
       "id": "c3",
-      "text": "Lado sim: o próprio Jesus diz, em João sete, vinte e quatro: julgai segundo a reta justiça. E Paulo manda a igreja julgar os de dentro."
+      "text": "Lado sim: o próprio Jesus diz, em João sete, vinte e quatro: julgai segundo a reta justiça. No mesmo capítulo do não julgueis, ele avisa: pelos seus frutos os conhecereis. E Paulo manda a igreja julgar os de dentro."
     },
     {
       "id": "c4",
-      "text": "Lado não: Tiago quatro, doze, diz que há um só Juiz. E Romanos catorze, quatro, pergunta: quem és tu, que julgas o servo alheio?"
+      "text": "Lado não: Tiago quatro, doze, diz que há um só Juiz. Romanos catorze, quatro, pergunta: quem és tu, que julgas o servo alheio? E Lucas seis, trinta e sete, acrescenta: não condeneis, e não sereis condenados."
     },
     {
       "id": "c5",
