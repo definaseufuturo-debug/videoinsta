@@ -354,3 +354,5 @@
 - 2026-12-04 06:56 | — | jesusislove | nada na fila (proximo: nada)
 - 2026-12-04 11:53 | jil-2026-12-04-mochila-pesada | jesusislove | RETIDO: regra de parada do calendário (6 seguidos abaixo de 3 mil) segue sem decisão do Jonas desde o alerta de 02:10; vídeo fica na fila, não postado. Instagram cristao: fila vazia (proximo: nada). Aguardando decisão do Jonas.
 - 2026-12-04 19:00 | 2026-12-04-ultraprocessados-escola | agendado | ok 18156560854532086 | yt fIXlkjPkxV0
+- 2026-12-04 19:07 | cristao-2026-12-04-loteria-bet | cristao | ok 17960501820280561 (Instagram @e_cosdafe, slot 19:00; o job foi o ig/jobs/job_ig.json, postado pelo workflow, mas o commit de resultado falhou por conflito de merge com ig/jobs/job.json de outro pedido; marcado na fila manualmente, sem reenvio)
+- 2026-12-04 19:07 | jesusislove | RETIDO (regra de parada do calendário, 6 Shorts seguidos abaixo de 3 mil): jil-2026-12-04-mochila-pesada (12:00) e jil-2026-12-04-dente-de-leite (19:00) seguem na fila, NÃO postados; sem decisão do Jonas desde o alerta de 02:10. Não reenviado.
