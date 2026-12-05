@@ -62,7 +62,7 @@
 - [x] 02/12 07:00 ("cristao-2026-12-02-judas", lousa de giz, voz Fish 4, 65 s + CTA) Judas foi para o céu ou para o inferno? (Mt 26:24, At 1:25)
 - [x] 03/12 07:00 ("cristao-2026-12-03-templo-ira", lousa de giz, voz Fish 4, 68 s + CTA) Jesus virou a mesa no templo: cristão pode ficar irado? (Jo 2:13-17, Ef 4:26)
 - [x] 04/12 07:00 ("cristao-2026-12-04-nao-julgueis", lousa de giz, voz Fish 4, 61 s + CTA) "Não julgueis": cristão não pode julgar ninguém? (Mt 7:1 x Jo 7:24)
-- [ ] Deus se arrependeu de ter feito o homem? (Gn 6:6)
+- [x] 05/12 07:00 ("cristao-2026-12-05-deus-arrependeu", lousa de giz, voz Fish 4, 61 s + CTA) Deus se arrependeu de ter feito o homem? (Gn 6:6)
 - [ ] O ladrão na cruz foi salvo sem batismo e sem igreja (Lc 23:39-43)
 
 ## DIVISÃO DOS CANAIS (desde 02/11/2026, decisão do Jonas)

@@ -1,0 +1,65 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "A Bíblia que ninguém prega (07:00): Gn 6:5-6, Gn 5:29, Gn 3:16, Nm 23:19, 1Sm 15:11 e 15:29, Jn 3:10 (ARC, citados de memória). Hebraico: nacham (arrepender-se/lamentar/consolar, mesma raiz do jogo com o nome de Noé em Gn 5:29); 'atsab (pesar, doer) mesma raiz de 'itsabon/'etsev (dor) em Gn 3:16. 2a fonte lida: bibliaon.com/numeros_23_19_explicacao (Nm 23:19 e linguagem humana em Gn 6:6).",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.02,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Deus se arrependeu de ter feito você? A Bíblia diz que Deus se arrependeu de ter feito o homem. Como assim, Deus erra? Essa frase deixa muita gente sem resposta."
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.6,
+   "text": "Gênesis seis: a maldade tinha se multiplicado na terra, e todo pensamento do coração era só mau. Então arrependeu-se o Senhor de haver feito o homem, e pesou-lhe em seu coração."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.6,
+   "text": "Só que Números vinte e três diz o contrário: Deus não é homem, para que minta, nem filho de homem, para que se arrependa. O que ele promete, ele cumpre."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.6,
+   "text": "E não é só uma vez. Deus diz que se arrependeu de ter feito Saul rei, e no mesmo capítulo Samuel afirma que Deus não se arrepende. E quando Nínive mudou, Deus voltou atrás no castigo."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.6,
+   "text": "O detalhe: a palavra hebraica é naham. Pode ser lamentar, mudar de atitude e também consolar. É o mesmo som ligado ao nome de Noé."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.6,
+   "text": "E pesou no coração vem da mesma raiz da dor do parto, em Gênesis três. O texto não mostra um Deus indiferente. Mostra um Deus que sofre. Mas isso é mudar de ideia, ou é linguagem humana?"
+  },
+  {
+   "id": "c7",
+   "scene": 7,
+   "minStart": 0,
+   "gapAfterPrev": 0.6,
+   "text": "E você: Deus pode mudar de ideia? Sim ou não? Comenta com o versículo, marca quem vai discordar, e segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 2.0,
+ "keywords": []
+}
