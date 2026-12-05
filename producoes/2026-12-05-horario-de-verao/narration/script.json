@@ -1,0 +1,18 @@
+{
+  "voice": "pm_alex",
+  "speed": 1.12,
+  "lang": "pt-br",
+  "_comment": "DEBATE (sáb 05/12): próximo da Fila DEBATE, prometido no CTA de ontem. Fontes: (1) MME não prevê horário de verão em 2026/2027; relatório de 31/08/2026: estudos do ONS não indicam a pertinência (Jornal do Brasil 05/10/2026; Band; Mixvale 18/10 e 22/11/2026); fim pelo Decreto 9.772/2019, valia em RS SC PR SP RJ ES MG GO MT MS DF (JB). (2) Estudo ONS 23/09/2024: até 2,9% menos demanda máxima noturna e cerca de R$ 400 mi de economia out/2024-fev/2025, sem reduzir necessariamente o consumo total (Terra 24/09/2024; D'Ponta News; Maringá). (3) Economia R$ 405 mi em 2013 (JB 14/02/2014; CNN Brasil 18/09/2021) e R$ 159,5 mi em 2016/17 (Agência Brasil 03/2017; CNN Brasil 2021). (4) Medicina do sono: posição da American Academy of Sleep Medicine (2020) contra a mudança sazonal do relógio (aasm.org; PubMed 32844740); Cronobiologia da Associação Brasileira do Sono idem (lahibrid.fsp.usp.br). (5) Datafolha 7-8/10/2024: 47% a favor, 47% contra, 6% indiferentes; 16-24 anos 62% a favor; 60+ 55% contra (Exame 15/10/2024; InfoMoney).",
+  "say": { "Datafolha": "data fôlha" },
+  "fish": { "voice": "b1cab1f57b8d41aeb225d7d8bafc0806", "speed": 1.2, "model": "s2.1-pro-free" },
+  "clips": [
+    {"id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "O horário de verão devia voltar?"},
+    {"id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.4, "text": "Neste verão, ele não volta. O governo diz que os estudos do operador do sistema elétrico não indicam a medida."},
+    {"id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.4, "text": "Lado A, voltar. Em dois mil e vinte e quatro, o mesmo operador calculou até dois vírgula nove por cento menos pico à noite, e uns quatrocentos milhões de reais de economia."},
+    {"id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.4, "text": "Lado B, não voltar. A economia caiu de quatrocentos e cinco milhões em dois mil e treze para cento e sessenta milhões em dois mil e dezesseis. E médicos do sono criticam mexer no relógio."},
+    {"id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.4, "text": "O dado que incomoda os dois: no Datafolha de dois mil e vinte e quatro, deu empate. Quarenta e sete a quarenta e sete."},
+    {"id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.45, "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: home office ou presencial? Segue pra não perder."}
+  ],
+  "tailAfterLastClip": 1.6,
+  "keywords": []
+}
