@@ -361,3 +361,5 @@
 - 2026-12-05 06:58 | cristao-2026-12-05-deus-arrependeu | cristao | ok 18140015578676694 (Instagram @e_cosdafe, slot 07:00; job job_c, status postado). jesusislove | RETIDO pela regra de parada do cristao/calendario.md (6 Shorts seguidos abaixo de 3 mil; últimos 8 postados entre 356 e 1.240 views, stats de 05/12 02:05). jil-2026-12-04-mochila-pesada (12:00) segue na fila sem postar, aguardando decisão do Jonas. Não reenviado.
 - 2026-12-05 14:55 | jil-2026-12-04-mochila-pesada | jesusislove | yt Wx1GEzehZs8 | ATENÇÃO: postado por engano, pois a execução das 06:58 tinha retido este item pela regra de parada (6 Shorts seguidos abaixo de 3 mil). Jonas deve decidir se apaga o vídeo Wx1GEzehZs8. cristao: instagram sem vídeo na fila (nada)
 - 2026-12-05 12:40 | 2026-12-05-gta6-sogra-parte2 | produção mindloop (humor, pedido do Jonas) | gta6 parte 2 agendado 2026-12-06 19:30 antes do vídeo de mapas (20:00); IG + YouTube pelo fluxo normal da fila
+- 2026-12-05 18:59 | cristao-2026-12-05-inferno-eterno | cristao | ok 18120383105331326
+- 2026-12-05 18:59 | jil-2026-12-04-dente-de-leite | jesusislove | yt 66aVXsDdUy4
