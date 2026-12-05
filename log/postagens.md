@@ -363,3 +363,4 @@
 - 2026-12-05 12:40 | 2026-12-05-gta6-sogra-parte2 | produção mindloop (humor, pedido do Jonas) | gta6 parte 2 agendado 2026-12-06 19:30 antes do vídeo de mapas (20:00); IG + YouTube pelo fluxo normal da fila
 - 2026-12-05 18:59 | cristao-2026-12-05-inferno-eterno | cristao | ok 18120383105331326
 - 2026-12-05 18:59 | jil-2026-12-04-dente-de-leite | jesusislove | yt 66aVXsDdUy4
+- 2026-12-05 19:56 | 2026-12-05-horario-de-verao | agendado | ok 18030296771926324 | yt ZJL5P-VXG78
