@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.12,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "O inferno dura para sempre? Cristãos sinceros leem a mesma Bíblia e chegam a respostas diferentes."
+    },
+    {
+      "id": "c2",
+      "text": "Lado sim. Mateus vinte e cinco: estes irão para o tormento eterno, mas os justos, para a vida eterna."
+    },
+    {
+      "id": "c3",
+      "text": "E Apocalipse quatorze diz que a fumaça do tormento sobe para todo o sempre. Para esse lado, o sofrimento é consciente e não acaba."
+    },
+    {
+      "id": "c4",
+      "text": "Lado não. Jesus disse: temam aquele que pode fazer perecer no inferno a alma e o corpo. Perecer, dizem eles, é deixar de existir."
+    },
+    {
+      "id": "c5",
+      "text": "E Paulo escreve: o salário do pecado é a morte. Nessa leitura, o que é eterno é o resultado: uma destruição sem volta."
+    },
+    {
+      "id": "c6",
+      "text": "O detalhe: no grego, a palavra eterno é a mesma para o castigo e para a vida. E inferno, ali em Mateus dez, é Geena: um vale real ao lado de Jerusalém."
+    },
+    {
+      "id": "c7",
+      "text": "E você: o inferno é eterno? Sim ou não? Comenta com o versículo, marca quem vai discordar, e segue: todo dia um debate da fé."
+    }
+  ]
+}
