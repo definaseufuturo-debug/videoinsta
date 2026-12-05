@@ -1,5 +1,5 @@
 {
-  "status": "pronto",
+  "status": "pendente",
   "voice": "a0a26a57cac94ea4918f05a2393b4259",
   "speed": 1.12,
   "model": "s2.1-pro-free",
@@ -7,19 +7,19 @@
   "clips": [
     {
       "id": "c1",
-      "text": "Deus se arrependeu de ter feito você? A Bíblia diz que Deus se arrependeu de ter feito o homem. Como assim, Deus erra?"
+      "text": "Deus se arrependeu de ter feito você? A Bíblia diz que Deus se arrependeu de ter feito o homem. Como assim, Deus erra? Essa frase deixa muita gente sem resposta."
     },
     {
       "id": "c2",
-      "text": "Gênesis seis: a maldade tinha se multiplicado na terra. Então arrependeu-se o Senhor de haver feito o homem, e pesou-lhe em seu coração."
+      "text": "Gênesis seis: a maldade tinha se multiplicado na terra, e todo pensamento do coração era só mau. Então arrependeu-se o Senhor de haver feito o homem, e pesou-lhe em seu coração."
     },
     {
       "id": "c3",
-      "text": "Só que Números vinte e três diz o contrário: Deus não é homem, para que minta, nem filho de homem, para que se arrependa."
+      "text": "Só que Números vinte e três diz o contrário: Deus não é homem, para que minta, nem filho de homem, para que se arrependa. O que ele promete, ele cumpre."
     },
     {
       "id": "c4",
-      "text": "E não é só uma vez. Deus diz que se arrependeu de ter feito Saul rei. E quando Nínive mudou, Deus voltou atrás no castigo."
+      "text": "E não é só uma vez. Deus diz que se arrependeu de ter feito Saul rei, e no mesmo capítulo Samuel afirma que Deus não se arrepende. E quando Nínive mudou, Deus voltou atrás no castigo."
     },
     {
       "id": "c5",
@@ -27,7 +27,7 @@
     },
     {
       "id": "c6",
-      "text": "E pesou no coração vem da mesma raiz da dor do parto, em Gênesis três. O texto não mostra um Deus indiferente. Mostra um Deus que sofre."
+      "text": "E pesou no coração vem da mesma raiz da dor do parto, em Gênesis três. O texto não mostra um Deus indiferente. Mostra um Deus que sofre. Mas isso é mudar de ideia, ou é linguagem humana?"
     },
     {
       "id": "c7",
