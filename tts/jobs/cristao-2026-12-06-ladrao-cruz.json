@@ -1,0 +1,41 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.02,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Um criminoso na cruz pediu uma única coisa a Jesus e ouviu: hoje estarás comigo no Paraíso. Sem batismo. Sem igreja. Sem uma única obra boa. Como pode?"
+    },
+    {
+      "id": "c2",
+      "text": "Em Lucas vinte e três, três homens são crucificados no mesmo dia. Os dois ao lado de Jesus começam xingando. Mas um deles muda no meio do caminho."
+    },
+    {
+      "id": "c3",
+      "text": "Ele repreende o outro: nem a Deus temes, estando na mesma condenação? Nós recebemos o que merecemos. Então pede: Senhor, lembra-te de mim quando entrares no teu reino."
+    },
+    {
+      "id": "c4",
+      "text": "Jesus responde: em verdade te digo que hoje estarás comigo no Paraíso. Uma frase. Sem lista de exigências."
+    },
+    {
+      "id": "c5",
+      "text": "Lado sim. Está provado: a salvação é pela graça, mediante a fé, como Paulo escreve em Efésios dois. Se ele foi salvo assim, ninguém precisa de batismo para ser salvo."
+    },
+    {
+      "id": "c6",
+      "text": "Lado não. O ladrão viveu antes da ressurreição, e o batismo ordenado por Jesus veio depois, em Marcos dezesseis. Para esse lado, foi uma exceção de um tempo em que a nova ordem ainda não valia."
+    },
+    {
+      "id": "c7",
+      "text": "O detalhe: o grego antigo não tinha vírgulas. Há leitores que põem a vírgula depois de hoje: eu te digo hoje, estarás comigo. O sentido muda, e a discussão continua."
+    },
+    {
+      "id": "c8",
+      "text": "E você: o ladrão prova que basta crer? Sim ou não? Comenta com o versículo, marca quem vai discordar, e segue a arroba e cosdafe: todo dia um debate da fé."
+    }
+  ]
+}
