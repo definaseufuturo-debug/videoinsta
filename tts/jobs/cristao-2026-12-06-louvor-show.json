@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.02,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Luz colorida, fumaça no palco e câmera no louvor. A igreja virou show? Cristãos sinceros leem a mesma Bíblia e discordam. Escute os dois lados."
+    },
+    {
+      "id": "c2",
+      "text": "Lado sim, virou show. Para eles, quando o foco sai de Deus e vai para a plateia, o louvor vira entretenimento. Isaías vinte e nove diz: este povo me honra com os lábios, mas o coração está longe de mim."
+    },
+    {
+      "id": "c3",
+      "text": "E Jesus, em João quatro, diz que Deus procura adoradores em espírito e em verdade. Para esse lado, o que importa é o coração, e luz e fumaça podem distrair disso."
+    },
+    {
+      "id": "c4",
+      "text": "Lado não, não é show. O Salmo cento e cinquenta manda louvar com trombeta, harpa, tamborim, cordas, címbalos e dança. Davi dançou com todas as suas forças diante de Deus."
+    },
+    {
+      "id": "c5",
+      "text": "E no templo de Salomão, cento e vinte sacerdotes tocavam trombetas, com coro e músicos, e uma nuvem encheu a casa do Senhor. Para esse lado, beleza e estrutura também honram a Deus."
+    },
+    {
+      "id": "c6",
+      "text": "O detalhe: quando Jesus disse aquilo, a pergunta da mulher era sobre onde adorar: no monte ou em Jerusalém. Ele respondeu que o importante não é o lugar, é como. E os dois lados usam o mesmo versículo."
+    },
+    {
+      "id": "c7",
+      "text": "E você: o louvor da sua igreja é adoração ou show? Comenta com o versículo, marca quem vai discordar, e segue a arroba e cosdafe: todo dia um debate da fé."
+    }
+  ]
+}
