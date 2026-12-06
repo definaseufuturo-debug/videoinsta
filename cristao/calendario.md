@@ -43,7 +43,7 @@
 - [x] 03/12 19:00 ("cristao-2026-12-03-sabado-domingo", lousa de giz, voz Fish 4, 61 s + CTA) Sábado ou domingo: qual é o dia do Senhor? (Êx 20:8 x At 20:7)
 - [x] 04/12 19:00 ("cristao-2026-12-04-loteria-bet", lousa de giz, voz Fish 4, 60 s + CTA) Crente pode jogar na loteria ou em bet? (Pv 13:11, 1Tm 6:10)
 - [x] 05/12 19:00 ("cristao-2026-12-05-inferno-eterno", lousa de giz, voz Fish 4, 61 s + CTA) O inferno é eterno? (Mt 25:46 x leituras diferentes)
-- [ ] Louvor virou show? Fumaça, luz e palco na igreja (Jo 4:24)
+- [x] 06/12 19:00 ("cristao-2026-12-06-louvor-show", lousa de giz, voz Fish 4, 69 s + CTA) Louvor virou show? Fumaça, luz e palco na igreja (Jo 4:24)
 - [ ] Mulher crente pode usar calça? (Dt 22:5 e o contexto)
 - [ ] Cristão pode andar armado? (Lc 22:36 x Mt 26:52)
 - [ ] Jesus era pobre? (Lc 9:58 x Lc 8:3, Jo 19:23)

@@ -365,3 +365,4 @@
 - 2026-12-05 18:59 | jil-2026-12-04-dente-de-leite | jesusislove | yt 66aVXsDdUy4
 - 2026-12-05 19:56 | 2026-12-05-horario-de-verao | agendado | ok 18030296771926324 | yt ZJL5P-VXG78
 - 2026-12-06 00:27 | 2026-12-06-home-office | produção mindloop debate | agendado 2026-12-06T20:00 (home office x presencial; fontes WeWork, Michael Page, Nature)
+- 2026-12-06 02:00 | produção cristã | IG: 2 vídeos na fila (07:00 cristao-2026-12-06-ladrao-cruz, 19:00 cristao-2026-12-06-louvor-show; modo debate, lousa de giz, Fish voz 4). JesusIsLove: nada produzido (regra de parada de 6 Shorts abaixo de 3 mil segue sem decisão do Jonas; pôster escuro do prompt está superado pelo CLAUDE.md). Versículos citados de memória (ARC); a vírgula de Lc 23:43 (grego sem pontuação) e 2Cr 5:12-14 não conferidos em 2ª página lida.
