@@ -364,3 +364,4 @@
 - 2026-12-05 18:59 | cristao-2026-12-05-inferno-eterno | cristao | ok 18120383105331326
 - 2026-12-05 18:59 | jil-2026-12-04-dente-de-leite | jesusislove | yt 66aVXsDdUy4
 - 2026-12-05 19:56 | 2026-12-05-horario-de-verao | agendado | ok 18030296771926324 | yt ZJL5P-VXG78
+- 2026-12-06 00:27 | 2026-12-06-home-office | produção mindloop debate | agendado 2026-12-06T20:00 (home office x presencial; fontes WeWork, Michael Page, Nature)

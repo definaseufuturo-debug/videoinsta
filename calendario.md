@@ -32,7 +32,7 @@
 - [x] Alugar ou comprar casa: a conta que ninguém faz (produzido 03/12; FipeZap via Suno e Exame + Copom Selic 13,75%)
 - [x] (assunto quente 04/12) Proibir ultraprocessados na escola: certo ou exagero? (CAS do Senado, 02/12/2026, PL 4.501/2020)
 - [x] Horário de verão devia voltar? (produzido 05/12; ONS 2024, economia 2013 x 2016/17, Datafolha 47x47)
-- [ ] Home office ou presencial: quem produz mais? (estudos)
+- [x] Home office ou presencial: quem produz mais? (produzido 06/12; WeWork 2026, Michael Page 2025, Bloom/Nature 2024)
 - [ ] Carro elétrico chinês: bom pro bolso ou ruim pra indústria brasileira?
 - [ ] Energia nuclear: o Brasil devia construir mais usinas?
 - [ ] Aposentadoria aos 65: o Brasil comparado com o mundo

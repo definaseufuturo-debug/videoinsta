@@ -1,0 +1,57 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "DEBATE (dom 06/12): próximo da Fila DEBATE, prometido no CTA de ontem. Fontes: (1) WeWork+Offerwise 'A Experiência Laboral 2026 no Brasil', 2.500 profissionais urbanos (InfoMoney): 60% trabalham presencialmente, 79% deles por imposição da empresa, 42% escolheriam presencial; entre quem valoriza o escritório 55% integração da equipe e 49% relacionamento. (2) Michael Page via Forbes Brasil 08/05/2025, ~6,8 mil profissionais + 97 líderes: 48,6% dizem render mais em casa, 40,5% indiferente ao local, 10,8% piora; modelo ideal: 27% híbrido 2 dias de home, 24,3% 100% remoto, 21,6% 3 dias fora, 8,1% presencial todo dia; 35% dos líderes defensores do presencial citam cultura. (3) Bloom et al., Nature 2024 / Stanford News 06/2024, experimento Trip.com, 1.600+ funcionários, 6 meses: híbrido sem efeito na produtividade e promoções iguais; demissões -33% (só não gerentes).",
+ "fish": {
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.2,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Home office ou presencial: quem produz mais?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.4,
+   "text": "No Brasil, sessenta por cento dos profissionais trabalham no escritório. E para setenta e nove por cento deles, foi uma imposição da empresa."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.4,
+   "text": "Lado A, home office. Quarenta e oito por cento dizem render mais em casa. Só onze por cento, menos. E num experimento com mil e seiscentos funcionários, o híbrido não mudou a produtividade, e as demissões caíram um terço."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.4,
+   "text": "Lado B, presencial. Entre quem valoriza o escritório, cinquenta e cinco por cento citam a integração da equipe, e quarenta e nove, o relacionamento."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.4,
+   "text": "O dado que incomoda os dois: o modelo ideal mais escolhido é o híbrido. Só oito por cento querem o escritório todo dia. E vinte e quatro por cento querem remoto total."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: carro elétrico chinês. Segue pra não perder."
+  }
+ ],
+ "tailAfterLastClip": 1.6,
+ "keywords": []
+}
