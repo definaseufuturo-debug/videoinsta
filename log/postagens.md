@@ -372,3 +372,4 @@
 - 2026-12-06 14:50 | jil-coletanea-6 | jesusislove-longo | yt FCCCtCGK5y8 | capa ok
 - 2026-12-06 21:56 | cristao-2026-12-06-louvor-show | cristao | ok 18032524121699176
 - 2026-12-06 21:56 | - | jesusislove | nada na fila (proximo --conta jesusislove vazio); YouTube não postou
+- 2026-12-06 19:57 | 2026-12-05-gta6-sogra-parte2 | agendado | ok 18128620294902948 | yt (pendente)
