@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Home office ou presencial: quem produz mais?"
+    },
+    {
+      "id": "c2",
+      "text": "No Brasil, sessenta por cento dos profissionais trabalham no escritório. E para setenta e nove por cento deles, foi uma imposição da empresa."
+    },
+    {
+      "id": "c3",
+      "text": "Lado A, home office. Quarenta e oito por cento dizem render mais em casa. Só onze por cento dizem render menos. E num experimento com mil e seiscentos funcionários, o híbrido não mudou a produtividade, e as demissões caíram um terço."
+    },
+    {
+      "id": "c4",
+      "text": "Lado B, presencial. Entre quem valoriza o escritório, cinquenta e cinco por cento citam a integração da equipe, e quarenta e nove, o relacionamento. E trinta e cinco por cento dos líderes que defendem o presencial citam a cultura da empresa."
+    },
+    {
+      "id": "c5",
+      "text": "O dado que incomoda os dois: o modelo ideal mais escolhido é o híbrido. Só oito por cento querem o escritório todo dia. E vinte e quatro por cento querem remoto total."
+    },
+    {
+      "id": "c6",
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: carro elétrico chinês, bom pro bolso ou ruim pra indústria? Segue pra não perder."
+    }
+  ]
+}
