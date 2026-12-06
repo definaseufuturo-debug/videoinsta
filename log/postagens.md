@@ -369,3 +369,4 @@
 - 2026-12-06 06:56 | cristao-2026-12-06-ladrao-cruz | cristao | ok 17994597114079476
 - 2026-12-06 06:56 | jesusislove | nada na fila (proximo --conta jesusislove vazio); YouTube não postou
 - 2026-12-06 11:53 | - | cristao+jesusislove | nada nas filas (IG próximo 19:00 cristao-2026-12-06-louvor-show; YT vazio)
+- 2026-12-06 14:50 | jil-coletanea-6 | jesusislove-longo | yt FCCCtCGK5y8 | capa ok
