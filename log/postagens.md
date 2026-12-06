@@ -368,3 +368,4 @@
 - 2026-12-06 02:00 | produção cristã | IG: 2 vídeos na fila (07:00 cristao-2026-12-06-ladrao-cruz, 19:00 cristao-2026-12-06-louvor-show; modo debate, lousa de giz, Fish voz 4). JesusIsLove: nada produzido (regra de parada de 6 Shorts abaixo de 3 mil segue sem decisão do Jonas; pôster escuro do prompt está superado pelo CLAUDE.md). Versículos citados de memória (ARC); a vírgula de Lc 23:43 (grego sem pontuação) e 2Cr 5:12-14 não conferidos em 2ª página lida.
 - 2026-12-06 06:56 | cristao-2026-12-06-ladrao-cruz | cristao | ok 17994597114079476
 - 2026-12-06 06:56 | jesusislove | nada na fila (proximo --conta jesusislove vazio); YouTube não postou
+- 2026-12-06 11:53 | - | cristao+jesusislove | nada nas filas (IG próximo 19:00 cristao-2026-12-06-louvor-show; YT vazio)
