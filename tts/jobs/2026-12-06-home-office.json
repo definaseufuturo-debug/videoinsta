@@ -1,5 +1,5 @@
 {
-  "status": "pronto",
+  "status": "pendente",
   "voice": "c9d3da0bdf61417d929dc67966e4befe",
   "speed": 1.2,
   "model": "s2.1-pro-free",
@@ -15,11 +15,11 @@
     },
     {
       "id": "c3",
-      "text": "Lado A, home office. Quarenta e oito por cento dizem render mais em casa. Só onze por cento dizem render menos. E num experimento com mil e seiscentos funcionários, o híbrido não mudou a produtividade, e as demissões caíram um terço."
+      "text": "Lado A, home office. Quarenta e oito por cento dizem render mais em casa. Só onze por cento, menos. E num experimento com mil e seiscentos funcionários, o híbrido não mudou a produtividade, e as demissões caíram um terço."
     },
     {
       "id": "c4",
-      "text": "Lado B, presencial. Entre quem valoriza o escritório, cinquenta e cinco por cento citam a integração da equipe, e quarenta e nove, o relacionamento. E trinta e cinco por cento dos líderes que defendem o presencial citam a cultura da empresa."
+      "text": "Lado B, presencial. Entre quem valoriza o escritório, cinquenta e cinco por cento citam a integração da equipe, e quarenta e nove, o relacionamento."
     },
     {
       "id": "c5",
@@ -27,7 +27,7 @@
     },
     {
       "id": "c6",
-      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: carro elétrico chinês, bom pro bolso ou ruim pra indústria? Segue pra não perder."
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: carro elétrico chinês. Segue pra não perder."
     }
   ]
 }
