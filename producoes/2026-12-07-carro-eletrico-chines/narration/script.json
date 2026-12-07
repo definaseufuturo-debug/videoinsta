@@ -1,0 +1,57 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "DEBATE (seg 07/12): Fila DEBATE, prometido no CTA de ontem. Fontes: (1) Vrum/Fenabrave nov/2026 (vrum.com.br, 12/2026): eletrificados 28,3% das vendas em nov/2026 (62.235 un.) vs 14,2% em nov/2025; BEV jan-nov 2026 208.961 vs 67.875 em 2025 (mais que triplo); BYD ~62,29% dos BEVs; 9 das 21 marcas mais vendidas em nov/2026 sao chinesas (Vrum, 04/12/2026, Fenabrave). (2) Autopapo 02/07/2026 + Olhar Digital 24/06/2026: Gecex-Camex renovou em 23/06/2026 cota de US$ 463 mi com aliquota zero para kits CKD/SKD ate 31/12/2026; carro pronto importado passou de 25% para 35% em 01/07/2026; a partir de 01/01/2027 CKD e SKD pagam 35%; MDIC liga a medida a BYD (Camacari-BA, SKD migrando para CKD) e justifica por descarbonizacao e renovacao da frota; Anfavea diz que a decisao foi sem consulta e prejudica trabalhadores, fabricantes e autopecas; Fiesp preocupada; efeito no preco ao consumidor incerto. Canaltech confirma 35% em jan/2027.",
+ "fish": {
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.2,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Carro elétrico chinês: bom pro seu bolso, ou ruim pra indústria brasileira?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.4,
+   "text": "Em novembro, vinte e oito por cento dos carros vendidos no Brasil eram eletrificados. Um ano antes, eram quatorze. E a BYD tem seis em cada dez elétricos a bateria."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.4,
+   "text": "Lado A, bolso. Os elétricos a bateria venderam duzentos e nove mil em onze meses, mais que o triplo do ano passado. E nove das vinte e uma marcas mais vendidas já são chinesas. Quem defende diz: mais concorrência pressiona o preço."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.4,
+   "text": "Lado B, indústria. O governo zerou o imposto dos kits desmontados, e o carro pronto paga trinta e cinco. A Anfavea, das montadoras, diz que isso prejudica trabalhadores e autopeças. O governo diz que reduz emissões, e a BYD já monta na Bahia."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.4,
+   "text": "O dado que incomoda os dois: em primeiro de janeiro, o imposto dos kits também sobe para trinta e cinco por cento. O benefício acaba. E o preço? Depende de cada marca."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: energia nuclear. Segue pra não perder."
+  }
+ ],
+ "tailAfterLastClip": 1.2,
+ "keywords": []
+}

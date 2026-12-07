@@ -374,3 +374,4 @@
 - 2026-12-06 21:56 | - | jesusislove | nada na fila (proximo --conta jesusislove vazio); YouTube não postou
 - 2026-12-06 19:57 | 2026-12-05-gta6-sogra-parte2 | agendado | ok 18128620294902948 | yt IaNLA4YLUK8
 - 2026-12-06 21:55 | 2026-12-06-gta6-sogra-parte3 | produção mindloop (humor, pedido do Jonas) | gta6 parte 3 agendado 2026-12-07 18:30; parte 2 já postada (IG 18128620294902948, yt IaNLA4YLUK8)
+- 2026-12-07 00:30 | 2026-12-07-carro-eletrico-chines | produção mindloop B3 debate | pilar seg (geopolítica) cedeu à Fila DEBATE; carro elétrico chinês, Fish voz jovem, 49 s + cartão, na fila 19:00. Amanhã (CTA): energia nuclear.
