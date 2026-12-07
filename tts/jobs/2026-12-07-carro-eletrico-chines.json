@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Carro elétrico chinês: bom pro seu bolso, ou ruim pra indústria brasileira?"
+    },
+    {
+      "id": "c2",
+      "text": "Em novembro, vinte e oito por cento dos carros vendidos no Brasil eram eletrificados. Um ano antes, eram quatorze. E a BYD tem seis em cada dez elétricos a bateria."
+    },
+    {
+      "id": "c3",
+      "text": "Lado A, bolso. Os elétricos a bateria venderam duzentos e nove mil em onze meses, mais que o triplo do ano passado. E nove das vinte e uma marcas mais vendidas já são chinesas. Para quem defende, mais concorrência pressiona o preço."
+    },
+    {
+      "id": "c4",
+      "text": "Lado B, indústria. O governo zerou o imposto dos kits desmontados, enquanto o carro pronto paga trinta e cinco por cento. A Anfavea, das montadoras, diz que isso prejudica trabalhadores e autopeças. O governo diz que ajuda a reduzir emissões, e a BYD já monta carros na Bahia."
+    },
+    {
+      "id": "c5",
+      "text": "O dado que incomoda os dois: em primeiro de janeiro, o imposto dos kits também sobe para trinta e cinco por cento. O benefício acaba. E se o preço sobe, depende de cada marca."
+    },
+    {
+      "id": "c6",
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: energia nuclear. Segue pra não perder."
+    }
+  ]
+}
