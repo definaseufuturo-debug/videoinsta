@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.12,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Ele não aprendeu isso na escola. Aprendeu olhando para você."
+    },
+    {
+      "id": "c2",
+      "text": "Aos três anos, ele anda igualzinho ao pai e segura o copo do mesmo jeito."
+    },
+    {
+      "id": "c3",
+      "text": "Aos oito, pega o celular do mesmo jeito que você. Ninguém precisou ensinar."
+    },
+    {
+      "id": "c4",
+      "text": "Aos treze, responde tá bom com a mesma voz cansada que você usava."
+    },
+    {
+      "id": "c5",
+      "text": "Por isso não precisa ser perfeito. Precisa ser visto pedindo desculpa, porque ele aprende isso também."
+    },
+    {
+      "id": "c6",
+      "text": "Sede meus imitadores, como também eu sou de Cristo. Primeira aos Coríntios, capítulo onze, versículo um."
+    },
+    {
+      "id": "c7",
+      "text": "Você percebe o que ele copia de você? Comenta e marca quem precisa ver isso."
+    }
+  ]
+}
