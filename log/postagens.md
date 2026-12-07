@@ -379,3 +379,4 @@
 - 2026-12-07 09:56 | cristao-2026-12-07-abraao-isaque | agendado (cristao, rodada F) | ok 18428023477158541
 - 2026-12-07 09:56 | - | jesusislove | nada na fila (proximo --conta jesusislove vazio); YouTube não postou
 - 2026-12-07 11:53 | - | cristao + jesusislove | nada para postar agora (rodada F/G). cristao: proximo é cristao-2026-12-07-calca às 19:00, ainda não é hora. jesusislove: fila vazia (0 pendentes, reserva 0), o Short das 12:00 não sai hoje
+- 2026-12-07 14:41 | cristao-2026-12-07-perdao | cristao (pedido manual do Jonas, 'pode postar agora') | ok 18381914983208272 (Instagram @e_cosdafe; piloto JesusIsLove 'O perdão de Deus', Salmos 103:12, narração Fish 4, 34,8 s com cartão; fora do formato de 60 a 90 s do perfil)
