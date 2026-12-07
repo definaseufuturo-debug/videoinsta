@@ -44,7 +44,7 @@
 - [x] 04/12 19:00 ("cristao-2026-12-04-loteria-bet", lousa de giz, voz Fish 4, 60 s + CTA) Crente pode jogar na loteria ou em bet? (Pv 13:11, 1Tm 6:10)
 - [x] 05/12 19:00 ("cristao-2026-12-05-inferno-eterno", lousa de giz, voz Fish 4, 61 s + CTA) O inferno é eterno? (Mt 25:46 x leituras diferentes)
 - [x] 06/12 19:00 ("cristao-2026-12-06-louvor-show", lousa de giz, voz Fish 4, 69 s + CTA) Louvor virou show? Fumaça, luz e palco na igreja (Jo 4:24)
-- [ ] Mulher crente pode usar calça? (Dt 22:5 e o contexto)
+- [x] 07/12 19:00 ("cristao-2026-12-07-calca", lousa de giz, voz Fish 4, 68 s + CTA) Mulher crente pode usar calça? (Dt 22:5 e o contexto)
 - [ ] Cristão pode andar armado? (Lc 22:36 x Mt 26:52)
 - [ ] Jesus era pobre? (Lc 9:58 x Lc 8:3, Jo 19:23)
 
@@ -64,6 +64,13 @@
 - [x] 04/12 07:00 ("cristao-2026-12-04-nao-julgueis", lousa de giz, voz Fish 4, 61 s + CTA) "Não julgueis": cristão não pode julgar ninguém? (Mt 7:1 x Jo 7:24)
 - [x] 05/12 07:00 ("cristao-2026-12-05-deus-arrependeu", lousa de giz, voz Fish 4, 61 s + CTA) Deus se arrependeu de ter feito o homem? (Gn 6:6)
 - [x] 06/12 07:00 ("cristao-2026-12-06-ladrao-cruz", lousa de giz, voz Fish 4, 71 s + CTA) O ladrão na cruz foi salvo sem batismo e sem igreja (Lc 23:39-43)
+- [x] 07/12 07:00 ("cristao-2026-12-07-abraao-isaque", lousa de giz, voz Fish 4, 74 s + CTA) Deus pediu que Abraão sacrificasse Isaque: teste de fé ou ordem difícil? (Gn 22, Hb 11:19, Jr 7:31) — fila nova, a anterior acabou
+- [ ] Paulo mandou os escravos obedecerem aos senhores: a Bíblia apoia a escravidão? (Ef 6:5, Fm 15-16)
+- [ ] Deus criou o mal? (Is 45:7)
+- [ ] Caim casou com quem? De onde vieram as mulheres? (Gn 4:17, 5:4)
+- [ ] Jesus disse que ia voltar logo: e passaram 2 mil anos (Mt 16:28, 2Pe 3:8)
+- [ ] A mulher de Ló virou estátua de sal (Gn 19:26)
+- [ ] Davi, "homem segundo o coração de Deus", matou Urias (At 13:22, 2Sm 11)
 
 ## DIVISÃO DOS CANAIS (desde 02/11/2026, decisão do Jonas)
 | Canal | O que posta | Quando |
