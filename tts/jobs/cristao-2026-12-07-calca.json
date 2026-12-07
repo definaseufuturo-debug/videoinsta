@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.02,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Mulher crente pode usar calça? Tem igreja que proíbe, e a base é um versículo de Deuteronômio. Cristãos sinceros leem o mesmo texto e discordam. Escute os dois lados."
+    },
+    {
+      "id": "c2",
+      "text": "Lado não, não pode. Deuteronômio vinte e dois, cinco: a mulher não vestirá roupa de homem, nem o homem vestirá veste de mulher, porque abominação é ao Senhor. Para esse lado, a Bíblia manda manter a distinção entre os sexos até no vestir."
+    },
+    {
+      "id": "c3",
+      "text": "E dizem que a regra não tem prazo de validade. Para esse lado, o princípio é permanente, e obedecer até no detalhe é uma forma de respeitar a Deus."
+    },
+    {
+      "id": "c4",
+      "text": "Lado sim, pode. Para esse lado, o que estava em jogo era o disfarce. Em Israel, homens e mulheres usavam túnicas e mantos parecidos, então o versículo não falava de calça."
+    },
+    {
+      "id": "c5",
+      "text": "Muitos estudiosos ligam o texto a rituais pagãos e a enganos. E lembram que o mesmo capítulo manda colocar parapeito no terraço e proíbe misturar lã e linho, regras que ninguém aplica do mesmo jeito hoje."
+    },
+    {
+      "id": "c6",
+      "text": "O detalhe: o versículo fala de roupa de homem e de mulher, mas a Bíblia nunca descreve o corte de cada peça. Então sobra a pergunta: Deus quis proteger a peça de roupa, ou o coração de quem veste?"
+    },
+    {
+      "id": "c7",
+      "text": "E você: pode ou não pode? Comenta com a sua resposta e o versículo, marca quem vai discordar, e segue a arroba e cosdafe: todo dia um debate da fé."
+    }
+  ]
+}
