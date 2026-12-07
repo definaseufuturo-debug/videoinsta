@@ -382,3 +382,4 @@
 - 2026-12-07 14:41 | cristao-2026-12-07-perdao | cristao (pedido manual do Jonas, 'pode postar agora') | ok 18381914983208272 (Instagram @e_cosdafe; piloto JesusIsLove 'O perdão de Deus', Salmos 103:12, narração Fish 4, 34,8 s com cartão; fora do formato de 60 a 90 s do perfil)
 - 2026-12-07 19:11 | cristao-2026-12-07-calca | cristao | ok 17941608699125269 | (YouTube JesusIsLove: fila vazia, nada para postar)
 - 2026-12-07 19:14 | 2026-12-06-home-office | agendado (atraso de 2026-12-06 20:00, tarefa agendada) | ok 18132994492872405 | yt aX2pQGvZK7s
+- 2026-12-07 19:27 | 2026-12-06-gta6-sogra-parte3 | agendado (pedido manual do Jonas, 'posta agora') | ok 18091956320300647 (IG @mindloop_u)
