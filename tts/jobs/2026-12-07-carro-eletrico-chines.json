@@ -1,5 +1,5 @@
 {
-  "status": "pronto",
+  "status": "pendente",
   "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
   "speed": 1.2,
   "model": "s2.1-pro-free",
@@ -15,15 +15,15 @@
     },
     {
       "id": "c3",
-      "text": "Lado A, bolso. Os elétricos a bateria venderam duzentos e nove mil em onze meses, mais que o triplo do ano passado. E nove das vinte e uma marcas mais vendidas já são chinesas. Para quem defende, mais concorrência pressiona o preço."
+      "text": "Lado A, bolso. Os elétricos a bateria venderam duzentos e nove mil em onze meses, mais que o triplo do ano passado. E nove das vinte e uma marcas mais vendidas já são chinesas. Quem defende diz: mais concorrência pressiona o preço."
     },
     {
       "id": "c4",
-      "text": "Lado B, indústria. O governo zerou o imposto dos kits desmontados, enquanto o carro pronto paga trinta e cinco por cento. A Anfavea, das montadoras, diz que isso prejudica trabalhadores e autopeças. O governo diz que ajuda a reduzir emissões, e a BYD já monta carros na Bahia."
+      "text": "Lado B, indústria. O governo zerou o imposto dos kits desmontados, e o carro pronto paga trinta e cinco. A Anfavea, das montadoras, diz que isso prejudica trabalhadores e autopeças. O governo diz que reduz emissões, e a BYD já monta na Bahia."
     },
     {
       "id": "c5",
-      "text": "O dado que incomoda os dois: em primeiro de janeiro, o imposto dos kits também sobe para trinta e cinco por cento. O benefício acaba. E se o preço sobe, depende de cada marca."
+      "text": "O dado que incomoda os dois: em primeiro de janeiro, o imposto dos kits também sobe para trinta e cinco por cento. O benefício acaba. E o preço? Depende de cada marca."
     },
     {
       "id": "c6",
