@@ -1,0 +1,65 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate da fé (19:00): Lc 22:36-38, Êx 22:2-3, Mt 26:52, Mt 5:39 (ARC, de memória). 2ª fonte lida: gotquestions EN (sell-cloak-buy-sword: aviso de tempos difíceis x defesa; 'basta' é debatido; Êx 22:2-3; Mt 26:52). Neutro: sem política, sem nome de pessoa ou igreja, não trata de lei de armas.",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.05,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Cristão pode andar armado? Jesus mandou comprar espada. E, na mesma noite, mandou guardar a espada. Quem crê na mesma Bíblia discorda. Escute os dois lados."
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.6,
+   "text": "Lado sim. Lucas vinte e dois, trinta e seis: o que não tem espada, venda a sua capa e compre uma. Para esse lado, Jesus avisou que viriam dias perigosos, e se preparar não é falta de fé."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.6,
+   "text": "E lembram Êxodo vinte e dois, dois: quem fere um ladrão que arromba a casa de noite não é culpado pelo sangue. Para eles, proteger a família é dever."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.6,
+   "text": "Lado não. Mateus vinte e seis, cinquenta e dois: Pedro puxa a espada, e Jesus manda guardar, porque quem lança mão da espada, à espada morrerá."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.6,
+   "text": "Esse lado lembra também: se alguém te bater numa face, ofereça a outra. E os primeiros discípulos enfrentaram a perseguição sem formar exército."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.6,
+   "text": "O detalhe: os discípulos mostraram duas espadas, e Jesus disse: basta. Duas, para onze homens? Uns entendem: já é suficiente. Outros: chega dessa conversa, vocês não entenderam. E Êxodo continua: se o sol já tinha nascido, matar o ladrão era culpa."
+  },
+  {
+   "id": "c7",
+   "scene": 7,
+   "minStart": 0,
+   "gapAfterPrev": 0.6,
+   "text": "E você: pode ou não pode? Comenta com a sua resposta e o versículo, marca quem vai discordar, e segue a arroba e cosdafe: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 2.0,
+ "keywords": []
+}
