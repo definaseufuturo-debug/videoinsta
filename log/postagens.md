@@ -387,3 +387,4 @@
 - 2026-12-08 02:00 | produção cristã | IG: 2 vídeos na fila (07:00 cristao-2026-12-08-escravos, 19:00 cristao-2026-12-08-armado; modo debate, lousa de giz, Fish voz 4, 70 s e 66 s com cartão). Fila DEBATE DA FÉ acabou: 4 temas novos no calendário. JesusIsLove: nada produzido (regra de parada de 6 Shorts abaixo de 3 mil segue sem decisão do Jonas registrada; pilotos de 07/12 não entraram na fila do YouTube). Prompt agendado cita Palavra da Manhã/pôster escuro, superado pelo CLAUDE.md. Versículos citados de memória (ARC); 2ª fonte lida: gotquestions (PT escravidão; EN espada) e history.com (Bíblia dos escravos 1807).
 - 2026-12-08 09:56 | cristao-2026-12-08-escravos | cristao | ok 18168243034428314
 - 2026-12-08 09:56 | jesusislove | nada na fila (YouTube)
+- 2026-12-08 11:53 | - | cristao+jesusislove | nada nas filas
