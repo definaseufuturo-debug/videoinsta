@@ -34,6 +34,7 @@
 - [x] Horário de verão devia voltar? (produzido 05/12; ONS 2024, economia 2013 x 2016/17, Datafolha 47x47)
 - [x] Home office ou presencial: quem produz mais? (produzido 06/12; WeWork 2026, Michael Page 2025, Bloom/Nature 2024)
 - [x] Carro elétrico chinês: bom pro bolso ou ruim pra indústria brasileira? (produzido 07/12; Fenabrave via Vrum nov/2026 + Gecex-Camex via Autopapo/Olhar Digital)
+- [x] (assunto quente 08/12) Maioridade penal aos 16: reduzir ou manter? (PEC 32/2015, votação na comissão da Câmara em 08/12)
 - [ ] Energia nuclear: o Brasil devia construir mais usinas?
 - [ ] Aposentadoria aos 65: o Brasil comparado com o mundo
 - [ ] Serviço militar obrigatório devia acabar? (como é nos outros países)

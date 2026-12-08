@@ -1,0 +1,18 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "DEBATE (ter 08/12): assunto quente ganhou da fila (energia nuclear) e do pilar de terca. PEC 32/2015, maioridade penal 18 -> 16. Fontes: (1) NC News 07/12/2026 e Transmissao Politica 07/12/2026: comissao especial da Camara marcou a votacao do parecer para 08/12; pena em unidade separada de adultos; plenario (2 turnos, 308 votos) e Senado; hoje internacao de no maximo 3 anos (ECA art. 121). (2) Datafolha 13-14/10/2026 (2.520 entrevistas, margem 2 pp): 80% a favor, 18% contra (NC News 17/10/2026; Revista Oeste e O Senadinho com o mesmo numero). (3) UNICEF Brasil (comunicado) e Exame: nenhum dos 19 paises do G20 tem maioridade penal abaixo de 18; 7 tem excecoes; Brasil responsabiliza a partir dos 12. (4) Forum Brasileiro de Seguranca Publica, Anuario 2026 (via Jornal de Brasilia, Sou Brasilia, Brasil em Folhas): internados 26,8 mil (2015) -> 12,2 mil (2025), -54,5%; roubo 29,1% e trafico 27,9% no meio fechado.",
+ "say": { "G20": "gê vinte" },
+ "fish": { "voice": "c9d3da0bdf61417d929dc67966e4befe", "speed": 1.2, "model": "s2.1-pro-free" },
+ "clips": [
+  { "id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Aos dezesseis anos, alguém deve responder por crime como adulto?" },
+  { "id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.4, "text": "A comissão da Câmara marcou para oito de dezembro a votação que baixa a maioridade penal de dezoito para dezesseis. A pena seria separada dos adultos." },
+  { "id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.4, "text": "Lado A, reduzir. Oitenta por cento dos brasileiros são a favor, diz o Datafolha. Hoje, a internação dura no máximo três anos. E quem defende diz: se já pode votar, pode responder." },
+  { "id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.4, "text": "Lado B, manter. Nenhum país do G20 tem maioridade abaixo de dezoito, diz o Unicef, mas sete abrem exceções. O Brasil já responsabiliza a partir dos doze. E quem é contra diz que prisão aproxima o jovem do crime." },
+  { "id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.4, "text": "O dado que complica os dois: os adolescentes internados caíram de vinte e seis mil para doze mil em dez anos. Mas isso sozinho não prova que o crime caiu." },
+  { "id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.45, "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: energia nuclear. Segue pra não perder." }
+ ],
+ "tailAfterLastClip": 1.2,
+ "keywords": []
+}

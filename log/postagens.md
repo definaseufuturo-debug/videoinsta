@@ -383,3 +383,4 @@
 - 2026-12-07 19:11 | cristao-2026-12-07-calca | cristao | ok 17941608699125269 | (YouTube JesusIsLove: fila vazia, nada para postar)
 - 2026-12-07 19:14 | 2026-12-06-home-office | agendado (atraso de 2026-12-06 20:00, tarefa agendada) | ok 18132994492872405 | yt aX2pQGvZK7s
 - 2026-12-07 19:27 | 2026-12-06-gta6-sogra-parte3 | agendado (pedido manual do Jonas, 'posta agora') | ok 18091956320300647 | yt vVZ-J9f7H3E
+- 2026-12-08 00:24 | 2026-12-08-maioridade-penal | produção mindloop B3 debate | assunto quente (votação da PEC 32/2015 na comissão da Câmara em 08/12) ganhou da fila (energia nuclear segue como 'amanhã') e do pilar de terça; Fish voz masculina, 53,5 s + cartão, na fila 19:00. ATENÇÃO: 2026-12-07-carro-eletrico-chines ainda pendente e sai antes na fila.
