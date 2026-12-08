@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.05,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Cristão pode andar armado? Jesus mandou comprar espada. E, na mesma noite, mandou guardar a espada. Quem crê na mesma Bíblia discorda. Escute os dois lados."
+    },
+    {
+      "id": "c2",
+      "text": "Lado sim. Lucas vinte e dois, trinta e seis: o que não tem espada, venda a sua capa e compre uma. Para esse lado, Jesus avisou que viriam dias perigosos, e se preparar não é falta de fé."
+    },
+    {
+      "id": "c3",
+      "text": "E lembram Êxodo vinte e dois, dois: quem fere um ladrão que arromba a casa de noite não é culpado pelo sangue. Para eles, proteger a família é dever."
+    },
+    {
+      "id": "c4",
+      "text": "Lado não. Mateus vinte e seis, cinquenta e dois: Pedro puxa a espada, e Jesus manda guardar, porque quem lança mão da espada, à espada morrerá."
+    },
+    {
+      "id": "c5",
+      "text": "Esse lado lembra também: se alguém te bater numa face, ofereça a outra. E os primeiros discípulos enfrentaram a perseguição sem formar exército."
+    },
+    {
+      "id": "c6",
+      "text": "O detalhe: os discípulos mostraram duas espadas, e Jesus disse: basta. Duas, para onze homens? Uns entendem: já é suficiente. Outros: chega dessa conversa, vocês não entenderam. E Êxodo continua: se o sol já tinha nascido, matar o ladrão era culpa."
+    },
+    {
+      "id": "c7",
+      "text": "E você: pode ou não pode? Comenta com a sua resposta e o versículo, marca quem vai discordar, e segue a arroba e cosdafe: todo dia um debate da fé."
+    }
+  ]
+}
