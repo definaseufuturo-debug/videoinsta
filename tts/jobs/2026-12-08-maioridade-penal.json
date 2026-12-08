@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Aos dezesseis anos, alguém deve responder por crime como adulto?"
+    },
+    {
+      "id": "c2",
+      "text": "A comissão da Câmara marcou para oito de dezembro a votação que baixa a maioridade penal de dezoito para dezesseis. A pena seria separada dos adultos."
+    },
+    {
+      "id": "c3",
+      "text": "Lado A, reduzir. Oitenta por cento dos brasileiros são a favor, diz o Datafolha. Hoje, a internação dura no máximo três anos. E quem defende diz: se já pode votar, pode responder."
+    },
+    {
+      "id": "c4",
+      "text": "Lado B, manter. Nenhum país do gê vinte tem maioridade abaixo de dezoito, diz o Unicef, mas sete abrem exceções. O Brasil já responsabiliza a partir dos doze. E quem é contra diz que prisão aproxima o jovem do crime."
+    },
+    {
+      "id": "c5",
+      "text": "O dado que complica os dois: os adolescentes internados caíram de vinte e seis mil para doze mil em dez anos. Mas isso sozinho não prova que o crime caiu."
+    },
+    {
+      "id": "c6",
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: energia nuclear. Segue pra não perder."
+    }
+  ]
+}
