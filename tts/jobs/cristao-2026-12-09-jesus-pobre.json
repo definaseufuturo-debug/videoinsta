@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.05,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Jesus era pobre? Quase todo mundo responde que sim, mas a Bíblia mostra pistas nos dois sentidos. Ele dormia na casa dos outros e nasceu numa manjedoura. Só que também tinha amigos que bancavam o ministério. Vamos ver os dois lados."
+    },
+    {
+      "id": "c2",
+      "text": "Lado pobre. Em Lucas nove, cinquenta e oito, Jesus diz: as raposas têm covas, mas o Filho do Homem não tem onde reclinar a cabeça. E segunda Coríntios oito, nove: sendo rico, se fez pobre por amor de vocês."
+    },
+    {
+      "id": "c3",
+      "text": "E tem o dia do nascimento. Em Lucas dois, vinte e quatro, José e Maria levam duas rolinhas ao templo. Na lei, era a oferta de quem não podia pagar um cordeiro."
+    },
+    {
+      "id": "c4",
+      "text": "Lado não era miserável. Em Lucas oito, três, várias mulheres serviam a Jesus com os seus bens. Os discípulos tinham uma bolsa de dinheiro, e Judas cuidava dela. E em João dezenove, vinte e três, a túnica era sem costura, tecida de uma peça só."
+    },
+    {
+      "id": "c5",
+      "text": "O detalhe que quase ninguém conta: a Bíblia chama José e Jesus de tekton, palavra grega que quer dizer artesão, construtor. Não era o mais pobre da aldeia: era gente que trabalhava com as mãos."
+    },
+    {
+      "id": "c6",
+      "text": "Então há duas leituras. Uma diz: Jesus escolheu a simplicidade e viveu como os pobres. A outra diz: ele nunca passou fome por falta de provisão, e o problema nunca foi ter dinheiro, e sim amar o dinheiro."
+    },
+    {
+      "id": "c7",
+      "text": "E você: Jesus era pobre, sim ou não? Comenta com a sua resposta e o versículo, marca quem vai discordar, e segue a arroba e cosdafe: todo dia um debate da fé."
+    }
+  ]
+}
