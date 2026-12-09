@@ -396,3 +396,5 @@
 - 2026-12-09 02:20 | cristao-2026-12-09-jesus-pobre | produção cristão 19:00 | na fila (lousa de giz, voz Fish 4, 74 s + CTA)
 - 2026-12-09 02:30 | jil-2026-12-09-almoco-da-vo | produção jesusislove 12:00 | na fila (bonequinhos 30 s + CTA)
 - 2026-12-09 03:00 | jil-2026-12-09-carona-escola | produção jesusislove 19:00 | na fila (bonequinhos 30 s + CTA). Modelo de hoje usou CLAUDE.md (Momentos que passam, lousa de giz) em vez do pôster escuro do prompt, que está superado
+- 2026-12-09 06:56 | cristao-2026-12-09-deus-mal | cristao | ok 18232016080336517
+- 2026-12-09 06:56 | jesusislove | nada devido ainda (próximo: 12:00 jil-2026-12-09-almoco-da-vo) | sem post
