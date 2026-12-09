@@ -399,3 +399,4 @@
 - 2026-12-09 06:56 | cristao-2026-12-09-deus-mal | cristao | ok 18232016080336517
 - 2026-12-09 06:56 | jesusislove | nada devido ainda (próximo: 12:00 jil-2026-12-09-almoco-da-vo) | sem post
 - 2026-12-09 11:56 | jil-2026-12-09-almoco-da-vo | jesusislove | yt PQbmcqDS1mA (tarefa agendada; cristao sem vídeo na fila; job yt-post 48329337291)
+- 2026-12-09 18:58 | 2026-12-08-maioridade-penal | agendado | ok 18119625374037753 | yt 240sSGFrYx4 (publicador automático; Instagram pela ig_post.sh, Windsor não usado)
