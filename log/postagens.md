@@ -398,3 +398,4 @@
 - 2026-12-09 03:00 | jil-2026-12-09-carona-escola | produção jesusislove 19:00 | na fila (bonequinhos 30 s + CTA). Modelo de hoje usou CLAUDE.md (Momentos que passam, lousa de giz) em vez do pôster escuro do prompt, que está superado
 - 2026-12-09 06:56 | cristao-2026-12-09-deus-mal | cristao | ok 18232016080336517
 - 2026-12-09 06:56 | jesusislove | nada devido ainda (próximo: 12:00 jil-2026-12-09-almoco-da-vo) | sem post
+- 2026-12-09 11:56 | jil-2026-12-09-almoco-da-vo | jesusislove | yt PQbmcqDS1mA (tarefa agendada; cristao sem vídeo na fila; job yt-post 48329337291)
