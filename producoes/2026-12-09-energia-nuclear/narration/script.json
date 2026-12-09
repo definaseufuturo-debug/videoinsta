@@ -1,0 +1,18 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "DEBATE (qua 09/12): sem assunto quente melhor, pegou a Fila DEBATE (energia nuclear, prometido no video anterior; pilar de quarta = economia). Fontes: (1) InfoMoney e Eixos (nov/2025), estudo BNDES: concluir Angra 3 cerca de R$ 24 bi; abandonar R$ 22 a 26 bi; ~R$ 1 bi/ano parada; ~R$ 12 bi ja gastos; 66% de obra; tarifa R$ 778-817/MWh, abaixo do custo medio de outras termicas; operacao em 2033. (2) Gazeta do Povo 26/02/2026: mesmos custos; tarifa quase R$ 800/MWh, mais que o dobro de leiloes recentes; ~67%. (3) Cenario Energia 06/11/2026: governo condiciona decisao a PL de reestruturacao do setor nuclear. (4) EPE, BEN 2026 (ano 2025): nuclear 2,0%, hidraulica 51,2%, eolica 14,9%, solar 11,4%. (5) World Nuclear Association (07/12/2026): Franca 68,2% nuclear em 2025; mundo cerca de 9%.",
+ "say": {},
+ "fish": { "voice": "b1cab1f57b8d41aeb225d7d8bafc0806", "speed": 1.2, "model": "s2.1-pro-free" },
+ "clips": [
+  { "id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "O Brasil devia construir mais usinas nucleares?" },
+  { "id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.4, "text": "Angra três está parada, com cerca de dois terços da obra pronta. Em novembro, o governo disse que só decide depois de um novo projeto de lei." },
+  { "id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.4, "text": "Lado A, construir. A usina nuclear não depende de chuva nem de vento, e não solta carbono ao gerar. Na França, ela faz sessenta e oito por cento da eletricidade. No Brasil, só dois." },
+  { "id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.4, "text": "Lado B, não construir. A energia de Angra três sairia por quase oitocentos reais o megawatt-hora, mais que o dobro de leilões recentes. Vento e sol já fazem vinte e seis por cento. E ainda tem o lixo radioativo." },
+  { "id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.4, "text": "O dado que complica os dois: terminar custa cerca de vinte e quatro bilhões. Desistir, até vinte e seis. E parada, ela leva um bilhão por ano." },
+  { "id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.45, "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: aposentadoria aos sessenta e cinco. Segue pra não perder." }
+ ],
+ "tailAfterLastClip": 1.2,
+ "keywords": []
+}

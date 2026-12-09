@@ -35,7 +35,7 @@
 - [x] Home office ou presencial: quem produz mais? (produzido 06/12; WeWork 2026, Michael Page 2025, Bloom/Nature 2024)
 - [x] Carro elétrico chinês: bom pro bolso ou ruim pra indústria brasileira? (produzido 07/12; Fenabrave via Vrum nov/2026 + Gecex-Camex via Autopapo/Olhar Digital)
 - [x] (assunto quente 08/12) Maioridade penal aos 16: reduzir ou manter? (PEC 32/2015, votação na comissão da Câmara em 08/12)
-- [ ] Energia nuclear: o Brasil devia construir mais usinas?
+- [x] Energia nuclear: o Brasil devia construir mais usinas? (produzido 09/12; BNDES 11/2025, EPE BEN 2026, WNA 2025)
 - [ ] Aposentadoria aos 65: o Brasil comparado com o mundo
 - [ ] Serviço militar obrigatório devia acabar? (como é nos outros países)
 - [ ] Gorjeta de 10%: obrigação ou opção?
