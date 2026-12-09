@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "O Brasil devia construir mais usinas nucleares?"
+    },
+    {
+      "id": "c2",
+      "text": "Angra três está parada, com cerca de dois terços da obra pronta. Em novembro, o governo disse que só decide depois de um novo projeto de lei."
+    },
+    {
+      "id": "c3",
+      "text": "Lado A, construir. A usina nuclear não depende de chuva nem de vento, e não solta carbono ao gerar. Na França, ela faz sessenta e oito por cento da eletricidade. No Brasil, só dois."
+    },
+    {
+      "id": "c4",
+      "text": "Lado B, não construir. A energia de Angra três sairia por quase oitocentos reais o megawatt-hora, mais que o dobro de leilões recentes. Vento e sol já fazem vinte e seis por cento. E ainda tem o lixo radioativo."
+    },
+    {
+      "id": "c5",
+      "text": "O dado que complica os dois: terminar custa cerca de vinte e quatro bilhões. Desistir, até vinte e seis. E parada, ela leva um bilhão por ano."
+    },
+    {
+      "id": "c6",
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: aposentadoria aos sessenta e cinco. Segue pra não perder."
+    }
+  ]
+}
