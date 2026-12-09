@@ -70,7 +70,7 @@
 - [x] 06/12 07:00 ("cristao-2026-12-06-ladrao-cruz", lousa de giz, voz Fish 4, 71 s + CTA) O ladrão na cruz foi salvo sem batismo e sem igreja (Lc 23:39-43)
 - [x] 07/12 07:00 ("cristao-2026-12-07-abraao-isaque", lousa de giz, voz Fish 4, 74 s + CTA) Deus pediu que Abraão sacrificasse Isaque: teste de fé ou ordem difícil? (Gn 22, Hb 11:19, Jr 7:31) — fila nova, a anterior acabou
 - [x] 08/12 07:00 ("cristao-2026-12-08-escravos", lousa de giz, voz Fish 4, 67 s + CTA) Paulo mandou os escravos obedecerem aos senhores: a Bíblia apoia a escravidão? (Ef 6:5, Fm 15-16)
-- [ ] Deus criou o mal? (Is 45:7)
+- [x] 09/12 07:00 ("cristao-2026-12-09-deus-mal", lousa de giz, voz Fish 4, 69 s + CTA) Deus criou o mal? (Is 45:7)
 - [ ] Caim casou com quem? De onde vieram as mulheres? (Gn 4:17, 5:4)
 - [ ] Jesus disse que ia voltar logo: e passaram 2 mil anos (Mt 16:28, 2Pe 3:8)
 - [ ] A mulher de Ló virou estátua de sal (Gn 19:26)

@@ -392,3 +392,4 @@
 - 2026-12-08 19:02 | cristao-2026-12-08-armado | cristao | ok 17909585604351821
 - 2026-12-08 19:02 | jesusislove | nada na fila (YouTube)
 - 2026-12-09 00:22 | 2026-12-09-energia-nuclear | produção mindloop B3 debate | Fila DEBATE (energia nuclear, prometido ontem); Fish voz jovem, 43 s + cartão, na fila 09/12 19:00. ATENÇÃO: 2026-12-08-maioridade-penal ainda pendente e sai antes na fila.
+- 2026-12-09 02:00 | cristao-2026-12-09-deus-mal | produção cristão 07:00 | na fila (lousa de giz, voz Fish 4, 69 s + CTA)
