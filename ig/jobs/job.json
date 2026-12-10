@@ -1,13 +1,9 @@
 {
   "conta": "mindloop",
   "tipo": "video",
-  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-08-maioridade-penal.mp4",
-  "caption": "Aos 16 anos, alguém deve responder por crime como adulto? ⚖️\n\nQuem defende a redução cita o apoio de 80% dos brasileiros (Datafolha, out/2026) e o limite atual de 3 anos de internação. Quem é contra lembra que nenhum país do G20 tem maioridade penal abaixo de 18 (7 abrem exceções) e que o Brasil já responsabiliza a partir dos 12. (A votação na comissão especial da Câmara foi marcada para 8/12; para virar regra, a proposta precisa passar pela Câmara e pelo Senado.)\n\n📊 Fontes: Datafolha (13-14/10/2026), UNICEF Brasil, Fórum Brasileiro de Segurança Pública (Anuário 2026), NC News e Transmissão Política (07/12/2026).\n🎨 Animação e narração feitas com IA.\n\n👇 A (reduzir) ou B (manter)? Comenta e marca quem pensa diferente. Segue a @mindloop_u: todo dia um assunto que divide o Brasil.\n\n#debate #polemica #maioridadepenal #justica #segurancapublica #brasil #camara",
+  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-09-energia-nuclear.mp4",
+  "caption": "O Brasil devia construir mais usinas nucleares? ⚛️\n\nQuem defende diz que a nuclear não depende de chuva nem de vento e não solta carbono ao gerar (faz 68% da eletricidade na França e 2% no Brasil); o BNDES calcula a tarifa de Angra 3 abaixo da média de outras térmicas. Quem é contra aponta a tarifa estimada em quase R$ 800 por MWh (mais que o dobro de leilões recentes), o avanço de vento e sol (26% em 2025) e o lixo radioativo. O dado que incomoda os dois: terminar Angra 3 custa cerca de R$ 24 bilhões e desistir, de R$ 22 a 26 bilhões.\n\n📊 Fontes: BNDES (nov/2025, via InfoMoney e Eixos), EPE (Balanço Energético 2026, ano 2025), World Nuclear Association (2025), Gazeta do Povo (fev/2026), Cenário Energia (nov/2026).\n🎨 Animação e narração feitas com IA.\n\n👇 A (construir) ou B (não)? Comenta e marca quem pensa diferente. Segue a @mindloop_u: todo dia um assunto que divide o Brasil.\n\n#debate #polemica #energianuclear #angra3 #energia #economia #brasil",
   "share_to_feed": true,
-  "thumb_offset": 3600,
-  "status": "postado",
-  "usuario": "mindloop_u",
-  "host": "graph.facebook.com",
-  "media_id": "18119625374037753",
-  "processado_em": "2026-12-09T21:55:14Z"
+  "thumb_offset": 2700,
+  "status": "pendente"
 }
