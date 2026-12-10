@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.08,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Crente pode comemorar aniversário? Tem cristão que canta parabéns com bolo e vela. E tem cristão que se recusa. Os dois abrem a Bíblia."
+    },
+    {
+      "id": "c2",
+      "text": "Lado não. A Bíblia conta dois aniversários com todas as letras. No do faraó, o padeiro foi enforcado. No de Herodes, João Batista perdeu a cabeça."
+    },
+    {
+      "id": "c3",
+      "text": "Para quem é contra, não é coincidência. E Eclesiastes sete diz que o dia da morte é melhor que o dia do nascimento."
+    },
+    {
+      "id": "c4",
+      "text": "Lado sim. Não existe nenhuma proibição. Jesus foi a uma festa de casamento. E em Lucas um, o anjo diz que muitos se alegrariam com o nascimento de João."
+    },
+    {
+      "id": "c5",
+      "text": "O detalhe que quase ninguém conhece: em Jó um, quatro, os filhos de Jó faziam banquete, cada um no seu dia. Em Jó três, o dia de Jó é o dia em que ele nasceu. Uns leem aniversário. Outros, só a vez de cada um."
+    },
+    {
+      "id": "c6",
+      "text": "E Paulo, em Romanos quatorze, falando de dias especiais, ensina: cada um esteja seguro no que pensa, faça para o Senhor, e não despreze o outro."
+    },
+    {
+      "id": "c7",
+      "text": "E você: sim, ou não? Comenta a sua resposta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
