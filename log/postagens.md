@@ -402,3 +402,4 @@
 - 2026-12-09 18:58 | 2026-12-08-maioridade-penal | agendado | ok 18119625374037753 | yt 240sSGFrYx4 (publicador automático; Instagram pela ig_post.sh, Windsor não usado)
 - 2026-12-09 19:03 | cristao-2026-12-09-jesus-pobre | cristao | ok 18006241758041601 (Instagram e_cosdafe; workflow postou mas o resultado não foi salvo por conflito de rebase, marcado à mão)
 - 2026-12-09 19:05 | jil-2026-12-09-carona-escola | jesusislove | yt UeTLBlF8o_w
+- 2026-12-10 00:30 | 2026-12-10-servico-militar | produção mindloop B3 debate | Fila DEBATE (serviço militar, adiantado sobre aposentadoria por ser quinta = poder militar); Fish voz masculina, 48 s + cartão, na fila 10/12 19:00. ATENÇÃO: fila atrasada em 1 dia, 2026-12-09-energia-nuclear ainda pendente e sai antes (este deve sair 11/12).

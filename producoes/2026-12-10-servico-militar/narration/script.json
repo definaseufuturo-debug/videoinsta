@@ -1,0 +1,18 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "DEBATE (qui 10/12). Fila DEBATE: servico militar obrigatorio (adiantado sobre aposentadoria porque quinta = pilar poder militar; sem assunto quente melhor). Fontes: (1) Ministerio da Defesa (gov.br, 01/07/2025): 1.029.323 homens alistados em 2025; mulheres voluntarias; quem nao se alista nao tira passaporte/cargo publico ate regularizar. (2) Revista Sociedade Militar (09/2026 e 08/2026): mesmos 1.029.323; incorporados de ~6% a ~9%; DW 2024 ~6%. (3) Revista do Ministerio Publico Militar n.42 (2024) e parecer no Senado (2023): para a grande maioria dos incorporados o servico acaba sendo voluntario. (4) Mappr 2026: Franca suspendeu em 1997, Espanha 2001, Italia 2005; Lituania voltou 2015, Suecia 2017, Letonia 2024. (5) Al Jazeera/Euronews (24/10/2025 e 27/04/2026): Croacia voltou (lei 10/2025, turmas 2026).",
+ "say": {},
+ "fish": { "voice": "c9d3da0bdf61417d929dc67966e4befe", "speed": 1.2, "model": "s2.1-pro-free" },
+ "clips": [
+  { "id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "O serviço militar obrigatório devia acabar?" },
+  { "id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.4, "text": "Em dois mil e vinte e cinco, mais de um milhão de rapazes se alistaram no Brasil. Menos de um em cada dez entra no quartel." },
+  { "id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.4, "text": "Lado A, acabar. Ninguém devia ser obrigado, e quem não se alista fica sem passaporte até regularizar. França, Espanha e Itália já suspenderam a obrigação." },
+  { "id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.4, "text": "Lado B, manter. O serviço forma reservistas para uma emergência e abre porta pra muito jovem. Na Europa, Lituânia, Suécia, Letônia e Croácia voltaram com ele." },
+  { "id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.4, "text": "O dado que complica os dois: a grande maioria de quem entra já queria entrar. A obrigação quase não força ninguém a servir, mas força um milhão a se alistar." },
+  { "id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.45, "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: aposentadoria aos sessenta e cinco. Segue pra não perder." }
+ ],
+ "tailAfterLastClip": 1.2,
+ "keywords": []
+}
