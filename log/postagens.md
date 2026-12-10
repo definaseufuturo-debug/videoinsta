@@ -406,3 +406,5 @@
 - 2026-12-10 02:05 | cristao-2026-12-10-esposa-caim | produção cristão 07:00 | na fila (lousa de giz, voz Fish 4, ~62 s com CTA)
 - 2026-12-10 02:05 | cristao-2026-12-10-aniversario | produção cristão 19:00 | na fila (lousa de giz, voz Fish 4, ~62 s com CTA)
 - 2026-12-10 02:06 | jesusislove | produção | NADA PRODUZIDO (12:00 e 19:00): regra de parada do calendário (6 Shorts seguidos abaixo de 3 mil). yt_stats de hoje: nenhum Short da fase 'momentos que passam' passou de ~2,4 mil. Aguarda decisão do Jonas (avisado por notificação). Prompt agendado (pôster escuro / texto cinético) está desatualizado frente ao CLAUDE.md.
+- 2026-12-10 06:57 | cristao-2026-12-10-esposa-caim | cristao | ok 18063606494559654 (publicador agendado 10/12; Instagram pela ig_post.sh)
+- 2026-12-10 06:57 | jesusislove | nada na fila (fila pausada pela regra de parada; sem Short novo) | sem post
