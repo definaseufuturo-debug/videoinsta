@@ -410,3 +410,4 @@
 - 2026-12-10 06:57 | jesusislove | nada na fila (fila pausada pela regra de parada; sem Short novo) | sem post
 - 2026-12-10 11:53 | nada nas filas | cristao+jesusislove | nada nas filas (cristao: 19:00 cristao-2026-12-10-aniversario ainda não venceu; jesusislove vazia) | sem post
 - 2026-12-10 18:57 | 2026-12-09-energia-nuclear | agendado (publicador) | ok 17870155548680474 | yt lpnAeEAP59E
+- 2026-12-10 18:57 | cristao-2026-12-10-aniversario | cristao | PENDENTE: pedido job_ig enviado (b3483fd) sem resultado após ~6 min; não reenviado para evitar duplicar. Reserva e fila jesusislove vazias.
