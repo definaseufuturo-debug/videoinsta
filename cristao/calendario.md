@@ -47,7 +47,7 @@
 - [x] 07/12 19:00 ("cristao-2026-12-07-calca", lousa de giz, voz Fish 4, 68 s + CTA) Mulher crente pode usar calça? (Dt 22:5 e o contexto)
 - [x] 08/12 19:00 ("cristao-2026-12-08-armado", lousa de giz, voz Fish 4, 63 s + CTA) Cristão pode andar armado? (Lc 22:36 x Mt 26:52)
 - [x] 09/12 19:00 ("cristao-2026-12-09-jesus-pobre", lousa de giz, voz Fish 4, 74 s + CTA) Jesus era pobre? (Lc 9:58 x Lc 8:3, Jo 19:23)
-- [ ] Cristão pode comemorar aniversário? (Gn 40:20, Mt 14:6 x Jo 2:1-2, Rm 14:5-6)
+- [x] 10/12 19:00 ("cristao-2026-12-10-aniversario", lousa de giz, voz Fish 4, ~62 s com CTA) Cristão pode comemorar aniversário? (Gn 40:20, Mt 14:6 x Jo 2:1-2, Rm 14:5-6)
 - [ ] Crente pode namorar quem não é crente? (2Co 6:14 x 1Co 7:12-14)
 - [ ] Orar repetindo as mesmas palavras vale? (Mt 6:7 x Mt 26:44, Lc 18:1-7)
 - [ ] Cristão precisa guardar jejum? (Mt 6:16 x Mt 9:14-15)

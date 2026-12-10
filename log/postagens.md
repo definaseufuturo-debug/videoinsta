@@ -404,3 +404,4 @@
 - 2026-12-09 19:05 | jil-2026-12-09-carona-escola | jesusislove | yt UeTLBlF8o_w
 - 2026-12-10 00:30 | 2026-12-10-servico-militar | produção mindloop B3 debate | Fila DEBATE (serviço militar, adiantado sobre aposentadoria por ser quinta = poder militar); Fish voz masculina, 48 s + cartão, na fila 10/12 19:00. ATENÇÃO: fila atrasada em 1 dia, 2026-12-09-energia-nuclear ainda pendente e sai antes (este deve sair 11/12).
 - 2026-12-10 02:05 | cristao-2026-12-10-esposa-caim | produção cristão 07:00 | na fila (lousa de giz, voz Fish 4, ~62 s com CTA)
+- 2026-12-10 02:05 | cristao-2026-12-10-aniversario | produção cristão 19:00 | na fila (lousa de giz, voz Fish 4, ~62 s com CTA)
