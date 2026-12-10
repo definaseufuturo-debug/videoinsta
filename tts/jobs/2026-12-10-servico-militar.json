@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "O serviço militar obrigatório devia acabar?"
+    },
+    {
+      "id": "c2",
+      "text": "Em dois mil e vinte e cinco, mais de um milhão de rapazes se alistaram no Brasil. Menos de um em cada dez entra no quartel."
+    },
+    {
+      "id": "c3",
+      "text": "Lado A, acabar. Ninguém devia ser obrigado, e quem não se alista fica sem passaporte até regularizar. França, Espanha e Itália já suspenderam a obrigação."
+    },
+    {
+      "id": "c4",
+      "text": "Lado B, manter. O serviço forma reservistas para uma emergência e abre porta pra muito jovem. Na Europa, Lituânia, Suécia, Letônia e Croácia voltaram com ele."
+    },
+    {
+      "id": "c5",
+      "text": "O dado que complica os dois: a grande maioria de quem entra já queria entrar. A obrigação quase não força ninguém a servir, mas força um milhão a se alistar."
+    },
+    {
+      "id": "c6",
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: aposentadoria aos sessenta e cinco. Segue pra não perder."
+    }
+  ]
+}
