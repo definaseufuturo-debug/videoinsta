@@ -420,3 +420,5 @@
 - 2026-12-11 06:58 | jesusislove | nada na fila
 - 2026-12-11 11:53 | - | cristao + jesusislove | nada nas filas (proximo: cristao e jesusislove vazias)
 - 2026-12-11 19:00 | 2026-12-10-servico-militar | agendado | ok 18106252463536010 | yt eQpU11BqZLI
+- 2026-12-11 19:05 | cristao-2026-12-11-namoro | cristao | ok 18040829291856479 (job ig_job, run 48883637564; resultado não salvo por conflito no ig/jobs/job.json, marcado à mão). ATENÇÃO: o mesmo run republicou o job.json pendente do commit disparado (servico-militar, @mindloop_u) → duplicata 18165746716507100 (original 18106252463536010). Causa: o ig-post.yml republica pendentes do commit do disparo; o job.json estava pendente no commit b88b3f6. Precisa apagar a duplicata no app ou pela API (decisão do Jonas).
+- 2026-12-11 19:05 | - | jesusislove | nada na fila (proximo vazio)
