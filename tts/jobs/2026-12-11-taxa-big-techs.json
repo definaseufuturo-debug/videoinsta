@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Taxar as gigantes da internet: quem paga é a empresa ou você?"
+    },
+    {
+      "id": "c2",
+      "text": "Dia dez de dezembro, o Congresso aprovou uma taxa de cinco por cento sobre o que elas faturam com serviços digitais no Brasil."
+    },
+    {
+      "id": "c3",
+      "text": "Lado A, taxar. Só entram grupos gigantes que, segundo os defensores, pagam pouco imposto aqui. Na Europa, França, Itália, Espanha e Reino Unido já cobram taxas parecidas."
+    },
+    {
+      "id": "c4",
+      "text": "Lado B, não taxar. O custo pode parar no preço do anúncio, da entrega e da venda. A cobrança é sobre o que entra, não sobre o lucro. E cinco por cento é mais que os três da França."
+    },
+    {
+      "id": "c5",
+      "text": "O dado que incomoda os dois: no Reino Unido, em dois mil e vinte, gigantes repassaram a taxa. Anúncios e tarifas de vendedores subiram dois por cento, exatamente o tamanho do imposto."
+    },
+    {
+      "id": "c6",
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: aposentadoria aos sessenta e cinco. Segue pra não perder."
+    }
+  ]
+}
