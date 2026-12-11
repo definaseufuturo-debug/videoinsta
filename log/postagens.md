@@ -419,3 +419,4 @@
 - 2026-12-11 06:58 | cristao-2026-12-11-voltar-logo | cristao | ok 18131149283299124
 - 2026-12-11 06:58 | jesusislove | nada na fila
 - 2026-12-11 11:53 | - | cristao + jesusislove | nada nas filas (proximo: cristao e jesusislove vazias)
+- 2026-12-11 19:00 | 2026-12-10-servico-militar | agendado | ok 18106252463536010 | yt eQpU11BqZLI
