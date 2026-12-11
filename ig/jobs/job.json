@@ -1,13 +1,9 @@
 {
   "conta": "mindloop",
   "tipo": "video",
-  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-09-energia-nuclear.mp4",
-  "caption": "O Brasil devia construir mais usinas nucleares? ⚛️\n\nQuem defende diz que a nuclear não depende de chuva nem de vento e não solta carbono ao gerar (faz 68% da eletricidade na França e 2% no Brasil); o BNDES calcula a tarifa de Angra 3 abaixo da média de outras térmicas. Quem é contra aponta a tarifa estimada em quase R$ 800 por MWh (mais que o dobro de leilões recentes), o avanço de vento e sol (26% em 2025) e o lixo radioativo. O dado que incomoda os dois: terminar Angra 3 custa cerca de R$ 24 bilhões e desistir, de R$ 22 a 26 bilhões.\n\n📊 Fontes: BNDES (nov/2025, via InfoMoney e Eixos), EPE (Balanço Energético 2026, ano 2025), World Nuclear Association (2025), Gazeta do Povo (fev/2026), Cenário Energia (nov/2026).\n🎨 Animação e narração feitas com IA.\n\n👇 A (construir) ou B (não)? Comenta e marca quem pensa diferente. Segue a @mindloop_u: todo dia um assunto que divide o Brasil.\n\n#debate #polemica #energianuclear #angra3 #energia #economia #brasil",
+  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-10-servico-militar.mp4",
+  "caption": "O serviço militar obrigatório devia acabar? 🪖\n\nQuem quer acabar diz que ninguém devia ser obrigado: mais de 1 milhão de rapazes se alistaram em 2025, menos de 1 em cada 10 entra no quartel, e França, Espanha e Itália já suspenderam a obrigação. Quem quer manter diz que ela forma reservistas e abre porta pra muito jovem, e lembra que Lituânia, Suécia, Letônia e Croácia voltaram a convocar. O dado que complica os dois: a grande maioria de quem entra já queria entrar.\n\n📊 Fontes: Ministério da Defesa (2025), DW (2024), Revista do Ministério Público Militar (2024), parecer no Senado (2023), Mappr (2026), Euronews (2026).\n🎨 Animação e narração feitas com IA.\n\n👇 A (acabar) ou B (manter)? Comenta e marca quem pensa diferente. Segue a @mindloop_u: todo dia um assunto que divide o Brasil.\n\n#debate #polemica #servicomilitar #alistamento #exercito #jovens #brasil",
   "share_to_feed": true,
-  "thumb_offset": 2700,
-  "status": "postado",
-  "usuario": "mindloop_u",
-  "host": "graph.facebook.com",
-  "media_id": "17870155548680474",
-  "processado_em": "2026-12-10T21:54:25Z"
+  "thumb_offset": 2500,
+  "status": "pendente"
 }
