@@ -48,7 +48,7 @@
 - [x] 08/12 19:00 ("cristao-2026-12-08-armado", lousa de giz, voz Fish 4, 63 s + CTA) Cristão pode andar armado? (Lc 22:36 x Mt 26:52)
 - [x] 09/12 19:00 ("cristao-2026-12-09-jesus-pobre", lousa de giz, voz Fish 4, 74 s + CTA) Jesus era pobre? (Lc 9:58 x Lc 8:3, Jo 19:23)
 - [x] 10/12 19:00 ("cristao-2026-12-10-aniversario", lousa de giz, voz Fish 4, ~62 s com CTA) Cristão pode comemorar aniversário? (Gn 40:20, Mt 14:6 x Jo 2:1-2, Rm 14:5-6)
-- [ ] Crente pode namorar quem não é crente? (2Co 6:14 x 1Co 7:12-14)
+- [x] 11/12 19:00 ("cristao-2026-12-11-namoro", lousa de giz, voz Fish 4, 62 s com CTA) Crente pode namorar quem não é crente? (2Co 6:14 x 1Co 7:12-14)
 - [ ] Orar repetindo as mesmas palavras vale? (Mt 6:7 x Mt 26:44, Lc 18:1-7)
 - [ ] Cristão precisa guardar jejum? (Mt 6:16 x Mt 9:14-15)
 
@@ -72,7 +72,7 @@
 - [x] 08/12 07:00 ("cristao-2026-12-08-escravos", lousa de giz, voz Fish 4, 67 s + CTA) Paulo mandou os escravos obedecerem aos senhores: a Bíblia apoia a escravidão? (Ef 6:5, Fm 15-16)
 - [x] 09/12 07:00 ("cristao-2026-12-09-deus-mal", lousa de giz, voz Fish 4, 69 s + CTA) Deus criou o mal? (Is 45:7)
 - [x] 10/12 07:00 ("cristao-2026-12-10-esposa-caim", lousa de giz, voz Fish 4, ~62 s com CTA) Caim casou com quem? De onde vieram as mulheres? (Gn 4:17, 5:4)
-- [ ] Jesus disse que ia voltar logo: e passaram 2 mil anos (Mt 16:28, 2Pe 3:8)
+- [x] 11/12 07:00 ("cristao-2026-12-11-voltar-logo", lousa de giz, voz Fish 4, 64 s com CTA) Jesus disse que ia voltar logo: e passaram 2 mil anos (Mt 16:28, 2Pe 3:8)
 - [ ] A mulher de Ló virou estátua de sal (Gn 19:26)
 - [ ] Davi, "homem segundo o coração de Deus", matou Urias (At 13:22, 2Sm 11)
 
