@@ -36,6 +36,7 @@
 - [x] Carro elétrico chinês: bom pro bolso ou ruim pra indústria brasileira? (produzido 07/12; Fenabrave via Vrum nov/2026 + Gecex-Camex via Autopapo/Olhar Digital)
 - [x] (assunto quente 08/12) Maioridade penal aos 16: reduzir ou manter? (PEC 32/2015, votação na comissão da Câmara em 08/12)
 - [x] Energia nuclear: o Brasil devia construir mais usinas? (produzido 09/12; BNDES 11/2025, EPE BEN 2026, WNA 2025)
+- [x] (assunto quente 11/12) Taxar as big techs: quem paga é a empresa ou você? (PL 6.155/2026, Cide-Digital 5%, aprovado no Congresso em 10/12)
 - [ ] Aposentadoria aos 65: o Brasil comparado com o mundo
 - [x] Serviço militar obrigatório devia acabar? (produzido 10/12; Ministério da Defesa 2025, Revista do MPM 2024, Mappr e Euronews 2026)
 - [ ] Gorjeta de 10%: obrigação ou opção?

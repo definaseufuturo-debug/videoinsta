@@ -1,0 +1,18 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "DEBATE (sex 11/12). Assunto quente: Congresso aprovou em 10/12/2026 o PL 6.155/2026, que cria a Cide-Digital (taxa das big techs). Fontes: (1) Senado Noticias e Radio Senado (10/12/2026): 5% sobre receita bruta; Senado 47x25; argumentos do relator (pagam pouco/nenhum imposto) e da oposicao (repasse). (2) CNN Brasil (11/12/2026 00:08): Camara concluiu a votacao em 10/12 e o texto vai a sancao; desconto de ate 75% por uso intensivo de mao de obra no Brasil. (3) Exame (10/12/2026): grupos com 750 mi de euros no mundo e R$ 100 mi no Brasil; cobranca a partir de abril/2027 se sancionado em dezembro. (4) Metropoles (10/12/2026): empresas alertam para alta de precos. (5) Tax Foundation, Digital Services Taxes in Europe 2026: Franca/Italia/Espanha 3%, Reino Unido 2%, Austria 5% (publicidade); bases diferem. (6) The Register (02/09/2020) e Tax Foundation: no Reino Unido, precos de anuncios e tarifas de vendedores subiram 2%, o valor da taxa.",
+ "say": {},
+ "fish": { "voice": "b1cab1f57b8d41aeb225d7d8bafc0806", "speed": 1.2, "model": "s2.1-pro-free" },
+ "clips": [
+  { "id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Taxar as gigantes da internet: quem paga é a empresa ou você?" },
+  { "id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.4, "text": "Dia dez de dezembro, o Congresso aprovou uma taxa de cinco por cento sobre o que elas faturam com serviços digitais no Brasil." },
+  { "id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.4, "text": "Lado A, taxar. Só entram grupos gigantes que, segundo os defensores, pagam pouco imposto aqui. Na Europa, França, Itália, Espanha e Reino Unido já cobram taxas parecidas." },
+  { "id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.4, "text": "Lado B, não taxar. O custo pode parar no preço do anúncio, da entrega e da venda. A cobrança é sobre o que entra, não sobre o lucro. E cinco por cento é mais que os três da França." },
+  { "id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.4, "text": "O dado que incomoda os dois: no Reino Unido, em dois mil e vinte, gigantes repassaram a taxa. Anúncios e tarifas de vendedores subiram dois por cento, exatamente o tamanho do imposto." },
+  { "id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.45, "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: aposentadoria aos sessenta e cinco. Segue pra não perder." }
+ ],
+ "tailAfterLastClip": 1.2,
+ "keywords": []
+}

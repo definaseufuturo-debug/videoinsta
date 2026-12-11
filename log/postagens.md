@@ -411,3 +411,4 @@
 - 2026-12-10 11:53 | nada nas filas | cristao+jesusislove | nada nas filas (cristao: 19:00 cristao-2026-12-10-aniversario ainda não venceu; jesusislove vazia) | sem post
 - 2026-12-10 18:57 | 2026-12-09-energia-nuclear | agendado (publicador) | ok 17870155548680474 | yt lpnAeEAP59E
 - 2026-12-10 18:57 | cristao-2026-12-10-aniversario | cristao | PENDENTE: pedido job_ig enviado (b3483fd) sem resultado após ~6 min; não reenviado para evitar duplicar. Reserva e fila jesusislove vazias.
+- 2026-12-11 00:25 | 2026-12-11-taxa-big-techs | produção mindloop B3 debate | assunto quente (taxa das big techs aprovada no Congresso em 10/12; divide opinião e cabe em dados); Fish voz jovem, ~47 s com cartão, na fila 11/12 19:00. ATENÇÃO: fila segue 1 dia atrasada (2026-12-10-servico-militar pendente sai antes, este deve sair 12/12).
