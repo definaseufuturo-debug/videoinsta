@@ -1,0 +1,65 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate da fé (19:00): 2Co 6:14-16; 1Co 7:39; Am 3:3; 1Co 7:12-16; Dt 22:10 (ARC de memória). 2ª fonte (resultados de busca): gotquestions PT sobre namoro e jugo desigual; biblehub 'unequally yoked' (imagem de Dt 22:10, contexto de idolatria).",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.98,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Crente pode namorar quem não é crente? Ela vai ao culto. Ele não acredita em nada. E os dois estão apaixonados."
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.5,
+   "text": "Lado não. Paulo escreve: não se ponham em jugo desigual com os incrédulos. Que comunhão a luz tem com as trevas?"
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.5,
+   "text": "E quando fala da viúva, ele diz que ela pode casar com quem quiser, contanto que seja no Senhor. Para este lado, namoro é o caminho do casamento. E o profeta Amós pergunta: duas pessoas andam juntas, se não estiverem de acordo?"
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.5,
+   "text": "Lado sim. A Bíblia não fala de namoro. E o texto do jugo está falando de templo e de ídolos. Paulo ainda diz que o marido descrente é santificado pela esposa crente."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.5,
+   "text": "O detalhe que muda a conversa: jugo é a madeira que prende dois animais no arado. A lei proibia arar com boi e jumento juntos. Um puxa de um jeito, o outro de outro, e os dois se machucam."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.5,
+   "text": "E o marido descrente que Paulo cita? Ele fala com quem já estava casado. E avisa: como você sabe se vai salvar o seu marido?"
+  },
+  {
+   "id": "c7",
+   "scene": 7,
+   "minStart": 0,
+   "gapAfterPrev": 0.5,
+   "text": "E você: sim, ou não? Comenta a sua resposta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 2.0,
+ "keywords": []
+}

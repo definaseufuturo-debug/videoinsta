@@ -414,3 +414,5 @@
 - 2026-12-11 00:25 | 2026-12-11-taxa-big-techs | produção mindloop B3 debate | assunto quente (taxa das big techs aprovada no Congresso em 10/12; divide opinião e cabe em dados); Fish voz jovem, ~47 s com cartão, na fila 11/12 19:00. ATENÇÃO: fila segue 1 dia atrasada (2026-12-10-servico-militar pendente sai antes, este deve sair 12/12).
 - 2026-12-11 01:50 | cristao-2026-12-10-aniversario | cristao | ok 17916643239481000 (confirmado no log do workflow ig-post, run 48656340120; resultado não tinha sido salvo por conflito; marcado à mão). ATENÇÃO: o mesmo run republicou o job.json antigo: 2026-12-09-energia-nuclear saiu 2x na @mindloop_u (17870155548680474 e 17953206492357755). Causa: ig-post.yml faz checkout do commit do disparo, não do main atual.
 - 2026-12-11 02:05 | cristao-2026-12-11-voltar-logo | produção cristão 07:00 | na fila (lousa de giz, voz Fish 4)
+- 2026-12-11 02:05 | cristao-2026-12-11-namoro | produção cristão 19:00 | na fila (lousa de giz, voz Fish 4)
+- 2026-12-11 02:05 | jesusislove | produção | NADA PRODUZIDO (12:00 e 19:00): regra de parada do calendário segue sem decisão do Jonas.
