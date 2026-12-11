@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.98,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Jesus disse que ia voltar logo? Ele olhou para os discípulos e falou: alguns que estão aqui não vão morrer antes de ver o Filho do Homem vindo no seu Reino. E já passaram dois mil anos."
+    },
+    {
+      "id": "c2",
+      "text": "Tem quem diga: pronto, a promessa falhou. Os primeiros cristãos esperavam o fim ainda em vida. Mas muitos cristãos leem de outro jeito."
+    },
+    {
+      "id": "c3",
+      "text": "Primeira leitura: foi o monte. Só seis dias depois, Pedro, Tiago e João sobem com Jesus, e o rosto dele brilha como o sol. Alguns viram o Rei em glória."
+    },
+    {
+      "id": "c4",
+      "text": "Segunda leitura: foi Jerusalém. Cerca de quarenta anos depois, no ano setenta, a cidade e o templo caíram. Muitos que ouviram Jesus ainda estavam vivos."
+    },
+    {
+      "id": "c5",
+      "text": "O detalhe que quase ninguém conhece: a zombaria já está na própria Bíblia. Pedro avisa que viriam pessoas perguntando: onde está a promessa da vinda dele?"
+    },
+    {
+      "id": "c6",
+      "text": "E ele responde: para o Senhor, um dia é como mil anos, e mil anos como um dia. A demora é paciência, para dar tempo de arrependimento."
+    },
+    {
+      "id": "c7",
+      "text": "E para você, ele falava do quê: do monte, ou de Jerusalém? Comenta a sua resposta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
