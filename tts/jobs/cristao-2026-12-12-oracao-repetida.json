@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.98,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Repetir a mesma oração vale? Ou Deus não escuta quem fala sempre a mesma coisa?"
+    },
+    {
+      "id": "c2",
+      "text": "Lado não. Jesus ensina: quando orarem, não usem vãs repetições, como os pagãos, que pensam que por muito falar serão ouvidos."
+    },
+    {
+      "id": "c3",
+      "text": "E ainda diz que o Pai já sabe do que você precisa antes de você pedir. Para este lado, oração é conversa, não é frase decorada no automático."
+    },
+    {
+      "id": "c4",
+      "text": "Lado sim. No Getsêmani, o próprio Jesus orou pela terceira vez dizendo as mesmas palavras. E contou a história da viúva que insistiu tanto que o juiz atendeu."
+    },
+    {
+      "id": "c5",
+      "text": "E tem mais: o Salmo cento e trinta e seis repete vinte e seis vezes: porque o seu amor dura para sempre."
+    },
+    {
+      "id": "c6",
+      "text": "O detalhe: a palavra grega para vãs repetições é muito rara e lembra tagarelice. O problema apontado na mesma frase é achar que Deus ouve pela quantidade de palavras."
+    },
+    {
+      "id": "c7",
+      "text": "E você: repetir oração vale, sim ou não? Comenta a sua resposta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
