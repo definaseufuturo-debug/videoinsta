@@ -6,289 +6,303 @@
 		<link>https://trends.google.com/trending/rss?geo=BR</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=BR" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>keanu reeves</title>
+			<title>heliosfera</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=BR</link>
+			<pubDate>Fri, 11 Dec 2026 19:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTV6J2bPNsVzYXVBuGqcWidELVb2DWVXftTiMdxJA9fbfeqF4BEpJnzTOj7fKo</ht:picture>
+			<ht:picture_source>CNN Brasil</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Nasa identifica nova estrutura na borda protetora do Sistema Solar durante missão espacial</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cnnbrasil.com.br/ciencia/nasa-identifica-nova-estrutura-na-borda-protetora-do-sistema-solar-durante-missao-espacial/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTV6J2bPNsVzYXVBuGqcWidELVb2DWVXftTiMdxJA9fbfeqF4BEpJnzTOj7fKo</ht:news_item_picture>
+				<ht:news_item_source>CNN Brasil</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Nasa encontra estrutura estranha na borda do Sistema Solar</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://revistagalileu.globo.com/ciencia/espaco/noticia/2026/12/nasa-encontra-estrutura-estranha-na-borda-do-sistema-solar.ghtml</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSABYZq1oVfPKFCAbtGtDgmTgfYO6PiylOUjQzKaV-hVos7zVXJyff9oWEH7gU</ht:news_item_picture>
+				<ht:news_item_source>Globo</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Dados da missão IMAP apontam para possível filamento na borda da heliosfera</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.sistemampa.com.br/planeta-diario/dados-da-missao-imap-apontam-para-possivel-filamento-na-borda-da-heliosfera/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTQr_AgRrgbPGcRvTOB9FdC2KK4eX10ODQeR7R1fkeUFnwpKBtzXrjnsbWBWc</ht:news_item_picture>
+				<ht:news_item_source>Portal MPA</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>paul george</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=BR</link>
+			<pubDate>Fri, 11 Dec 2026 19:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1gLw4TTlezrPWej8UnGNOD2IGTfGFnVabh29WbREPM-A17p-14T40HSWO1KM</ht:picture>
+			<ht:picture_source>ESPN</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Celtics&apos; Brad Stevens happy to return to Butler for NBA Cup Final</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.espn.com/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1gLw4TTlezrPWej8UnGNOD2IGTfGFnVabh29WbREPM-A17p-14T40HSWO1KM</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Butler Bulldogs swap spots with Celtics, who play at Hinkle Fieldhouse tonight</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nba.com/news/butler-bulldogs-practice-at-celtics-facility-in-boston</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTObEFuUGI0gw7ZZdTpgPAN1S00czZLDSNUSRpYHbBYGtaTgvUaKoNVhIJ_ZWE</ht:news_item_picture>
+				<ht:news_item_source>NBA.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Brad Stevens and Paul George return to Indiana and feel like they&apos;re back home at Hinkle Fieldhouse</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://kdhnews.com/sports/nba/brad-stevens-and-paul-george-return-to-indiana-and-feel-like-theyre-back-home-at/article_5b2c95cf-c724-5376-9d9b-1fbad916f171.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXRv8nZn1srBxZtJbhG2-Jek8CJVRJqkTH7gmHT1hvYm86olZJa6p3RPY7BiY</ht:news_item_picture>
+				<ht:news_item_source>The Killeen Daily Herald</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>boletim</title>
 			<ht:approx_traffic>1000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=BR</link>
-			<pubDate>Thu, 10 Dec 2026 19:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCSQ3hFqasb6EOCpmk_YFfarXztTKyMjskaw_s1fnQC1VMR9mI8oL3APWzRWY</ht:picture>
-			<ht:picture_source>AdoroCinema</ht:picture_source>
+			<pubDate>Fri, 11 Dec 2026 18:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmZ8MGpxDECl0DfsICoOb-RAXrK2Rp9crN66MXYPf0Pc2yLtA3uB-bC76bXiY</ht:picture>
+			<ht:picture_source>APP-Sindicato</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>O poder de John Wick para o remake de Sylvester Stallone do aclamado thriller de ação: Keanu Reeves se junta ao elenco</ht:news_item_title>
+				<ht:news_item_title>Boletim APP – 11 de dezembro</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.adorocinema.com/noticias/filmes/noticia-1000230091/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCSQ3hFqasb6EOCpmk_YFfarXztTKyMjskaw_s1fnQC1VMR9mI8oL3APWzRWY</ht:news_item_picture>
-				<ht:news_item_source>AdoroCinema</ht:news_item_source>
+				<ht:news_item_url>https://appsindicato.org.br/boletim_app_11dez26/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmZ8MGpxDECl0DfsICoOb-RAXrK2Rp9crN66MXYPf0Pc2yLtA3uB-bC76bXiY</ht:news_item_picture>
+				<ht:news_item_source>APP-Sindicato</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>O protagonista de &apos;John Wick&apos; se junta a Sylvester Stallone: remake de um aclamado thriller de ação coreano agora tem Keanu Reeves no elenco</ht:news_item_title>
+				<ht:news_item_title>Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.terra.com.br/diversao/gente/o-protagonista-de-john-wick-se-junta-a-sylvester-stallone-remake-de-um-aclamado-thriller-de-acao-coreano-agora-tem-keanu-reeves-no-elenco,caf1390c5a7043654665134e9ed94ffb8pd18h09.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXbwUXFaCwamLHi2Zwn7UY2U-zOWrqhqHraA804po0gFoXD75ITdYVpAsvK2U</ht:news_item_picture>
-				<ht:news_item_source>Terra</ht:news_item_source>
+				<ht:news_item_url>https://g1.globo.com/politica/noticia/2026/12/11/congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-gastos-e-o-projeto-que-aumenta-impostos.ghtml</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUiYmFdjfW85gy9RowfxvmN3fGgV9rnlzZxpEbsRbrvS9R9LHVMClW9raEZcs</ht:news_item_picture>
+				<ht:news_item_source>G1</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>O protagonista de &apos;John Wick&apos; se junta a Sylvester Stallone: remake de um aclamado thriller de ação coreano agora tem Keanu Reeves no elenco</ht:news_item_title>
+				<ht:news_item_title>Aprovação de pacote fiscal dá fôlego, mas exigirá de Trabuco novas medidas em 2027, dizem especialistas</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.purepeople.com.br/noticia/keanu-reeves-entra-no-elenco-de-remake-de-filme-coreano-produzido-por-sylvester-stallone_a427381/1</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPlMcFgWDf8-docQ9wGk2TIDY5q7-sV4WJ3SKR-_p34TCVeBxbR5ess8hgUKI</ht:news_item_picture>
-				<ht:news_item_source>Purepeople</ht:news_item_source>
+				<ht:news_item_url>https://www1.folha.uol.com.br/mercado/2026/12/aprovacao-de-pacote-fiscal-da-folego-mas-exigira-de-trabuco-novas-medidas-em-2027-dizem-especialistas.shtml</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy2js6oaW5yAsI66OUJzWyD2YJO2nL6m2gf0hejT3uZitpl42vVGcTDjH6Ul8</ht:news_item_picture>
+				<ht:news_item_source>Folha de S.Paulo</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>bioware</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
+			<title>joshua x fury</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=BR</link>
-			<pubDate>Thu, 10 Dec 2026 19:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrcGiRyRYjrGp68Zf9C1pkpGYv6ursmiCIiNETBtiZfCb_8jhbovOSeVQmvYo</ht:picture>
-			<ht:picture_source>Windows Central</ht:picture_source>
+			<pubDate>Fri, 11 Dec 2026 18:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgueGMtgxxyU2MBQDt2LHGEK79HY4KiUANH5W6YU2v2hP-OtWToySguugr-Sk</ht:picture>
+			<ht:picture_source>Netflix</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Lewis Gribben: &quot;Mass Effect 5 Should Have Been Its Make-or-Break Moment&quot;</ht:news_item_title>
+				<ht:news_item_title>Tudo o que você precisa saber sobre Tyson Fury vs. Anthony Joshua</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.windowscentral.com/gaming/lewis-gribben-mass-effect-interview</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrcGiRyRYjrGp68Zf9C1pkpGYv6ursmiCIiNETBtiZfCb_8jhbovOSeVQmvYo</ht:news_item_picture>
-				<ht:news_item_source>Windows Central</ht:news_item_source>
+				<ht:news_item_url>https://www.netflix.com/tudum/pt-br/artigos/tyson-fury-vs-anthony-joshua-perguntas-frequentes</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgueGMtgxxyU2MBQDt2LHGEK79HY4KiUANH5W6YU2v2hP-OtWToySguugr-Sk</ht:news_item_picture>
+				<ht:news_item_source>Netflix</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Right Outside of The Game Awards, Save Mass Effect Campaigners Continue the Fight</ht:news_item_title>
+				<ht:news_item_title>Tyson Fury x Anthony Joshua: luta histórica acontece após adiamentos</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDYtCGXboenAyAHutSOl0Ttlm-hybagsC2M6hh5f9DrCUaBNaP9tgYayrWucQ</ht:news_item_picture>
-				<ht:news_item_source>IGN</ht:news_item_source>
+				<ht:news_item_url>https://www.cnnbrasil.com.br/esportes/lutas/tyson-fury-x-anthony-joshua-luta-historica-acontece-apos-adiamentos/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQylbjzDra8AM89GPAD0HFmQ45tHC-tTT0YOdW16K-lrLwdrxIRaoDnFUTwnQ</ht:news_item_picture>
+				<ht:news_item_source>CNN Brasil</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Mass Effect Fans Protest Outside The Game Awards</ht:news_item_title>
+				<ht:news_item_title>Tyson Fury e Anthony Joshua tentam se igualar a Muhammad Ali, Evander Holyfield e Lennox Lewis</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.limapagi.id/en/mass-effect-fans-game-awards-protest</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqEXGJnvtea6HELZPNTBuoLSdqbHdElSR_TeV5iBQRhDnS9YjGkvPH9-tSkCM</ht:news_item_picture>
-				<ht:news_item_source>Limapagi</ht:news_item_source>
+				<ht:news_item_url>https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/10/tyson-fury-e-anthony-joshua-tentam-se-igualar-a-muhammad-ali-evander-holyfield-e-lennox-lewis.htm</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF_zfpWpFGQypl05eMAn0SGWwhVqOtmTDtajUpmYZBVNpJ7E5PMhl395l9v_s</ht:news_item_picture>
+				<ht:news_item_source>UOL</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>clippers x rockets</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
+			<title>covid vacina</title>
+			<ht:approx_traffic>2000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=BR</link>
-			<pubDate>Thu, 10 Dec 2026 19:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQesf3KsospjHZ1jiDpG09aMAdOCw1-xbmQiGPfGYTImh0UclT24PZgKaaW-sQ</ht:picture>
-			<ht:picture_source>Hard Rock Bet</ht:picture_source>
+			<pubDate>Fri, 11 Dec 2026 18:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXIW8wNP122KJw8l9D8q5RysI5lI6CLgriP5PB-VeI0pJUm_GWbScxgPnMBnA</ht:picture>
+			<ht:picture_source>Governo Federal</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Rockets vs. Clippers Best NBA Player Prop Bets, Predictions &amp; Odds for Dec. 10</ht:news_item_title>
+				<ht:news_item_title>Covid-19: Ministério da Saúde mantém alerta para aumento de casos da doença, reforça medidas de prevenção e a vacinação dos grupos recomendados</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.hardrock.bet/news/rockets-vs-clippers-best-nba-player-prop-bets-predictions-odds-for-dec-10/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQesf3KsospjHZ1jiDpG09aMAdOCw1-xbmQiGPfGYTImh0UclT24PZgKaaW-sQ</ht:news_item_picture>
-				<ht:news_item_source>Hard Rock Bet</ht:news_item_source>
+				<ht:news_item_url>https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-mantem-alerta-para-aumento-de-casos-da-doenca-reforca-a-prevencao-e-a-vacinacao-dos-grupos-recomendados</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXIW8wNP122KJw8l9D8q5RysI5lI6CLgriP5PB-VeI0pJUm_GWbScxgPnMBnA</ht:news_item_picture>
+				<ht:news_item_source>Governo Federal</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Cleveland Cavaliers vs Miami Heat Preview &amp; Start Time — December 10, 2026 | SI</ht:news_item_title>
+				<ht:news_item_title>Covid-19 em Sergipe: casos graves voltam a crescer, diz Fiocruz</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.si.com/nba/scoreboard/cavaliers-vs-heat-12-10-2026-2712</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAmEbToawZNNxm6JU-nQCmlJS8Kntay_Cbq8ufOtnBQiytfXt3ZtD4s21xDB0</ht:news_item_picture>
-				<ht:news_item_source>Sports Illustrated</ht:news_item_source>
+				<ht:news_item_url>https://g1.globo.com/se/sergipe/noticia/2026/12/11/covid-19-em-sergipe-casos-graves-voltam-a-crescer-diz-fiocruz.ghtml</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3F8RD413OffWjrwqAFmMhnwGBtg-5kauQtEpredoDvnT9xx9XGA91sUmng00</ht:news_item_picture>
+				<ht:news_item_source>G1</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>NBA DFS Showdown Playbook Tonight on DraftKings &amp; FanDuel: Houston Rockets vs. Los Angeles Clippers</ht:news_item_title>
+				<ht:news_item_title>Casos graves de Covid aumentam em dez estados e no DF, aponta Fiocruz</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.fantasyalarm.com/articles/nba/showdown-playbook/nba-dfs-showdown-playbook-tonight-draftkings-fanduel-12-10/199879</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHQhcdMZx1JVlwBzU7qVmCuAKQQI-lgSayglG69ecURMxpZwX3N3e5jnbhkkg</ht:news_item_picture>
-				<ht:news_item_source>Fantasy Alarm</ht:news_item_source>
+				<ht:news_item_url>https://www1.folha.uol.com.br/equilibrioesaude/2026/12/casos-graves-de-covid-aumentam-em-dez-estados-e-no-df-aponta-fiocruz.shtml</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-I0ePWv824PlWWMNNHfA-23OwWRKnUC_k5wxkWsU7xnCP2Z_jFEhQsr82DQY</ht:news_item_picture>
+				<ht:news_item_source>Folha de S.Paulo</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>john wick</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
+			<title>campinas</title>
+			<ht:approx_traffic>2000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=BR</link>
-			<pubDate>Thu, 10 Dec 2026 19:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw76RXHEQcyT1-xq1870j4LvQC-x_Wn6_Vko2u6BKgl0PA5gAp8H7jZ3DmgMo</ht:picture>
-			<ht:picture_source>Omelete</ht:picture_source>
+			<pubDate>Fri, 11 Dec 2026 18:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv2xHpr1SNBY0dVqoomPfHUL0KJYVJqsR1qe2xA0WMU13-LToZ36Z9BWL3Uq4</ht:picture>
+			<ht:picture_source>G1</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Instinto de Vingança | Ação do criador de John Wick ganha trailer no Disney+; confira</ht:news_item_title>
+				<ht:news_item_title>VÍDEO: caminhão carregado com 50 mil litros de combustíveis tomba e interdita a Rodovia D. Pedro I, em Campinas</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.omelete.com.br/filmes/instinto-de-vinganca-acao-do-criador-de-john-wick-ganha-trailer-no-disney-confira</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw76RXHEQcyT1-xq1870j4LvQC-x_Wn6_Vko2u6BKgl0PA5gAp8H7jZ3DmgMo</ht:news_item_picture>
-				<ht:news_item_source>Omelete</ht:news_item_source>
+				<ht:news_item_url>https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/11/caminhao-com-produto-perigoso-tomba-e-interdita-totalmente-a-rodovia-d-pedro-i-em-campinas.ghtml</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv2xHpr1SNBY0dVqoomPfHUL0KJYVJqsR1qe2xA0WMU13-LToZ36Z9BWL3Uq4</ht:news_item_picture>
+				<ht:news_item_source>G1</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Instituto de Vingança ganha novo trailer</ht:news_item_title>
+				<ht:news_item_title>Caminhão com carga perigosa tomba e interdita Rodovia D. Pedro I em Campinas</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://poltronanerd.com.br/filmes/instituto-de-vinganca-ganha-novo-trailer-216754/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw76RXHEQcyT1-xq1870j4LvQC-x_Wn6_Vko2u6BKgl0PA5gAp8H7jZ3DmgMo</ht:news_item_picture>
-				<ht:news_item_source>Poltrona Nerd</ht:news_item_source>
+				<ht:news_item_url>https://portalvv8.com.br/noticia/90842/caminhao-com-carga-perigosa-tomba-e-interdita-rodovia-d-pedro-i-em-campinas</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTomu6BCxd_jKru8YBsIJ3vxdiZInXs9tVCHrtNf7k7ipRPFGkC1PuHza1TlHU</ht:news_item_picture>
+				<ht:news_item_source>Portal VV8</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Instinto de Vingança junta a estrela de O Predador e o criador de John Wick</ht:news_item_title>
+				<ht:news_item_title>Incêndio e tombamento de caminhões provocam interdições em dois trechos da Dom Pedro I</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://glp4.com/noticia/instinto-de-vinganca-junta-a-estrela-de-o-predador-e-o-criador-de-john-wick</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKMpZ43iQR4El2kzFqNAjwEhXTK952Qv03xGgSzc1tuOfqBaDi737fdIp2uIg</ht:news_item_picture>
-				<ht:news_item_source>Site GLP4</ht:news_item_source>
+				<ht:news_item_url>https://jornalestanciadeatibaia.com.br/incendio-e-tombamento-de-caminhoes-provocam-interdicoes-em-dois-trechos-da-dom-pedro-i/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYZEesevYhHR_SAvLOFfBayu68p2Y4n0LJcEChDEYyY7KDkhZesEEbrehum10</ht:news_item_picture>
+				<ht:news_item_source>Jornal Estância de Atibaia</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>riachuelo gloss</title>
+			<title>dia d</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=BR</link>
+			<pubDate>Fri, 11 Dec 2026 18:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMwWUxXi1c5IOHIiI5Y2jIcup-aElHRRnw3rIxQYdJCxGGXCB2_t8K8TNjiIs</ht:picture>
+			<ht:picture_source>GZH</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Dia D: filme injustiçado com Emily Blunt estreia no Prime Video</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://gauchazh.clicrbs.com.br/colunistas/ticiano-osorio/noticia/2026/12/filme-injusticado-com-emily-blunt-estreia-no-prime-video-cmxj4ql5001ok0165llt0jzjy.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMwWUxXi1c5IOHIiI5Y2jIcup-aElHRRnw3rIxQYdJCxGGXCB2_t8K8TNjiIs</ht:news_item_picture>
+				<ht:news_item_source>GZH</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Séries novas no streaming: 6 opções na Netflix e outras 4 estreias para assistir hoje</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://tangerina.uol.com.br/filmes-series/series-novas-no-streaming-6-opcoes-na-netflix-e-outras-4-estreias-para-assistir-hoje/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUdI17so6KQwyrHTo3AwJk6KAS_TjB6bKk5Ok3wXBDXGfL8nxdjzH5RISSGzk</ht:news_item_picture>
+				<ht:news_item_source>UOL</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>O que assistir no streaming no fim de semana: &apos;Dia D&apos;, &apos;O Convite&apos; e &apos;Rauls&apos;</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://exame.com/casual/o-que-assistir-no-streaming-no-fim-de-semana-dia-d-o-convite-e-rauls/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzQmg1FDLqEJScO2ERvjlSPuqLOct8fODJHS_d3aJFMD3Y3IYBPZ8Of6g3Frc</ht:news_item_picture>
+				<ht:news_item_source>Exame</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>estatísticas de jogadores da partida boston celtics x san antonio spurs</title>
 			<ht:approx_traffic>1000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=BR</link>
-			<pubDate>Thu, 10 Dec 2026 18:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmu8P2FgQiLMAcBHtpWG8himhAKSNatEoaVMKKKHy0mNHrwU91nFQGaGK_z5s</ht:picture>
-			<ht:picture_source>Publicitários Criativos</ht:picture_source>
+			<pubDate>Fri, 11 Dec 2026 18:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStG1vPJ9x457wqKcVnzJSj8Or37MJ5PK16saRvEe4-zVgZ5YwiG1U2YTTVRBE</ht:picture>
+			<ht:picture_source>NBA.com</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Riachuelo vai distribuir 530 mil kits de gloss gratuitos em lojas de todo o Brasil</ht:news_item_title>
+				<ht:news_item_title>LIVE | Spurs 15, Celtics 19</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.publicitarioscriativos.com/riachuelo-vai-distribuir-530-mil-kits-de-gloss-gratuitos-em-lojas-de-todo-o-brasil/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmu8P2FgQiLMAcBHtpWG8himhAKSNatEoaVMKKKHy0mNHrwU91nFQGaGK_z5s</ht:news_item_picture>
-				<ht:news_item_source>Publicitários Criativos</ht:news_item_source>
+				<ht:news_item_url>https://www.nba.com/game/sas-vs-bos-0062600001/play-by-play</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStG1vPJ9x457wqKcVnzJSj8Or37MJ5PK16saRvEe4-zVgZ5YwiG1U2YTTVRBE</ht:news_item_picture>
+				<ht:news_item_source>NBA.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Ganhe um Kit Glosslicious Fran by Franciny Ehlke na Riachuelo!</ht:news_item_title>
+				<ht:news_item_title>Denver Nuggets vs Golden State Warriors Dec 10, 2026 Box Scores</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.balneariocamboriushopping.com.br/detalhes-fique-por-dentro/ganhe-um-kit-glosslicious-fran-by-franciny-ehlke-na-riachuelo/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZ8WuZzRu5Tq4KtjwLW_czddj8XESLFUn8W_mq9hsHfFVyYXaJL5FP2RO28A</ht:news_item_picture>
-				<ht:news_item_source>Balneário Shopping</ht:news_item_source>
+				<ht:news_item_url>https://www.nba.com/game/den-vs-gsw-0022601223/box-score</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5v5b1B_7eOgzkx35IpAqLXpsjGgrYjdt9gjzO9V1g28lZbTholGVNYpR-HcE</ht:news_item_picture>
+				<ht:news_item_source>NBA.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Riachuelo emite vouchers para kit Glosslicious</ht:news_item_title>
+				<ht:news_item_title>Utah Jazz vs Los Angeles Lakers Dec 10, 2026 Box Scores</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://revistaempreende.com.br/riachuelo-vouchers-kit-gloss-fran-franciny-ehlke/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBXFQIFuNAzmBU05hbUR0Cb30uwx-KHHyNChzn61rOHpqkUdfH0jdtWBR87c8</ht:news_item_picture>
-				<ht:news_item_source>Revista Empreende</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>until dawn 2</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=BR</link>
-			<pubDate>Thu, 10 Dec 2026 18:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2QbJ9tVW4PBUEydHFNjCoeMlK_KAgjLCpDTxqtVf1RbIiGFmCcdQdVgAwyAQ</ht:picture>
-			<ht:picture_source>Pizza Fria</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Until Dawn 2 terá transmissão de gameplay com escolhas do público</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://pizzafria.ig.com.br/news/until-dawn-2-gameplay-ao-vivo/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2QbJ9tVW4PBUEydHFNjCoeMlK_KAgjLCpDTxqtVf1RbIiGFmCcdQdVgAwyAQ</ht:news_item_picture>
-				<ht:news_item_source>Pizza Fria</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>PlayStation convida fãs a moldarem a história de Until Dawn 2 em transmissão de gameplay ao vivo</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://br.ign.com/until-dawn-2/158360/playstation-convida-fas-a-moldarem-a-historia-de-until-dawn-2-em-transmissao-de-gameplay-ao-vivo</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6VTfY-gaTbL2U6A0tbagjRjERZ4HPInDtT3k_NeWI8CgDKI2Mrlp4uT1bXH4</ht:news_item_picture>
-				<ht:news_item_source>IGN Brasil</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Until Dawn 2 com desconto sai por R$ 162,34 na Amazon</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://meups.com.br/promocoes/until-dawn-2-desconto-cupom-amazon/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgOFKzbp9UdGN8ggKNRHE7AIB2311TLNVmevLNAfsGftYWtzOJPj6KY3nky94</ht:news_item_picture>
-				<ht:news_item_source>MeuPlayStation</ht:news_item_source>
+				<ht:news_item_url>https://www.nba.com/game/uta-vs-lal-0022601224/box-score</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTx1F0dnCxM5XX1bwXeAItuwraTPxk9oFnDDo7aVlM7YRDikP97zKcZqslCPY</ht:news_item_picture>
+				<ht:news_item_source>NBA.com</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>loja.</title>
-			<ht:approx_traffic>1000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=BR</link>
-			<pubDate>Thu, 10 Dec 2026 18:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREYhErECxshNgILSUQDUOcClaMDTbpfb99ZpRyJH4QlCJPwT5nXNLOustbT-8</ht:picture>
-			<ht:picture_source>A Gazeta</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Leilão vencido pela Havan no ES recebeu 220 lances; arremate triplicou valor inicial</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.agazeta.com.br/es/economia/terreno-dos-correios-na-serra-e-arrematado-por-r-126-4-milhoes-1226</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREYhErECxshNgILSUQDUOcClaMDTbpfb99ZpRyJH4QlCJPwT5nXNLOustbT-8</ht:news_item_picture>
-				<ht:news_item_source>A Gazeta</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Havan quer inaugurar sua maior loja do Brasil, e não será em uma capital; confira</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://mercadoeconsumo.com.br/09/12/2026/noticias-varejo/havan-quer-inaugurar-sua-maior-loja-do-brasil-e-nao-sera-em-uma-capital-confira/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj4SIn8FehTpRsRgJ38IdEI_OR-yg6dgDOf-mTewWSvlhgP2hfMzL2nk9-a0I</ht:news_item_picture>
-				<ht:news_item_source>Mercado&amp;Consumo</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Havan investe R$ 126 milhões em terreno no ES e prevê 200 empregos</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://simnoticias.com.br/economia/havan-investe-r-126-milhoes-em-terreno-no-es-e-preve-200-empregos/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1okKRWRcIuCsb5yFsSZrY7V_yENWJll-shOyJgVKZWMmhS8rpE11du-yWsDI</ht:news_item_picture>
-				<ht:news_item_source>Sim Notícias</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>ready or not</title>
+			<title>usyk</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=BR</link>
-			<pubDate>Thu, 10 Dec 2026 18:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ52-RBR3TPxS97MISe4MteRzn23jbjnVDBRTp-CbzLWF7O9ceqtoo1O4Jbpeo</ht:picture>
-			<ht:picture_source>Insider Gaming</ht:picture_source>
+			<pubDate>Fri, 11 Dec 2026 18:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD_LajwsX4Je8JN7VPMMKZmCkO5RDzoexOD1i8jM4Sz1QGGqhPCdeV3S8NESE</ht:picture>
+			<ht:picture_source>The Times</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Ready or Not Devs Reveal ‘Warrants’ at The Game Awards</ht:news_item_title>
+				<ht:news_item_title>Oleksandr Usyk: Fight greedy Fury again? No problem — but never my friend AJ</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://insider-gaming.com/ready-or-not-devs-warrants-reveal-the-game-awards/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ52-RBR3TPxS97MISe4MteRzn23jbjnVDBRTp-CbzLWF7O9ceqtoo1O4Jbpeo</ht:news_item_picture>
-				<ht:news_item_source>Insider Gaming</ht:news_item_source>
+				<ht:news_item_url>https://www.thetimes.com/sport/boxing/article/oleksandr-usyk-fight-tyson-fury-again-anthony-joshua-pclbc8n6v</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD_LajwsX4Je8JN7VPMMKZmCkO5RDzoexOD1i8jM4Sz1QGGqhPCdeV3S8NESE</ht:news_item_picture>
+				<ht:news_item_source>The Times</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Oleksandr Usyk explains exactly how he beat Tyson Fury and Anthony Joshua</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.mirror.co.uk/sport/boxing/usyk-fury-joshua-fight-boxing-37963645</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeV4wSZQPNz4FOKMqLcXaYDLZ1O90oW_2NnxRxAY2uCrh1VyWLbt5p-L4tCME</ht:news_item_picture>
+				<ht:news_item_source>The Mirror</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Usyk confirms his return in 2027 and names his preferred opponents</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://unn.ua/en/news/usyk-confirms-his-return-in-2027-and-names-his-preferred-opponents</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR91cqsIsLPHsZ72nDTp7sHhaaZi7W3yqJ3Ez16cmpq1-Sbo0lJ3_TK5t_E3pI</ht:news_item_picture>
+				<ht:news_item_source>Українські Національні Новини (УНН)</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>charles do bronx</title>
+			<title>ciberataque</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=BR</link>
-			<pubDate>Thu, 10 Dec 2026 18:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9kMm6l0SzAXHlhRmExTNebTjqRZwQcFkK3WfBJL1aUO-_EFuxgtQDSK9Llwk</ht:picture>
-			<ht:picture_source>ESPN Brasil</ht:picture_source>
+			<pubDate>Fri, 11 Dec 2026 18:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoAaWzSNPqaHaLrLJWctkJ8zlH_1lePyxmxrPeW5KgwlT0SxtZdyXr9d3sEo0</ht:picture>
+			<ht:picture_source>EL PAÍS</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Charles do Bronx e Diego Lopes dividem torcida e Poatan empolga em evento pré-UFC 335</ht:news_item_title>
+				<ht:news_item_title>La Organización Nacional de Trasplantes sufre un ciberataque</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.espn.com.br/mma/ufc/artigo/_/id/17626511/ufc-335-charles-do-bronx-e-diego-lopes-dividem-torcida-e-poatan-empolga-em-evento</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9kMm6l0SzAXHlhRmExTNebTjqRZwQcFkK3WfBJL1aUO-_EFuxgtQDSK9Llwk</ht:news_item_picture>
-				<ht:news_item_source>ESPN Brasil</ht:news_item_source>
+				<ht:news_item_url>https://elpais.com/tecnologia/2026-12-11/la-organizacion-nacional-de-transplantes-sufre-un-ciberataque.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoAaWzSNPqaHaLrLJWctkJ8zlH_1lePyxmxrPeW5KgwlT0SxtZdyXr9d3sEo0</ht:news_item_picture>
+				<ht:news_item_source>EL PAÍS</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Data UFC: informações e curiosidades sobre o UFC 335</ht:news_item_title>
+				<ht:news_item_title>La Organización Nacional de Trasplantes denuncia haber sufrido un hackeo, pese a que no se ha paralizado ningún proceso</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.ufc.com.br/news/data-ufc-informacoes-curiosidades-sobre-ufc-335</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcYK_Ef0I1TR25r3EM4esdJfTJThu7dFUII9TzsD6LuHYERyu7p1eRPZ0DuXc</ht:news_item_picture>
-				<ht:news_item_source>UFC.com.br</ht:news_item_source>
+				<ht:news_item_url>https://www.elplural.com/politica/espana/organizacion-nacional-trasplantes-denuncia-haber-sufrido-hackeo-pese-no-ha-paralizado-ningun-proceso_806934102</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPBb5xD36zWtPetk_QiVlq26Ohwfg__knp3CyFQZ3NJRUtCOje2qLVGJa-z7Y</ht:news_item_picture>
+				<ht:news_item_source>Elplural.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Charles do Bronx faz primeira luta no UFC desde morte de Allan Puro Osso: &quot;Não sei como vai ser&quot;</ht:news_item_title>
+				<ht:news_item_title>Ciberataque ONT España: sin fuga de datos</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://ge.globo.com/combate/noticia/2026/12/09/charles-do-bronx-faz-primeira-luta-no-ufc-desde-morte-de-allan-puro-osso-nao-sei-como-vai-ser.ghtml</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL5g-_V6kTrBvyOJUrXAUFhuoLJuXWPg9aT4XyVAq1Red3Kmv6Llf6ig4O1S8</ht:news_item_picture>
-				<ht:news_item_source>ge</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>cygames</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=BR</link>
-			<pubDate>Thu, 10 Dec 2026 18:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVIi4HR9s8W1k36NhjpfqYCy8Js0xCiuxqAnUYyJy7BdF7JDVb0eT64Tn6KKU</ht:picture>
-			<ht:picture_source>AUTOMATON</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>長期メンテ中の『グランブルーファンタジー（グラブル）』、“騎空団長オート総辞職”の危機は回避へ。14日間ログイン不能でも、クビにならないよう対応予定</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://automaton-media.com/articles/newsjp/20261210-484021/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVIi4HR9s8W1k36NhjpfqYCy8Js0xCiuxqAnUYyJy7BdF7JDVb0eT64Tn6KKU</ht:news_item_picture>
-				<ht:news_item_source>AUTOMATON</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Cygames、一部ゲームタイトルでデータ漏えいを確認 個人情報は影響なし 早期復旧のため「ウマ娘」「グラブル」など5タイトルの運用環境をAWSに</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://gamebiz.jp/news/436610</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtsl4hjXgoe_ssr8BJpaYPYAOdqxCWi18kJyyu8KgWmNlFMkpCtCokJfve8lQ</ht:news_item_picture>
-				<ht:news_item_source>gamebiz【ゲームビズ】</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>『デレステ』“LIVE Carnival～2026 Winter～”はサービス再開後に開催。ログボなどの補填も実施予定</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://dengekionline.com/article/202612/96857</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR70AJledqNKWeY-PmQs57AABudi5AcwbOcGHgxbnHKOfqZSdW2Icuqs6B241M</ht:news_item_picture>
-				<ht:news_item_source>電撃オンライン</ht:news_item_source>
+				<ht:news_item_url>https://enfoquedigital.cl/ciberataque-digital-afecta-sistemas-de-la-organizacion-nacional-de-trasplantes-en-espana/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXO77MH08uvdORH2Yoz1HDiL0zIOb34asxynOOKPAd1Zk58WrMKOlzodrCj58</ht:news_item_picture>
+				<ht:news_item_source>Enfoque Digital TV</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
