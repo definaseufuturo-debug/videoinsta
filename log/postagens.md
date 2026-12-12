@@ -428,3 +428,4 @@
 - 2026-12-12 02:20 | jesusislove | produção | NADA PRODUZIDO (12:00 e 19:00): regra de parada do calendário segue sem decisão do Jonas. yt_stats de hoje: fora os 3 campeões (41 a 176 mil), o melhor Short está em 4,5 mil e os da fase 'momentos que passam' ficam abaixo de 2,8 mil.
 - 2026-12-12 09:57 | cristao-2026-12-12-mulher-de-lo | cristao | ok 18068895161656895
 - 2026-12-12 09:57 | - | jesusislove | nada na fila (proximo vazio)
+- 2026-12-12 11:53 | - | cristao+jesusislove | nada nas filas (proximo vazio; cristao com 1 pendente às 19:00: oracao-repetida)
