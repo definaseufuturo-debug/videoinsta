@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "DEBATE (sab 12/12). Assunto quente: EC 143 (PEC 26/2026), ajuste fiscal, promulgada em 11/12/2026. Fontes: (1) Camara dos Deputados Noticias 1328732 (11/12/2026): gatilho com alta da divida/PIB, teto real 1,8% em vez de 2,5%, pessoal so IPCA, cortes de 30% custeio, 10% emendas, 20% renuncias, 30% fundo eleitoral; argumentos (Hildo Rocha: cortar despesa e nao so arrecadar; Lindbergh Farias: risco de recessao e tira autonomia de presidente eleito). (2) DGABC (11/12/2026): promulgacao, 362x121 no 2o turno, mesmos gatilhos. (3) Terra e JBNews, dados BC: divida bruta 83,7% do PIB em out/2026 (maior desde 2021), juros nominais R$ 1,216 tri em 12 meses. (4) A Gazeta e Brasil247 (11/12/2026): economia prevista pelo governo caiu para cerca de R$ 70 bi em 2027. (5) Brasil de Fato (11/12/2026): criticos apontam aperto no investimento; estimativa de 45 a 56 bi por economistas.",
+ "say": {},
+ "fish": {
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.2,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "O governo devia ser obrigado a segurar os gastos?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.35,
+   "text": "Dia onze de dezembro, o Congresso promulgou o ajuste: se a dívida sobe, o gasto só cresce um vírgula oito por cento acima da inflação."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.35,
+   "text": "Lado A, segurar. A dívida chegou a oitenta e três vírgula sete por cento do PIB. Quem defende diz: tem que cortar despesa, não só arrecadar mais."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.35,
+   "text": "Lado B, não travar. Salário de servidor só repõe a inflação e o investimento pode encolher. Críticos falam em risco de recessão."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.35,
+   "text": "O dado que incomoda os dois: o governo prevê economizar uns setenta bilhões em um ano. Só de juros, foram um vírgula dois trilhão em doze meses."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.35,
+   "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: aposentadoria aos sessenta e cinco. Segue pra não perder."
+  }
+ ],
+ "tailAfterLastClip": 1.2,
+ "keywords": []
+}
