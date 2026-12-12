@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.98,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Virar uma estátua de sal só por olhar para trás: foi justo? Foi o que aconteceu com a mulher de Ló."
+    },
+    {
+      "id": "c2",
+      "text": "Lado sim. A ordem foi clara: salve a sua vida e não olhe para trás. E antes disso, os anjos a puxaram pela mão para fora da cidade."
+    },
+    {
+      "id": "c3",
+      "text": "Séculos depois, Jesus deixa um aviso curto: lembrem-se da mulher de Ló. Para este lado, o corpo saiu, mas o coração ficou em Sodoma."
+    },
+    {
+      "id": "c4",
+      "text": "Lado não. Parece duro demais. Ali ficavam a casa, a vida inteira, e talvez gente que ela amava. Quem nunca olhou para trás?"
+    },
+    {
+      "id": "c5",
+      "text": "O detalhe que quase ninguém repara: o hebraico diz que ela olhou de trás dele, atrás de Ló. E o verbo é de olhar com atenção. Muitos entendem que ela foi ficando pelo caminho."
+    },
+    {
+      "id": "c6",
+      "text": "E o sal? Perto do Mar Morto há montanhas de sal, e até uma coluna que o povo chama de mulher de Ló. Mas ninguém pode provar que seja ela."
+    },
+    {
+      "id": "c7",
+      "text": "E você: foi justo, sim ou não? Comenta a sua resposta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
