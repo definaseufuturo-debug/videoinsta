@@ -1,63 +1,457 @@
 {
- "status": "pendente",
- "acao": "stats",
- "canal": "cristao",
- "ids": [
-  "g6QflGCbiFI",
-  "dEB1h00ab4s",
-  "8kDNaYwcMRk",
-  "FGKKhnESDIs",
-  "D5GafH0VPR4",
-  "fZEhS4BcGL4",
-  "wEBdQNEvmio",
-  "ApDZbdYKiVA",
-  "_Rxn22rycyY",
-  "If5BT57GK64",
-  "AiFT-xB6G4U",
-  "4b04uHo3LkM",
-  "lOv2KMYCsgc",
-  "QU2Nbme0MPo",
-  "865lT4g8KxE",
-  "3fbLiGjggp0",
-  "D_8wsjB-l5g",
-  "hx-HtLlhRys",
-  "taMaW7SG7Y0",
-  "KRk4-JjnwJM",
-  "p04ex7a66ro",
-  "1tq3xBXosjo",
-  "czX6Y9cfdec",
-  "GI6_fQOmaZM",
-  "3oDTwiFzr-E",
-  "WHagDzyEosQ",
-  "DyuX3KCpZQQ",
-  "DrKnPmxEaVo",
-  "JrjgovGCPlc",
-  "vfLn9AXJd6E",
-  "g5-h35CE6Jg",
-  "rxwIg__9v5Y",
-  "PIlgtI1JlLA",
-  "CdthFlQruU8",
-  "E1iTKri56SI",
-  "Z6FrEU89tzY",
-  "pZwCqWt7BPA",
-  "4YebEVibEaI",
-  "Sm_SKWXRQb4",
-  "Ix0-c6dK05c",
-  "FVM0OjZ10lc",
-  "v5FvxhLJLDk",
-  "VaECL0-I1Xk",
-  "uUjviSrHq_U",
-  "LXoPT5_EvjM",
-  "scGbFekVSM0",
-  "k166q-LZy9o",
-  "AZOIv1dPY_s",
-  "FXGoO7RrjH8",
-  "akzB-pooZZU",
-  "guqQUv7OeMs",
-  "_7P6L_e7K48",
-  "Wx1GEzehZs8",
-  "66aVXsDdUy4",
-  "PQbmcqDS1mA",
-  "UeTLBlF8o_w"
- ]
+  "status": "ok",
+  "acao": "stats",
+  "canal": "cristao",
+  "ids": [
+    "g6QflGCbiFI",
+    "dEB1h00ab4s",
+    "8kDNaYwcMRk",
+    "FGKKhnESDIs",
+    "D5GafH0VPR4",
+    "fZEhS4BcGL4",
+    "wEBdQNEvmio",
+    "ApDZbdYKiVA",
+    "_Rxn22rycyY",
+    "If5BT57GK64",
+    "AiFT-xB6G4U",
+    "4b04uHo3LkM",
+    "lOv2KMYCsgc",
+    "QU2Nbme0MPo",
+    "865lT4g8KxE",
+    "3fbLiGjggp0",
+    "D_8wsjB-l5g",
+    "hx-HtLlhRys",
+    "taMaW7SG7Y0",
+    "KRk4-JjnwJM",
+    "p04ex7a66ro",
+    "1tq3xBXosjo",
+    "czX6Y9cfdec",
+    "GI6_fQOmaZM",
+    "3oDTwiFzr-E",
+    "WHagDzyEosQ",
+    "DyuX3KCpZQQ",
+    "DrKnPmxEaVo",
+    "JrjgovGCPlc",
+    "vfLn9AXJd6E",
+    "g5-h35CE6Jg",
+    "rxwIg__9v5Y",
+    "PIlgtI1JlLA",
+    "CdthFlQruU8",
+    "E1iTKri56SI",
+    "Z6FrEU89tzY",
+    "pZwCqWt7BPA",
+    "4YebEVibEaI",
+    "Sm_SKWXRQb4",
+    "Ix0-c6dK05c",
+    "FVM0OjZ10lc",
+    "v5FvxhLJLDk",
+    "VaECL0-I1Xk",
+    "uUjviSrHq_U",
+    "LXoPT5_EvjM",
+    "scGbFekVSM0",
+    "k166q-LZy9o",
+    "AZOIv1dPY_s",
+    "FXGoO7RrjH8",
+    "akzB-pooZZU",
+    "guqQUv7OeMs",
+    "_7P6L_e7K48",
+    "Wx1GEzehZs8",
+    "66aVXsDdUy4",
+    "PQbmcqDS1mA",
+    "UeTLBlF8o_w"
+  ],
+  "stats": {
+    "g6QflGCbiFI": {
+      "views": 72589,
+      "likes": 2012,
+      "comments": 18,
+      "dur": "PT31S",
+      "title": "No desenho do seu filho, você é uma tela #Shorts"
+    },
+    "dEB1h00ab4s": {
+      "views": 176700,
+      "likes": 4575,
+      "comments": 101,
+      "dur": "PT31S",
+      "title": "Você não vai saber que foi a última vez que pegou seu filho no colo #Shorts"
+    },
+    "8kDNaYwcMRk": {
+      "views": 41462,
+      "likes": 1660,
+      "comments": 29,
+      "dur": "PT31S",
+      "title": "Ele segurou a sua mão no primeiro passo. Você vai segurar a dele? #Shorts"
+    },
+    "FGKKhnESDIs": {
+      "views": 12,
+      "likes": 0,
+      "comments": 0,
+      "dur": "PT31S",
+      "title": "Ele aprendeu a resposta com você: agora não #Shorts"
+    },
+    "D5GafH0VPR4": {
+      "views": 48,
+      "likes": 3,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "Você esqueceu a frase. Ele carregou por 30 anos. #Shorts"
+    },
+    "fZEhS4BcGL4": {
+      "views": 2347,
+      "likes": 92,
+      "comments": 3,
+      "dur": "PT34S",
+      "title": "Ela ligou 47 vezes. Você ligou uma. #Shorts"
+    },
+    "wEBdQNEvmio": {
+      "views": 4457,
+      "likes": 195,
+      "comments": 2,
+      "dur": "PT34S",
+      "title": "Por que você não é igual ao seu irmão? Ele ouviu e encolheu. #Shorts"
+    },
+    "ApDZbdYKiVA": {
+      "views": 2525,
+      "likes": 99,
+      "comments": 3,
+      "dur": "PT34S",
+      "title": "Seu filho nunca ouviu você pedir desculpa. Ele aprendeu a esconder. #Shorts"
+    },
+    "_Rxn22rycyY": {
+      "views": 4561,
+      "likes": 212,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "Ele fechou a porta, mas queria que você ficasse #Shorts"
+    },
+    "If5BT57GK64": {
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "dur": "PT20S",
+      "title": "Seu filho esquece o leite derramado. Não esquece o seu grito. #Shorts"
+    },
+    "AiFT-xB6G4U": {
+      "views": 1247,
+      "likes": 46,
+      "comments": 0,
+      "dur": "PT25S",
+      "title": "Você viu 4 horas da vida dos outros hoje. E a sua? #Shorts"
+    },
+    "4b04uHo3LkM": {
+      "views": 1362,
+      "likes": 56,
+      "comments": 2,
+      "dur": "PT21S",
+      "title": "Motivação te leva até a primeira chuva. Disciplina te leva até o fim. #Shorts"
+    },
+    "lOv2KMYCsgc": {
+      "views": 2793,
+      "likes": 76,
+      "comments": 1,
+      "dur": "PT21S",
+      "title": "Ele não vai lembrar da comida. Vai lembrar se você olhou pra ele. #Shorts"
+    },
+    "QU2Nbme0MPo": {
+      "views": 1854,
+      "likes": 60,
+      "comments": 0,
+      "dur": "PT21S",
+      "title": "Dá pra ganhar mais dinheiro. Não dá pra ganhar mais domingo. #Shorts"
+    },
+    "865lT4g8KxE": {
+      "views": 2479,
+      "likes": 99,
+      "comments": 0,
+      "dur": "PT21S",
+      "title": "\"Vai ler a Bíblia, menino!\" 20 anos depois ele mandou igual, no celular #Shorts"
+    },
+    "3fbLiGjggp0": {
+      "views": 1454,
+      "likes": 50,
+      "comments": 0,
+      "dur": "PT21S",
+      "title": "\"Toma, agora me deixa trabalhar\" 20 anos depois o filho disse o mesmo #Shorts"
+    },
+    "D_8wsjB-l5g": {
+      "views": 1285,
+      "likes": 41,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"Eu vou, filho. Prometo.\" 20 anos depois a cadeira vazia era a do filho #Shorts"
+    },
+    "hx-HtLlhRys": {
+      "views": 1247,
+      "likes": 42,
+      "comments": 2,
+      "dur": "PT22S",
+      "title": "\"Eu não peço desculpa pra criança\" 20 anos depois o filho disse o mesmo #Shorts"
+    },
+    "taMaW7SG7Y0": {
+      "views": 1601,
+      "likes": 48,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"Por que você não é igual ao seu irmão?\" 20 anos depois ele disse o mesmo #Shorts"
+    },
+    "KRk4-JjnwJM": {
+      "views": 1286,
+      "likes": 29,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"Olha a vergonha que você me fez passar!\" 20 anos depois ele gritou igual #Shorts"
+    },
+    "p04ex7a66ro": {
+      "views": 1643,
+      "likes": 58,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"Engole o choro!\" — 20 anos depois ele disse o mesmo ao filho #Shorts"
+    },
+    "1tq3xBXosjo": {
+      "views": 1480,
+      "likes": 42,
+      "comments": 7,
+      "dur": "PT22S",
+      "title": "\"Alguém pode me ajudar?\" — 20 anos depois o filho fez o mesmo em casa #Shorts"
+    },
+    "czX6Y9cfdec": {
+      "views": 1197,
+      "likes": 35,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"Vai brincar lá fora, tô ocupado\" — 20 anos depois o filho disse o mesmo #Shorts"
+    },
+    "GI6_fQOmaZM": {
+      "views": 1477,
+      "likes": 38,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"Que nota é essa?!\" — 20 anos depois ele rasgou o boletim do filho #Shorts"
+    },
+    "3oDTwiFzr-E": {
+      "views": 1386,
+      "likes": 47,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"Você não faz nada direito\" — 20 anos depois virou a voz na cabeça dele #Shorts"
+    },
+    "WHagDzyEosQ": {
+      "views": 65,
+      "likes": 1,
+      "comments": 1,
+      "dur": "PT22S",
+      "title": "\"Orar pra quê? Vai dormir\" — 30 anos depois ele não sabia a quem chamar #Shorts"
+    },
+    "DyuX3KCpZQQ": {
+      "views": 1210,
+      "likes": 23,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"Tá bom, pra não ter briga\" — 10 anos depois ele não aceita um \"não\" #Shorts"
+    },
+    "DrKnPmxEaVo": {
+      "views": 1053,
+      "likes": 21,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"8,5? E os outros 1,5?\" — 20 anos depois ele disse o mesmo #Shorts"
+    },
+    "JrjgovGCPlc": {
+      "views": 1092,
+      "likes": 15,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"Diz que eu não tô em casa\" — 20 anos depois ele fez o mesmo #Shorts"
+    },
+    "vfLn9AXJd6E": {
+      "views": 1290,
+      "likes": 24,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"Você nunca escuta!\" — ele ouviu tudo atrás da porta #Shorts"
+    },
+    "g5-h35CE6Jg": {
+      "views": 1348,
+      "likes": 28,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"Não vou na casa da sua avó\" — 20 anos depois ele disse o mesmo #Shorts"
+    },
+    "rxwIg__9v5Y": {
+      "views": 989,
+      "likes": 17,
+      "comments": 0,
+      "dur": "PT22S",
+      "title": "\"Isso não dá dinheiro, larga isso\" — 20 anos depois ele disse o mesmo #Shorts"
+    },
+    "PIlgtI1JlLA": {
+      "views": 30,
+      "likes": 3,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "Ele finge que dorme no carro pra você carregar #Shorts"
+    },
+    "CdthFlQruU8": {
+      "views": 1048,
+      "likes": 41,
+      "comments": 1,
+      "dur": "PT34S",
+      "title": "Um dia ele para de pedir a historinha. Você sabe qual foi a última? #Shorts"
+    },
+    "E1iTKri56SI": {
+      "views": 2379,
+      "likes": 97,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "A última vez que ele correu até você na porta #Shorts"
+    },
+    "Z6FrEU89tzY": {
+      "views": 1170,
+      "likes": 56,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "Quando foi a última vez que ele disse 'te amo' sem você pedir? #Shorts"
+    },
+    "pZwCqWt7BPA": {
+      "views": 1109,
+      "likes": 45,
+      "comments": 1,
+      "dur": "PT34S",
+      "title": "Um dia ele entra na escola sem olhar pra trás #Shorts"
+    },
+    "4YebEVibEaI": {
+      "views": 1191,
+      "likes": 36,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "O dia em que você soltou o banco da bicicleta #Shorts"
+    },
+    "Sm_SKWXRQb4": {
+      "views": 765,
+      "likes": 37,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "A bagunça que você vai sentir saudade #Shorts"
+    },
+    "Ix0-c6dK05c": {
+      "views": 946,
+      "likes": 34,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "Você tem 18 verões com ele. Quantos já gastou? #Shorts"
+    },
+    "FVM0OjZ10lc": {
+      "views": 1043,
+      "likes": 37,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "O bilhete na lancheira que ele finge não ler #Shorts"
+    },
+    "v5FvxhLJLDk": {
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "Toda mãe guarda o primeiro sapatinho. Ele sabe? #Shorts"
+    },
+    "VaECL0-I1Xk": {
+      "views": 1000,
+      "likes": 30,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "Ele pergunta por quê mil vezes. Um dia ele para. #Shorts"
+    },
+    "uUjviSrHq_U": {
+      "views": 910,
+      "likes": 40,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "Mais cinco minutinhos: você deu ou disse depois? #Shorts"
+    },
+    "LXoPT5_EvjM": {
+      "views": 359,
+      "likes": 10,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "A mesa cheia que você vai querer de volta #Shorts"
+    },
+    "scGbFekVSM0": {
+      "views": 516,
+      "likes": 11,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "A casa fica grande demais quando eles crescem #Shorts"
+    },
+    "k166q-LZy9o": {
+      "views": 1082,
+      "likes": 36,
+      "comments": 1,
+      "dur": "PT34S",
+      "title": "Um dia ela solta a sua mão na rua #Shorts"
+    },
+    "AZOIv1dPY_s": {
+      "views": 405,
+      "likes": 9,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "A receita da vovó só existe na mão dela #Shorts"
+    },
+    "FXGoO7RrjH8": {
+      "views": 1264,
+      "likes": 31,
+      "comments": 2,
+      "dur": "PT34S",
+      "title": "Um dia ele para de pedir pra você empurrar #Shorts"
+    },
+    "akzB-pooZZU": {
+      "views": 937,
+      "likes": 16,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "Quando foi a última vez que você penteou o cabelo dela? #Shorts"
+    },
+    "guqQUv7OeMs": {
+      "views": 1042,
+      "likes": 35,
+      "comments": 2,
+      "dur": "PT34S",
+      "title": "Seu avô tem uma história que ninguém anotou #Shorts"
+    },
+    "_7P6L_e7K48": {
+      "views": 1014,
+      "likes": 27,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "Ele fecha a porta, mas ainda diz boa noite #Shorts"
+    },
+    "Wx1GEzehZs8": {
+      "views": 1175,
+      "likes": 39,
+      "comments": 2,
+      "dur": "PT34S",
+      "title": "Ele não pede ajuda, mas a mochila pesa #Shorts"
+    },
+    "66aVXsDdUy4": {
+      "views": 949,
+      "likes": 9,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "Toda mãe guarda os dentinhos de leite #Shorts"
+    },
+    "PQbmcqDS1mA": {
+      "views": 165,
+      "likes": 2,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "A vó ainda põe o seu prato no domingo #Shorts"
+    },
+    "UeTLBlF8o_w": {
+      "views": 142,
+      "likes": 2,
+      "comments": 0,
+      "dur": "PT34S",
+      "title": "O caminho da escola é onde ela ainda conta tudo #Shorts"
+    }
+  }
 }
