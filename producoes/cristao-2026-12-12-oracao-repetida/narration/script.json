@@ -1,0 +1,65 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate da fé (19:00): Mt 6:7-9; Mt 26:44; Lc 18:1-7; Sl 136 (26 versículos com o refrão) (ARC/NVI de memória). 2ª fonte: Wikipedia Matthew 6:7 (battalogeo, raro; leituras). ",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.98,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Repetir a mesma oração vale? Ou Deus não escuta quem fala sempre a mesma coisa?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.5,
+   "text": "Lado não. Jesus ensina: quando orarem, não usem vãs repetições, como os pagãos, que pensam que por muito falar serão ouvidos."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.5,
+   "text": "E ainda diz que o Pai já sabe do que você precisa antes de você pedir. Para este lado, oração é conversa, não é frase decorada no automático."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.5,
+   "text": "Lado sim. No Getsêmani, o próprio Jesus orou pela terceira vez dizendo as mesmas palavras. E contou a história da viúva que insistiu tanto que o juiz atendeu."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.5,
+   "text": "E tem mais: o Salmo cento e trinta e seis repete vinte e seis vezes: porque o seu amor dura para sempre. E logo depois do aviso, Jesus ensina o Pai Nosso, que muitos repetem até hoje."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.5,
+   "text": "O detalhe: a palavra grega para vãs repetições é muito rara e lembra tagarelice. O problema apontado na mesma frase é achar que Deus ouve pela quantidade de palavras."
+  },
+  {
+   "id": "c7",
+   "scene": 7,
+   "minStart": 0,
+   "gapAfterPrev": 0.5,
+   "text": "E você: repetir oração vale, sim ou não? Comenta a sua resposta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 2.0,
+ "keywords": []
+}
