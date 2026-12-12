@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "O governo devia ser obrigado a segurar os gastos?"
+    },
+    {
+      "id": "c2",
+      "text": "Dia onze de dezembro, o Congresso promulgou o ajuste: se a dívida sobe, o gasto só cresce um vírgula oito por cento acima da inflação."
+    },
+    {
+      "id": "c3",
+      "text": "Lado A, segurar. A dívida chegou a oitenta e três vírgula sete por cento do PIB. Quem defende diz: tem que cortar despesa, não só arrecadar mais."
+    },
+    {
+      "id": "c4",
+      "text": "Lado B, não travar. Salário de servidor só repõe a inflação e o investimento pode encolher. Críticos falam em risco de recessão."
+    },
+    {
+      "id": "c5",
+      "text": "O dado que incomoda os dois: o governo prevê economizar uns setenta bilhões em um ano. Só de juros, foram um vírgula dois trilhão em doze meses."
+    },
+    {
+      "id": "c6",
+      "text": "E você: A ou B? Comenta e marca quem discorda. Amanhã: aposentadoria aos sessenta e cinco. Segue pra não perder."
+    }
+  ]
+}
