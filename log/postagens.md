@@ -431,3 +431,4 @@
 - 2026-12-12 11:53 | - | cristao+jesusislove | nada nas filas (proximo vazio; cristao com 1 pendente às 19:00: oracao-repetida)
 - 2026-12-12 18:58 | cristao-2026-12-12-oracao-repetida | cristao | ok 18123896404750727
 - 2026-12-12 18:58 | - | jesusislove | nada na fila (proximo vazio)
+- 2026-12-12 19:52 | 2026-12-11-taxa-big-techs | atrasado (agendado 12-11 19:00) | ok 18186084307436351 | yt wvCzXslSfPs
