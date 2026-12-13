@@ -436,3 +436,5 @@
 - 2026-12-13 02:05 | cristao-2026-12-13-davi-urias | produção cristão 07:00 | na fila (lousa de giz, voz Fish 4, 63 s com CTA)
 - 2026-12-13 02:05 | cristao-2026-12-13-jejum | produção cristão 19:00 | na fila (lousa de giz, voz Fish 4, 61 s com CTA)
 - 2026-12-13 02:05 | jesusislove | produção | NADA PRODUZIDO (12:00 e 19:00): regra de parada do calendário segue sem decisão do Jonas.
+- 2026-12-13 06:56 | cristao-2026-12-13-davi-urias | cristao | ok 18135409907313725
+- 2026-12-13 06:56 | jesusislove | jesusislove | nada na fila
