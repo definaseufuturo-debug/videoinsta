@@ -1,0 +1,18 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "DEBATE (dom 13/12). Tema da fila, prometido no video anterior. Fontes: (1) OCDE, press release Pensions at a Glance 2025 (nov/2025): idade normal media 64,7 (homens) e 63,9 (mulheres) p/ quem se aposenta em 2024; minimo 62 (Colombia, Luxemburgo, Eslovenia). (2) EC 103/2019 via Jornal de Brasilia e Brasil61: Brasil 65 H / 62 M. (3) Dinamarca: 67 hoje, lei de mai/2025 leva a 70 em 2040 (IBTimes, Yahoo/AFP, Malay Mail). (4) IBGE tabua 2025 (nov/2026): aos 65, mais 18,9 anos (IstoE, Gazeta do Parana, Acessa); homem ao nascer 73,5 (NSC). (5) Proposta de 67 anos (grupo Fraga/Tafner, ago/2026) e gasto ~8% do PIB hoje, ~13% em 2070 sem reforma e ~10% com (Brasil61 29/08/2026; Jornal de Brasilia 28/08/2026 confirma 8% e ~10%). (6) Contra: Sindnapi (Viva): peso cai no trabalhador; antes cobrar sonegadores e dividas.",
+ "say": {},
+ "fish": {"voice": "b1cab1f57b8d41aeb225d7d8bafc0806", "speed": 1.2, "model": "s2.1-pro-free"},
+ "clips": [
+  {"id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Aposentar só aos sessenta e cinco: é justo?"},
+  {"id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.3, "text": "No Brasil, é sessenta e cinco para homem e sessenta e dois para mulher. Na Colômbia, o homem se aposenta aos sessenta e dois. Na Dinamarca, aos sessenta e sete."},
+  {"id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.3, "text": "Lado A, subir para sessenta e sete. Quem chega aos sessenta e cinco vive, em média, quase mais dezenove anos. E a conta não para de crescer."},
+  {"id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.3, "text": "Lado B, não mexer. A regra já mudou em dois mil e dezenove. Sindicato de aposentados diz: o peso cai em quem trabalha. Cobrem primeiro os sonegadores."},
+  {"id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.3, "text": "O dado que incomoda os dois: mesmo com sessenta e sete, o gasto ainda sobe, de oito para uns dez por cento do PIB."},
+  {"id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.3, "text": "A, subir, ou B, manter? Comenta e marca quem discorda. Amanhã: gorjeta de dez por cento. Segue pra não perder."}
+ ],
+ "tailAfterLastClip": 1.0,
+ "keywords": []
+}

@@ -432,3 +432,4 @@
 - 2026-12-12 18:58 | cristao-2026-12-12-oracao-repetida | cristao | ok 18123896404750727
 - 2026-12-12 18:58 | - | jesusislove | nada na fila (proximo vazio)
 - 2026-12-12 19:52 | 2026-12-11-taxa-big-techs | atrasado (agendado 12-11 19:00) | ok 18186084307436351 | yt wvCzXslSfPs
+- 2026-12-13 00:22 | 2026-12-13-aposentadoria-65 | produção mindloop B3 debate | tema da fila (prometido no vídeo anterior); Fish voz jovem, 41 s com cartão, na fila 13/12 20:00. Fila segue 1 dia atrasada (2026-12-12-ajuste-fiscal pendente sai antes; este deve sair 14/12). Vídeo promete gorjeta de 10% para o próximo.
