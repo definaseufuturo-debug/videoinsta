@@ -438,3 +438,4 @@
 - 2026-12-13 02:05 | jesusislove | produção | NADA PRODUZIDO (12:00 e 19:00): regra de parada do calendário segue sem decisão do Jonas.
 - 2026-12-13 06:56 | cristao-2026-12-13-davi-urias | cristao | ok 18135409907313725
 - 2026-12-13 06:56 | jesusislove | jesusislove | nada na fila
+- 2026-12-13 11:53 | nada nas filas | cristao+jesusislove | nada vencido (cristao: próximo jejum 19:00; jesusislove: vazia)
