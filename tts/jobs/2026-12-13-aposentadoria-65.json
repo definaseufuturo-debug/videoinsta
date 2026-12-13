@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Aposentar só aos sessenta e cinco: é justo?"
+    },
+    {
+      "id": "c2",
+      "text": "No Brasil, é sessenta e cinco para homem e sessenta e dois para mulher. Na Colômbia, o homem se aposenta aos sessenta e dois. Na Dinamarca, aos sessenta e sete."
+    },
+    {
+      "id": "c3",
+      "text": "Lado A, subir para sessenta e sete. Quem chega aos sessenta e cinco vive, em média, quase mais dezenove anos. E a conta não para de crescer."
+    },
+    {
+      "id": "c4",
+      "text": "Lado B, não mexer. A regra já mudou em dois mil e dezenove. Sindicato de aposentados diz: o peso cai em quem trabalha. Cobrem primeiro os sonegadores."
+    },
+    {
+      "id": "c5",
+      "text": "O dado que incomoda os dois: mesmo com sessenta e sete, o gasto ainda sobe, de oito para uns dez por cento do PIB."
+    },
+    {
+      "id": "c6",
+      "text": "A, subir, ou B, manter? Comenta e marca quem discorda. Amanhã: gorjeta de dez por cento. Segue pra não perder."
+    }
+  ]
+}
