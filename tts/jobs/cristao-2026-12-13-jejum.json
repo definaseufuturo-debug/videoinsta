@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.98,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Crente que não faz jejum está em pecado? Tem gente que jura que sim."
+    },
+    {
+      "id": "c2",
+      "text": "Lado sim. Jesus não disse: se você jejuar. Ele disse: quando jejuardes. E avisou que, quando o noivo fosse tirado, os discípulos iam jejuar."
+    },
+    {
+      "id": "c3",
+      "text": "E a igreja jejuou mesmo. Em Antioquia, eles jejuaram e oraram antes de enviar Paulo e Barnabé."
+    },
+    {
+      "id": "c4",
+      "text": "Lado não. Perguntaram por que os discípulos de Jesus não jejuavam, e ele comparou com uma festa de casamento. E o Novo Testamento não marca dia, hora nem duração. Para este lado, é entrega, não cobrança."
+    },
+    {
+      "id": "c5",
+      "text": "O detalhe que quase ninguém prega: em Isaías cinquenta e oito, Deus reclama de um povo que jejuava e explorava os empregados. O jejum que ele quer é soltar quem está preso na injustiça e repartir o pão com quem tem fome."
+    },
+    {
+      "id": "c6",
+      "text": "E Jesus ainda avisou: quem jejua para aparecer já recebeu a recompensa. É entre você e Deus. E quem tem problema de saúde precisa falar com o médico antes."
+    },
+    {
+      "id": "c7",
+      "text": "E você: jejum é obrigação, sim ou não? Comenta a sua resposta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
