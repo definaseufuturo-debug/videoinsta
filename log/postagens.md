@@ -434,3 +434,5 @@
 - 2026-12-12 19:52 | 2026-12-11-taxa-big-techs | atrasado (agendado 12-11 19:00) | ok 18186084307436351 | yt wvCzXslSfPs
 - 2026-12-13 00:22 | 2026-12-13-aposentadoria-65 | produção mindloop B3 debate | tema da fila (prometido no vídeo anterior); Fish voz jovem, 41 s com cartão, na fila 13/12 20:00. Fila segue 1 dia atrasada (2026-12-12-ajuste-fiscal pendente sai antes; este deve sair 14/12). Vídeo promete gorjeta de 10% para o próximo.
 - 2026-12-13 02:05 | cristao-2026-12-13-davi-urias | produção cristão 07:00 | na fila (lousa de giz, voz Fish 4, 63 s com CTA)
+- 2026-12-13 02:05 | cristao-2026-12-13-jejum | produção cristão 19:00 | na fila (lousa de giz, voz Fish 4, 61 s com CTA)
+- 2026-12-13 02:05 | jesusislove | produção | NADA PRODUZIDO (12:00 e 19:00): regra de parada do calendário segue sem decisão do Jonas.
