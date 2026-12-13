@@ -442,3 +442,4 @@
 - 2026-12-13 14:55 | jil-coletanea-7 | jesusislove-longo | yt z01grhFirSA | capa ok | obs: 15 histórias (8:15); só 2 Shorts novos na semana (09/12), completado com 13 antigos; abre com 'A última vez' (campeã de views, nunca tinha aberto)
 - 2026-12-13 18:57 | cristao-2026-12-13-jejum | cristao | ok 17925767862265905
 - 2026-12-13 18:57 | jesusislove | jesusislove | nada na fila (fila vazia; reserva 0)
+- 2026-12-13 20:00 | 2026-12-12-ajuste-fiscal | agendado | ok 18204348037385395 | yt YLUMA0yMhyU
