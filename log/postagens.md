@@ -449,3 +449,4 @@
 - 2026-12-14 02:05 | jesusislove | produção | NADA PRODUZIDO (12:00 e 19:00): regra de parada do calendário segue sem decisão do Jonas.
 - 2026-12-14 06:52 | cristao-2026-12-14-sansao | cristao | ok 18042260780891662
 - 2026-12-14 06:52 | jesusislove | nada na fila de JesusIsLove (tarefa G; sem vídeo para o YouTube)
+- 2026-12-14 11:53 | cristao+jesusislove | cristao/jesusislove | nada nas filas agora (cristao: proximo 19:00 = cristao-2026-12-14-juramento; jesusislove: 0 pendentes)
