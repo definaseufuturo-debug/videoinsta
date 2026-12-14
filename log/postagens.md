@@ -443,3 +443,4 @@
 - 2026-12-13 18:57 | cristao-2026-12-13-jejum | cristao | ok 17925767862265905
 - 2026-12-13 18:57 | jesusislove | jesusislove | nada na fila (fila vazia; reserva 0)
 - 2026-12-13 20:00 | 2026-12-12-ajuste-fiscal | agendado | ok 18204348037385395 | yt YLUMA0yMhyU
+- 2026-12-14 00:45 | 2026-12-14-gorjeta-10 | produção mindloop B3 debate | Fila DEBATE (gorjeta, prometido ontem; vale sobre o pilar de segunda); Fish voz masculina, 55 s com cartão, na fila 14/12 19:00. Fila segue 1 dia atrasada (2026-12-13-aposentadoria-65 pendente sai antes; este deve sair 15/12). Próximo no CTA: Pix vai ser taxado?

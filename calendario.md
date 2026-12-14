@@ -40,7 +40,7 @@
 - [x] (assunto quente 12/12) O governo deve ser obrigado a segurar os gastos? (EC 143, ajuste fiscal promulgado em 11/12; vídeo prometeu aposentadoria aos 65 pro dia seguinte)
 - [x] Aposentadoria aos 65: o Brasil comparado com o mundo (produzido 13/12; OCDE 2025, IBGE 2025, proposta de 67 anos ago/2026)
 - [x] Serviço militar obrigatório devia acabar? (produzido 10/12; Ministério da Defesa 2025, Revista do MPM 2024, Mappr e Euronews 2026)
-- [ ] Gorjeta de 10%: obrigação ou opção?
+- [x] Gorjeta de 10%: obrigação ou opção? (produzido 14/12; Lei 13.419/2017, DOL 2026)
 - [ ] Pix vai ser taxado? Mito x fato (com a regra oficial)
 
 ## (BASE VISUAL, agora a serviço do MODO DEBATE acima) "O MUNDO EXPLICADO EM MAPAS E DADOS" — desde 09/11/2026
