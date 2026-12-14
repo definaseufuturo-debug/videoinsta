@@ -450,3 +450,4 @@
 - 2026-12-14 06:52 | cristao-2026-12-14-sansao | cristao | ok 18042260780891662
 - 2026-12-14 06:52 | jesusislove | nada na fila de JesusIsLove (tarefa G; sem vídeo para o YouTube)
 - 2026-12-14 11:53 | cristao+jesusislove | cristao/jesusislove | nada nas filas agora (cristao: proximo 19:00 = cristao-2026-12-14-juramento; jesusislove: 0 pendentes)
+- 2026-12-14 21:59 | 2026-12-13-aposentadoria-65 | agendado | ok 18107569331455025 | yt z2-QOFkyFQw
