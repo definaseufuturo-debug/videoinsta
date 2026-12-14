@@ -1,5 +1,5 @@
 {
-  "status": "pronto",
+  "status": "pendente",
   "voice": "a0a26a57cac94ea4918f05a2393b4259",
   "speed": 0.98,
   "model": "s2.1-pro-free",
@@ -7,7 +7,7 @@
   "clips": [
     {
       "id": "c1",
-      "text": "Jesus disse: de maneira nenhuma jureis. Então o cristão que jura no tribunal está desobedecendo?"
+      "text": "Jesus disse no Sermão do Monte: de maneira nenhuma jureis. Então o cristão que jura no tribunal está desobedecendo?"
     },
     {
       "id": "c2",
@@ -15,15 +15,15 @@
     },
     {
       "id": "c3",
-      "text": "Jesus cortou isso pela raiz: seja o vosso falar sim, sim; não, não. O que passa disso vem do mal. E Tiago repete o aviso."
+      "text": "Jesus cortou isso pela raiz: seja o vosso falar sim, sim; não, não. O que passa disso vem do mal. E Tiago repete o aviso: não jureis, para que não caiais em condenação."
     },
     {
       "id": "c4",
-      "text": "Quem diz que não pode responde: a ordem é clara, de maneira nenhuma. Quem é honesto não precisa jurar."
+      "text": "Quem diz que não pode responde: a ordem é clara, de maneira nenhuma. Quem é honesto não precisa jurar. A palavra dele já basta."
     },
     {
       "id": "c5",
-      "text": "Quem diz que pode lembra: o próprio Deus jurou, está em Hebreus. E Paulo chamou Deus como testemunha do que dizia."
+      "text": "Quem diz que pode lembra: o próprio Deus jurou, está em Hebreus. E Paulo chamou Deus como testemunha do que dizia. A lei antiga mandava até jurar pelo nome do Senhor."
     },
     {
       "id": "c6",
