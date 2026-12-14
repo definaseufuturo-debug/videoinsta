@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Os dez por cento do garçom deviam ser obrigatórios?"
+    },
+    {
+      "id": "c2",
+      "text": "Hoje não são. A taxa vem na conta, mas pela lei a gorjeta é espontânea: você pode pedir pra tirar."
+    },
+    {
+      "id": "c3",
+      "text": "Lá fora muda tudo. No Japão, não é costume dar gorjeta. Nos Estados Unidos, o patrão pode pagar só dois dólares e treze por hora, e a gorjeta completa."
+    },
+    {
+      "id": "c4",
+      "text": "Lado A, obrigatória: é renda da equipe. Dez mesas de duzentos reais são duzentos reais a mais. Não pode depender de favor."
+    },
+    {
+      "id": "c5",
+      "text": "Lado bê, escolha: salário é dever do patrão. O cliente já paga a comida, e prêmio se dá a quem atende bem."
+    },
+    {
+      "id": "c6",
+      "text": "O dado que incomoda os dois: nem sempre vai tudo pro garçom. Com acordo coletivo, a casa pode reter uma parte. A lei falava em até trinta e três por cento."
+    },
+    {
+      "id": "c7",
+      "text": "Você é A ou bê? Comenta e marca quem discorda. Amanhã: vão taxar o Píquis? Segue pra não perder."
+    }
+  ]
+}
