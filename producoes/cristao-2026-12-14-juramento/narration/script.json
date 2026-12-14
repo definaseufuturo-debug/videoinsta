@@ -1,0 +1,65 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate da fé (19:00): Mt 5:33-37; 23:16-22; 26:62-64; Tg 5:12; Hb 6:16-17; 2Co 1:23; Dt 6:13 (ARC). 2ª fonte: en.wikipedia.org/wiki/Matthew_5:34 e gotquestions.org/Portugues (jurar por Deus).",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.98,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Jesus disse no Sermão do Monte: de maneira nenhuma jureis. Então o cristão que jura no tribunal está desobedecendo?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Naquela época, muita gente jurava pelo céu, pelo templo, pelo ouro do templo. E alguns diziam que um juramento valia e outro não. Era promessa com saída de emergência."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Jesus cortou isso pela raiz: seja o vosso falar sim, sim; não, não. O que passa disso vem do mal. E Tiago repete o aviso: não jureis, para que não caiais em condenação."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz que não pode responde: a ordem é clara, de maneira nenhuma. Quem é honesto não precisa jurar. A palavra dele já basta."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz que pode lembra: o próprio Deus jurou, está em Hebreus. E Paulo chamou Deus como testemunha do que dizia. A lei antiga mandava até jurar pelo nome do Senhor."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "O detalhe: no julgamento, Jesus estava em silêncio. O sumo sacerdote disse: conjuro-te pelo Deus vivo. Era colocar o réu sob juramento. E Jesus respondeu."
+  },
+  {
+   "id": "c7",
+   "scene": 7,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: cristão pode jurar, sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 1.6,
+ "keywords": []
+}
