@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.98,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Jesus mandou arrancar o próprio olho. Está escrito. Então é pra fazer isso mesmo?"
+    },
+    {
+      "id": "c2",
+      "text": "No Sermão do Monte, ele falava de olhar alguém com desejo. E disse: se o teu olho direito te faz cair, arranca e joga fora. Com a mão, a mesma coisa."
+    },
+    {
+      "id": "c3",
+      "text": "Calma: é um exagero de propósito, uma figura forte. Jesus não manda ninguém se machucar. Ele também falou em tirar uma trave do olho."
+    },
+    {
+      "id": "c4",
+      "text": "Um lado diz: tem que cortar de verdade, só que por fora. Se o celular te derruba, tira o celular. Se é a conversa, o lugar ou a amizade, sai."
+    },
+    {
+      "id": "c5",
+      "text": "O outro lado diz: cortar por fora não basta. Jesus ensinou que o adultério sai de dentro, do coração. Dá pra jogar o aparelho fora e continuar desejando."
+    },
+    {
+      "id": "c6",
+      "text": "O detalhe que quase ninguém nota: ele fala no olho direito. E o esquerdo? Continuaria olhando. Então, o que Jesus quer que você corte?"
+    },
+    {
+      "id": "c7",
+      "text": "E você: cortar o que te faz cair resolve, sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
