@@ -100,9 +100,9 @@
     cue(0, 'music', { part: 'intro' }); cue(0.05, 'impact', { gain: 0.7 }); cue(s1.cod, 'pop'); cue(s1.sem, 'stamp'); cue(s1.eu, 'ding'); cue(s1.eu + 0.5, 'music', { part: 'groove' });
     function scene1(t) {
       txt('ESTE VÍDEO', 540, 290, 130, { w: 900, scale: 1 + 0.05 * pulse(t, s1.est, 0.08, 0.25) }); txt('FOI DESENHADO', 540, 430, 105, { w: 900 }); txt('POR CÓDIGO', 540, 580, 140, { w: 900, color: RA, scale: 1 + 0.06 * pulse(t, s1.cod, 0.08, 0.25) });
-      codeCard(690, 250, ['desenha(video)', 'narra(texto)', 'posta()'], t, 0.6, 3.2, sm(t, 0.2, 0.5));
-      stage(100, 1000, 880, 420); const [bx, jp] = pos(t, 220, 640); bola(bx, 1290 - jp * 190, 55, RA);
-      stamp('SEM EDITOR DE VÍDEO', 540, 1480, prog(t, s1.sem - 0.1, s1.sem + 0.15), { col: RB, size: 56, rot: -0.04 });
+      codeCard(670, 310, ['desenha(video)', 'narra(texto)', 'posta()'], t, 0.6, 3.2, sm(t, 0.2, 0.5));
+      stage(100, 1030, 880, 380); const [bx, jp] = pos(t, 220, 640); bola(bx, 1300 - jp * 190, 55, RA);
+      stamp('SEM EDITOR DE VÍDEO', 540, 1485, prog(t, s1.sem - 0.1, s1.sem + 0.15), { col: RB, size: 56, rot: -0.04 });
       src('IA na prática · como esse vídeo foi feito');
     }
     // ===== CENA 2: ideia -> roteiro =====

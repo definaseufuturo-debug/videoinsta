@@ -3,5 +3,9 @@
   "PROMPT": {
     "material": "materiais/2026-12-15-5-prompts.md",
     "direct": "Oi! Aqui estão os 5 prompts do vídeo, prontos pra copiar e colar: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+  },
+  "VIDEO": {
+    "material": "materiais/2026-12-15-como-a-ia-faz-video.md",
+    "direct": "Oi! Aqui está o prompt pra pedir sua primeira animação feita com código: {link}\nConfira sempre o resultado antes de publicar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
   }
 }
