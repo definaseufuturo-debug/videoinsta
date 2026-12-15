@@ -1,0 +1,65 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "A Bíblia que ninguém prega (07:00): Mt 5:27-30; Mt 7:3-5; Mc 7:21-23 (ARC, citados de memória). 2ª fonte lida: gotquestions.org/pluck-out-eye-cut-off-hand.html (hipérbole). Não é literal: o vídeo diz isso claramente.",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Jesus mandou arrancar o próprio olho. Está escrito. Então é pra fazer isso mesmo?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "No Sermão do Monte, ele falava de olhar alguém com desejo. E disse: se o teu olho direito te faz cair, arranca e joga fora. Com a mão, a mesma coisa."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Calma: é um exagero de propósito, uma figura forte. Jesus não manda ninguém se machucar. Ele também falou em tirar uma trave do olho."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Um lado diz: tem que cortar de verdade, só que por fora. Se o celular te derruba, tira o celular. Se é a conversa, o lugar ou a amizade, sai."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "O outro lado diz: cortar por fora não basta. Jesus ensinou que o adultério sai de dentro, do coração. Dá pra jogar o aparelho fora e continuar desejando."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "O detalhe que quase ninguém nota: ele fala no olho direito. E o esquerdo? Continuaria olhando. Então, o que Jesus quer que você corte?"
+  },
+  {
+   "id": "c7",
+   "scene": 7,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: cortar o que te faz cair resolve, sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 1.6,
+ "keywords": []
+}

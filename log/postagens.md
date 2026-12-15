@@ -454,3 +454,6 @@
 - 2026-12-14 19:04 | cristao-2026-12-14-juramento | cristao | ok 18140708899643304 (publicado pelo job job_cristao; commit do resultado perdido por conflito no ig-post, marcado manualmente)
 - 2026-12-14 19:04 | jesusislove | nada na fila
 - 2026-12-15 00:30 | 2026-12-15-pix-taxado | produção mindloop B3 debate | Fila DEBATE (Pix, prometido no vídeo da gorjeta; vale sobre o assunto quente CNH aos 16, que ficou para o próximo); Fish voz jovem, 40 s com cartão, na fila 15/12 19:00. Fila segue 1 dia atrasada (2026-12-14-gorjeta-10 pendente sai antes; este deve sair 16/12).
+- 2026-12-15 02:20 | cristao-2026-12-15-arrancar-olho | produção cristão 07:00 | na fila (lousa de giz, voz Fish 4, 61 s com CTA; versículos de memória ARC, 2ª fonte gotquestions)
+- 2026-12-15 02:20 | cristao-2026-12-15-processar-irmao | produção cristão 19:00 | na fila (lousa de giz, voz Fish 4, 63 s com CTA; versículos de memória ARC, 2ª fonte enduringword)
+- 2026-12-15 02:20 | jesusislove | produção | NADA PRODUZIDO (12:00 e 19:00): regra de parada do calendário segue sem decisão do Jonas; o prompt agendado (pôster escuro) está desatualizado.
