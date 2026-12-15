@@ -53,7 +53,7 @@
 - [x] Aposentadoria aos 65: o Brasil comparado com o mundo (produzido 13/12; OCDE 2025, IBGE 2025, proposta de 67 anos ago/2026)
 - [x] Serviço militar obrigatório devia acabar? (produzido 10/12; Ministério da Defesa 2025, Revista do MPM 2024, Mappr e Euronews 2026)
 - [x] Gorjeta de 10%: obrigação ou opção? (produzido 14/12; Lei 13.419/2017, DOL 2026)
-- [x] Pix vai ser taxado? Mito x fato (produzido 15/12; e-Financeira IN 2.278/2025, MP 1.288/2025 sem eficácia, PEC 65/2023)
+- [ ] (adiado 15/12, vídeo pronto em videos/2026-12-15-pix-taxado.mp4, fora da fila) Pix vai ser taxado? Mito x fato (produzido 15/12; e-Financeira IN 2.278/2025, MP 1.288/2025 sem eficácia, PEC 65/2023)
 - [ ] Dirigir aos 16 anos: certo ou perigoso? (PROMETIDO no vídeo do Pix; comissão especial da Câmara aprovou em 09/12/2026, PL 8.085/2014: só carro, área urbana, 5h–23h59, com acompanhante; falta plenário e Senado. Dados: BASt 2011, Alemanha, acompanhado aos 17 = 17% menos acidentes; IIHS: 16–19 anos têm ~3x mais acidentes fatais por km; Brasil 37.150 mortes em 2024, 15.459 de moto)
 
 ## (BASE VISUAL, agora a serviço do MODO DEBATE acima) "O MUNDO EXPLICADO EM MAPAS E DADOS" — desde 09/11/2026
