@@ -1,8 +1,6 @@
 {
- "quando": "2026-12-15T17:45:23Z",
+ "quando": "2026-12-15T17:49:15Z",
  "novos": 0,
- "erros": [
-  "sem token"
- ],
- "host": "graph.instagram.com"
+ "erros": [],
+ "host": "graph.facebook.com"
 }
