@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Vão taxar o seu Píquis?"
+    },
+    {
+      "id": "c2",
+      "text": "Hoje não existe imposto sobre Píquis. E em quatro de dezembro ele bateu recorde: trezentos e trinta milhões de transações num dia."
+    },
+    {
+      "id": "c3",
+      "text": "Mas se a sua conta movimenta mais de cinco mil reais no mês, o banco informa o total à Receita."
+    },
+    {
+      "id": "c4",
+      "text": "Lado A, certo: banco já faz isso desde dois mil e quinze. Deixar fin-téqui de fora abria porta pra sonegação e lavagem de dinheiro."
+    },
+    {
+      "id": "c5",
+      "text": "Lado bê, exagero: cinco mil não é fortuna. Quem é informal teme a malha fina, e quem não deve nada também é vigiado."
+    },
+    {
+      "id": "c6",
+      "text": "O dado que incomoda os dois: a medida que proibia taxar o Píquis perdeu a validade em dois mil e vinte e cinco."
+    },
+    {
+      "id": "c7",
+      "text": "A Receita deve ver o total? A, sim. bê, não. Comenta. Amanhã: dirigir aos dezesseis anos? Segue pra não perder."
+    }
+  ]
+}
