@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Cinco frases que fazem a inteligência artificial trabalhar por você. A última evita erro."
+    },
+    {
+      "id": "c2",
+      "text": "Um: resumir. Cole o texto e peça: resuma em cinco tópicos e destaque o que exige ação minha."
+    },
+    {
+      "id": "c3",
+      "text": "Dois: imeiu. Peça: reescreva de forma educada e curta, com o pedido bem claro."
+    },
+    {
+      "id": "c4",
+      "text": "Três: o seu dia. Peça: organize minhas tarefas por prioridade e estime o tempo de cada uma."
+    },
+    {
+      "id": "c5",
+      "text": "Quatro: aprender. Peça: explique como se eu tivesse doze anos, com um exemplo do dia a dia."
+    },
+    {
+      "id": "c6",
+      "text": "Cinco: revisar. Peça: aponte erros e pontos fracos antes de eu enviar. E o erro comum é pedir vago. Dê contexto: quanto mais, melhor a resposta."
+    },
+    {
+      "id": "c7",
+      "text": "Quer os cinco prômpts prontos pra copiar? Comenta a palavra prômpt que eu te mando. E segue a @mindloop_u."
+    }
+  ]
+}
