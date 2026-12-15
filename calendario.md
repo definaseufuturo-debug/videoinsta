@@ -1,7 +1,7 @@
 # Calendário de conteúdo da @mindloop_u
 
 ## ⚡ FILA IA NA PRÁTICA (desde 15/12/2026, vale por cima do modo debate; palavra-chave = material grátis)
-- [ ] 5 prompts do Claude que economizam 1 hora por dia (palavra: PROMPT)
+- [x] 5 prompts para a IA fazer o trabalho chato por você (palavra: PROMPT; produzido 15/12)
 - [ ] Como resumir um PDF de 100 páginas em 2 minutos com IA (palavra: RESUMO)
 - [ ] Como a IA te ajuda a estudar para prova: plano em 3 passos (palavra: ESTUDO)
 - [ ] Currículo melhor com IA: antes x depois (palavra: CURRICULO)

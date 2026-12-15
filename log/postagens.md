@@ -460,3 +460,4 @@
 - 2026-12-15 07:01 | cristao-2026-12-15-arrancar-olho | cristao | ok 17919010005562008
 - 2026-12-15 07:01 | jesusislove | nada na fila (Tarefa G)
 - 2026-12-15 11:53 | - | cristao+jesusislove | nada nas filas (Tarefas F e G; cristao tem 1 pendente para 19:00: cristao-2026-12-15-processar-irmao)
+- 2026-12-15 14:45 | 2026-12-15-5-prompts | produção mindloop IA na prática | 1o vídeo do novo formato (palavra PROMPT, material em materiais/2026-12-15-5-prompts.md); 47 s + cartão, Fish voz masculina; na fila 15/12 19:00 (Pix retirado da fila a pedido do Jonas, vídeo guardado).
