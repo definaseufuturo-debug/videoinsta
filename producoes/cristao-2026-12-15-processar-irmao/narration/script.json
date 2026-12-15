@@ -1,0 +1,65 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate da fé (19:00): 1Co 6:1-7; At 25:11; Rm 13:3-4 (ARC, citados de memória). 2ª fonte lida: enduringword.com/bible-commentary/pt/1-corinthians-6/ (causas civis x criminais; Paulo usou cortes romanas).",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Um irmão da igreja te deu um calote. Você pode processar ele? Paulo chamou isso de vergonha."
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Em Corinto, crentes levavam uns aos outros ao tribunal, diante de juízes de fora da fé. E Paulo pergunta: não tem ninguém sábio aí pra julgar entre irmãos?"
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz não lê o versículo sete: só de existir processo entre vocês, já é uma derrota. Por que não sofrer a injustiça, em vez de brigar na frente de todo mundo?"
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz sim lembra que o próprio Paulo usou a lei. Preso e acusado, ele disse: apelo para César. E em Romanos treze, a autoridade existe para punir o mal."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "O detalhe: Paulo fala de coisas pequenas desta vida, e pede um irmão como juiz. E quando apelou a César, ele estava se defendendo, não processando um irmão."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E atenção: crime não se resolve só dentro da igreja. Agressão, abuso e violência se denunciam à polícia. Ninguém pode te pedir silêncio."
+  },
+  {
+   "id": "c7",
+   "scene": 7,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: crente pode processar crente, sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 1.6,
+ "keywords": []
+}
