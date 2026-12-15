@@ -459,3 +459,4 @@
 - 2026-12-15 02:20 | jesusislove | produção | NADA PRODUZIDO (12:00 e 19:00): regra de parada do calendário segue sem decisão do Jonas; o prompt agendado (pôster escuro) está desatualizado.
 - 2026-12-15 07:01 | cristao-2026-12-15-arrancar-olho | cristao | ok 17919010005562008
 - 2026-12-15 07:01 | jesusislove | nada na fila (Tarefa G)
+- 2026-12-15 11:53 | - | cristao+jesusislove | nada nas filas (Tarefas F e G; cristao tem 1 pendente para 19:00: cristao-2026-12-15-processar-irmao)
