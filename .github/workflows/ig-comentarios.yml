@@ -18,6 +18,7 @@ jobs:
         env:
           IG_TOKEN_MINDLOOP: ${{ secrets.IG_TOKEN_MINDLOOP }}
           IG_TOKEN_SISTEMA: ${{ secrets.IG_TOKEN_SISTEMA }}
+          IG_TOKEN_CRISTAO: ${{ secrets.IG_TOKEN_CRISTAO }}
         run: python3 pipeline/ig_comentarios.py
       - name: Salvar estado
         run: |

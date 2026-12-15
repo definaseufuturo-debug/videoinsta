@@ -10,7 +10,7 @@ REPO_RAW = "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/m
 IG_API, FB_API = "https://graph.instagram.com/v26.0", "https://graph.facebook.com/v26.0"
 CONTA = "mindloop"
 cfg = json.loads((ROOT / "ig/contas.json").read_text())[CONTA]
-token = os.environ.get("IG_TOKEN_MINDLOOP", "") or os.environ.get("IG_TOKEN_SISTEMA", "")
+token = os.environ.get("IG_TOKEN_MINDLOOP", "") or os.environ.get("IG_TOKEN_SISTEMA", "") or os.environ.get("IG_TOKEN_CRISTAO", "")
 palavras = {k.upper(): v for k, v in json.loads((ROOT / "ig/palavras.json").read_text()).items() if not k.startswith("_")}
 est_f = ROOT / "ig/respondidos.json"; estado = json.loads(est_f.read_text()) if est_f.exists() else {"respondidos": {}}
 resp = estado["respondidos"]
