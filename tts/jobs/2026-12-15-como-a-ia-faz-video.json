@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.2,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Este vídeo foi desenhado por código. Sem editor de vídeo. Eu mostro como a IA faz."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: você conta a ideia em português, e a IA escreve o roteiro."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: a voz. O texto vira narração, e cada palavra ganha a sua hora marcada."
+    },
+    {
+      "id": "c4",
+      "text": "Passo três: o desenho. A IA escreve código que diz onde cada bola, linha e texto fica em cada instante."
+    },
+    {
+      "id": "c5",
+      "text": "Passo quatro: o computador roda esse código e salva trinta imagens por segundo."
+    },
+    {
+      "id": "c6",
+      "text": "Passo cinco: as imagens e a voz viram um arquivo de vídeo, pronto pra postar."
+    },
+    {
+      "id": "c7",
+      "text": "Quer o prompt pra pedir o seu primeiro vídeo assim? Comenta a palavra vídeo que eu te mando. E segue a @mindloop_u."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "IA NA PRATICA #2 (15/12/2026): como a IA faz video animado com codigo. Descricao do proprio pipeline deste repositorio (roteiro -> voz TTS com marcacao de tempo por palavra -> animacao em canvas por codigo JS a 30 quadros/s -> imagens + audio juntados em MP4 por ffmpeg). Sem promessa de tempo. Material: materiais/2026-12-15-como-a-ia-faz-video.md (palavra VIDEO).",
+ "say": {"VIDEO": "vídeo", "ffmpeg": "éfe éfe empeg"},
+ "fish": {"voice": "b1cab1f57b8d41aeb225d7d8bafc0806", "speed": 1.2, "model": "s2.1-pro-free"},
+ "clips": [
+  {"id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Este vídeo foi desenhado por código. Sem editor de vídeo. Eu mostro como a IA faz."},
+  {"id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo um: você conta a ideia em português, e a IA escreve o roteiro."},
+  {"id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo dois: a voz. O texto vira narração, e cada palavra ganha a sua hora marcada."},
+  {"id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo três: o desenho. A IA escreve código que diz onde cada bola, linha e texto fica em cada instante."},
+  {"id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo quatro: o computador roda esse código e salva trinta imagens por segundo."},
+  {"id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo cinco: as imagens e a voz viram um arquivo de vídeo, pronto pra postar."},
+  {"id": "c7", "scene": 7, "minStart": 0, "gapAfterPrev": 0.3, "text": "Quer o prompt pra pedir o seu primeiro vídeo assim? Comenta a palavra VIDEO que eu te mando. E segue a @mindloop_u."}
+ ],
+ "tailAfterLastClip": 1.0,
+ "keywords": []
+}
