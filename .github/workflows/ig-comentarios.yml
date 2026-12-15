@@ -1,0 +1,29 @@
+# Responde comentários com palavra-chave (ig/palavras.json) na @mindloop_u: resposta pública + material por mensagem privada.
+name: ig-comentarios
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ig-comentarios
+  cancel-in-progress: false
+jobs:
+  responder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Responder comentários
+        env:
+          IG_TOKEN_MINDLOOP: ${{ secrets.IG_TOKEN_MINDLOOP }}
+          IG_TOKEN_SISTEMA: ${{ secrets.IG_TOKEN_SISTEMA }}
+        run: python3 pipeline/ig_comentarios.py
+      - name: Salvar estado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ig/respondidos.json ig/comentarios_log.json
+          git diff --cached --quiet && exit 0
+          git commit -m "ig-comentarios: estado"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done

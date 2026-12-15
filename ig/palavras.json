@@ -1,0 +1,7 @@
+{
+  "_info": "Palavra-chave (sem acento, maiúscula ou minúscula) -> material entregue por mensagem privada a quem comentar. Uma entrada por vídeo. 'material' é o arquivo em materiais/ (link raw público). 'direct' é o texto do direct (até ~900 caracteres); {link} vira o endereço do material.",
+  "PROMPT": {
+    "material": "materiais/2026-12-15-5-prompts.md",
+    "direct": "Oi! Aqui estão os 5 prompts do vídeo, prontos pra copiar e colar: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+  }
+}
