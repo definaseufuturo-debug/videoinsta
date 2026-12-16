@@ -465,3 +465,4 @@
 - 2026-12-15 19:00 | cristao-2026-12-15-processar-irmao | cristao | ok 17930216253202610
 - 2026-12-15 19:00 | - | jesusislove | nada na fila
 - 2026-12-15 18:55 | 2026-12-14-gorjeta-10 | agendado (atrasado, slot 14/12 19:00) | ok 17921416842515150 | yt MxgLkoOX8F4
+- 2026-12-15 22:16 | 2026-12-15-5-prompts | agendado (atrasado, slot 15/12 19:00, postado a pedido do Jonas) | ok 18219047611362710 | yt 38DB8yBdJBw
