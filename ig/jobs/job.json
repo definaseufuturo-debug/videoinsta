@@ -1,13 +1,9 @@
 {
   "conta": "mindloop",
   "tipo": "video",
-  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-13-aposentadoria-65.mp4",
-  "caption": "Aposentar só aos 65 anos: é justo? 👴\n\nQuem defende subir para 67 diz que quem chega aos 65 vive, em média, mais 18,9 anos e que o gasto com previdência não para de crescer. Quem é contra diz que a regra já mudou em 2019, que o peso cai em quem trabalha e que antes é preciso cobrar sonegadores e devedores.\n\n📊 Fontes: OCDE (Pensions at a Glance 2025), IBGE (tábua de mortalidade 2025), Brasil61 e Jornal de Brasília (proposta de 67 anos, ago/2026), Sindnapi via Viva.\n🎨 Animação e narração feitas com IA.\n\n👇 A (subir) ou B (manter)? Comenta e marca quem pensa diferente. Segue a @mindloop_u: todo dia um assunto que divide o Brasil.\n\n#debate #polemica #aposentadoria #previdencia #inss #economia #brasil",
+  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-15-como-a-ia-faz-video.mp4",
+  "caption": "Este vídeo foi desenhado por código. Sem editor de vídeo. 🎬\n\nA IA recebe a ideia, escreve o roteiro, gera a voz, escreve o código que desenha cada quadro e junta tudo em um arquivo de vídeo. Cinco passos, todos mostrados aqui.\n\n💬 Comenta VÍDEO e eu te mando o prompt pra pedir a sua primeira animação feita com código, de graça.\n🎨 Animação e narração feitas com IA.\n\nSegue a @mindloop_u: todo dia um jeito prático de usar IA.\n\n#ia #inteligenciaartificial #programacao #animacao #prompts #produtividade #claude #mindloop",
   "share_to_feed": true,
-  "thumb_offset": 1900,
-  "status": "postado",
-  "usuario": "mindloop_u",
-  "host": "graph.facebook.com",
-  "media_id": "18107569331455025",
-  "processado_em": "2026-12-14T21:55:25Z"
+  "thumb_offset": 1500,
+  "status": "pendente"
 }
