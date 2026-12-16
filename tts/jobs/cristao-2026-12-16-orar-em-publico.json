@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Jesus mandou orar trancado no quarto. Então por que tem oração no microfone todo domingo? Crente pode orar em público?"
+    },
+    {
+      "id": "c2",
+      "text": "No Sermão do Monte, tinha gente que orava em pé nas sinagogas e nas esquinas, só pra ser vista. Jesus disse: eles já receberam a recompensa."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz só em segredo lê Mateus seis, versículo seis: entra no teu quarto, fecha a porta, e ora ao teu Pai, que está em secreto."
+    },
+    {
+      "id": "c4",
+      "text": "Quem diz que pode lembra: Salomão orou diante de todo Israel. Jesus orou em voz alta no túmulo de Lázaro. E Paulo quer que os homens orem em todo lugar."
+    },
+    {
+      "id": "c5",
+      "text": "O detalhe está no versículo cinco: o motivo era para serem vistos. O problema não era a plateia, era orar para a plateia."
+    },
+    {
+      "id": "c6",
+      "text": "E repara: logo depois do quarto fechado, Jesus ensina uma oração no plural. Ele não manda dizer Pai meu. Manda dizer Pai nosso."
+    },
+    {
+      "id": "c7",
+      "text": "E você: oração em público vale, sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
