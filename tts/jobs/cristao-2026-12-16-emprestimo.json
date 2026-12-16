@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Um irmão da igreja pegou seu dinheiro emprestado e sumiu. Você pode cobrar na justiça? Muita gente acha que isso não fica bem."
+    },
+    {
+      "id": "c2",
+      "text": "Jesus ensinou um passo a passo. Primeiro, você conversa com ele, só vocês dois. Se ele não ouvir, leva duas ou três testemunhas. Depois, fala com a igreja."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não lembra: se alguém quiser demandar contra você e tirar a túnica, dê também a capa. Jesus fala de não revidar."
+    },
+    {
+      "id": "c4",
+      "text": "Quem diz sim lembra do salmo: o ímpio toma emprestado e não paga. E Zaqueu prometeu devolver quatro vezes mais do que tinha tirado de alguém."
+    },
+    {
+      "id": "c5",
+      "text": "O detalhe: perdoar não é fingir que a dívida não existe. Cobrar com respeito não é ódio. E o irmão que deve também pode ser restaurado."
+    },
+    {
+      "id": "c6",
+      "text": "Atenção: golpe, fraude e ameaça são crime, e se denunciam à polícia. Dívida entre irmãos pode ir a um advogado. Ninguém pode te pedir silêncio."
+    },
+    {
+      "id": "c7",
+      "text": "E você: pode cobrar um irmão na justiça, sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
