@@ -26,6 +26,8 @@ def upload(job, at):
                         "defaultAudioLanguage": "pt-BR"},
             "status": {"privacyStatus": job.get("privacy", "public"), "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": True}}
+    if job.get("publishAt"):  # agendado no próprio YouTube: sobe privado e vira público na data (RFC 3339)
+        meta["status"].update(privacyStatus="private", publishAt=job["publishAt"])
     q = "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
     req = urllib.request.Request(q, data=json.dumps(meta).encode(), method="POST", headers={
         "Authorization": "Bearer " + at, "Content-Type": "application/json; charset=UTF-8",
