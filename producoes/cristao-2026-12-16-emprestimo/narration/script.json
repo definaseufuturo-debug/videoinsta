@@ -1,0 +1,65 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate da fé (19:00), tema irmão que deve dinheiro (parecido com o calote de 15/12). Mt 18:15-17 (ARC, passo a passo); Mt 5:40 (ARC, capa); Sl 37:21 (ARC, ímpio pede emprestado e não paga); Lc 19:8 (Zaqueu devolve quatro vezes mais); textos citados de memória; conferir na ARC antes de postar.",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Um irmão da igreja pegou seu dinheiro emprestado e sumiu. Você pode cobrar na justiça? Muita gente acha que isso não fica bem."
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Jesus ensinou um passo a passo. Primeiro, você conversa com ele, só vocês dois. Se ele não ouvir, leva duas ou três testemunhas. Depois, fala com a igreja."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz não lembra: se alguém quiser demandar contra você e tirar a túnica, dê também a capa. Jesus fala de não revidar."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz sim lembra do salmo: o ímpio toma emprestado e não paga. E Zaqueu prometeu devolver quatro vezes mais do que tinha tirado de alguém."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "O detalhe: perdoar não é fingir que a dívida não existe. Cobrar com respeito não é ódio. E o irmão que deve também pode ser restaurado."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Atenção: golpe, fraude e ameaça são crime, e se denunciam à polícia. Dívida entre irmãos pode ir a um advogado. Ninguém pode te pedir silêncio."
+  },
+  {
+   "id": "c7",
+   "scene": 7,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: pode cobrar um irmão na justiça, sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 1.6,
+ "keywords": []
+}
