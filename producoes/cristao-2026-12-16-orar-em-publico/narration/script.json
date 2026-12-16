@@ -1,0 +1,65 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate da fé (19:00): Mt 6:5-6,9; 1Rs 8:22; Jo 11:41-42; 1Tm 2:8 (ARC, citados de memória, paráfrase na narração). 2ª fonte: gotquestions.org/Portugues/oracao-publica.html.",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Jesus mandou orar trancado no quarto. Então por que tem oração no microfone todo domingo? Crente pode orar em público?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "No Sermão do Monte, tinha gente que orava em pé nas sinagogas e nas esquinas, só pra ser vista. Jesus disse: eles já receberam a recompensa."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz só em segredo lê Mateus seis, versículo seis: entra no teu quarto, fecha a porta, e ora ao teu Pai, que está em secreto."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz que pode lembra: Salomão orou diante de todo Israel. Jesus orou em voz alta no túmulo de Lázaro. E Paulo quer que os homens orem em todo lugar."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "O detalhe está no versículo cinco: o motivo era para serem vistos. O problema não era a plateia, era orar para a plateia."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E repara: logo depois do quarto fechado, Jesus ensina uma oração no plural. Ele não manda dizer Pai meu. Manda dizer Pai nosso."
+  },
+  {
+   "id": "c7",
+   "scene": 7,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: oração em público vale, sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 3.9,
+ "keywords": []
+}

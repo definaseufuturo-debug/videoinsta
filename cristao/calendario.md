@@ -53,7 +53,7 @@
 - [x] 13/12 19:00 ("cristao-2026-12-13-jejum", lousa de giz, voz Fish 4, 61 s com CTA) Cristão precisa guardar jejum? (Mt 6:16 x Mt 9:14-15)
 - [x] 14/12 19:00 ("cristao-2026-12-14-juramento", lousa de giz, voz Fish 4, 62 s com CTA) Cristão pode fazer juramento? (Mt 5:34-37 x Hb 6:16-17)
 - [x] 15/12 19:00 ("cristao-2026-12-15-processar-irmao", lousa de giz, voz Fish 4, 63 s com CTA) Crente pode processar outro crente na justiça? (1Co 6:1-7 x At 25:11)
-- [ ] Pode orar em segredo apenas, ou a oração em público vale? (Mt 6:5-6 x 1Tm 2:8)
+- [x] 16/12 19:00 ("cristao-2026-12-16-orar-em-publico", lousa de giz, voz Fish 4, 60 s com CTA) Pode orar em segredo apenas, ou a oração em público vale? (Mt 6:5-6 x 1Tm 2:8)
 - [ ] O cristão precisa perdoar quem não pediu perdão? (Lc 17:3-4 x Mc 11:25)
 
 ### Fila A BÍBLIA QUE NINGUÉM PREGA (07:00, pegue o próximo [ ])
@@ -81,7 +81,7 @@
 - [x] 13/12 07:00 ("cristao-2026-12-13-davi-urias", lousa de giz, voz Fish 4, 63 s com CTA) Davi, "homem segundo o coração de Deus", matou Urias (At 13:22, 2Sm 11)
 - [x] 14/12 07:00 ("cristao-2026-12-14-sansao", lousa de giz, voz Fish 4, 62 s com CTA) Sansão derrubou o templo e morreu junto: Deus aprovou? (Jz 16:28-30, Hb 11:32)
 - [x] 15/12 07:00 ("cristao-2026-12-15-arrancar-olho", lousa de giz, voz Fish 4, 61 s com CTA) Jesus disse para arrancar o olho: é literal? (Mt 5:29-30)
-- [ ] Jesus deixou os demônios entrarem nos porcos e 2 mil morreram (Mc 5:11-13)
+- [x] 16/12 07:00 ("cristao-2026-12-16-porcos", lousa de giz, voz Fish 4, 60 s com CTA) Jesus deixou os demônios entrarem nos porcos e 2 mil morreram (Mc 5:11-13)
 - [ ] O servo que escondeu o talento foi lançado fora: justo? (Mt 25:14-30)
 
 ## DIVISÃO DOS CANAIS (desde 02/11/2026, decisão do Jonas)
