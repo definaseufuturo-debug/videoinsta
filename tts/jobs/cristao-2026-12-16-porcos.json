@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Jesus deixou os demônios entrarem numa manada. Dois mil porcos morreram afogados. Por que ele permitiu isso?"
+    },
+    {
+      "id": "c2",
+      "text": "Do outro lado do mar da Galileia, um homem vivia sozinho entre os túmulos. Gritava dia e noite, e nem correntes conseguiam segurar ele."
+    },
+    {
+      "id": "c3",
+      "text": "Jesus chega, e os demônios imploram: manda a gente para os porcos. Ele permite. E cerca de dois mil descem o barranco e se afogam. Marcos cinco, versículo treze."
+    },
+    {
+      "id": "c4",
+      "text": "Quem acha injusto pergunta: e os animais, que culpa tinham? E o dono, que perdeu tudo num dia? O texto não fala de nenhuma indenização."
+    },
+    {
+      "id": "c5",
+      "text": "Quem defende responde: a manada mostrou o que aquele mal queria fazer com o homem. E uma vida humana vale mais do que dois mil porcos."
+    },
+    {
+      "id": "c6",
+      "text": "E o detalhe que quase ninguém nota: o povo vê o homem vestido e em perfeito juízo. E eles não agradecem. Eles pedem pra Jesus ir embora."
+    },
+    {
+      "id": "c7",
+      "text": "E você: Jesus foi justo, sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
