@@ -472,3 +472,5 @@
 - 2026-12-16 09:28 | shorts do documentário EUA x Brasil (a pedido do Jonas) | mindloop | yt agendados 12:00: 16/12 Uugz4NCgTC4, 17/12 eeTme-ZbcMA, 18/12 bZicKFa6NE4
 - 2026-12-16 11:53 | — | cristao+jesusislove | nada nas filas
 - 2026-12-16 18:53 | 2026-12-15-como-a-ia-faz-video | agendado | ok 17980740833939310 | yt AM-0Z-rTjvI
+- 2026-12-16 18:53 | cristao-2026-12-16-orar-em-publico | cristao | ok 18078697184770775 (Reel IG; resultado do ig-post não foi salvo no repo por conflito de merge com job.json)
+- 2026-12-16 18:53 | — | jesusislove | nada nas filas
