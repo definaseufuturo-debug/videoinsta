@@ -469,3 +469,4 @@
 - 2026-12-16 02:00 | produção cristã | IG: cristao-2026-12-16-porcos (07:00) e cristao-2026-12-16-orar-em-publico (19:00), lousa de giz, Fish voz 4, ~60 s com CTA; 2ª fonte gotquestions. JesusIsLove: NADA PRODUZIDO (12:00 e 19:00), regra de parada de 6 Shorts abaixo de 3 mil segue sem decisão do Jonas; prompt agendado (pôster escuro / texto cinético) está desatualizado frente ao CLAUDE.md.
 - 2026-12-16 07:00 | cristao-2026-12-16-porcos | cristao | ok 18119311583115177
 - 2026-12-16 09:15 | 2026-12-16-doc-eua-brasil | mindloop-longo (a pedido do Jonas) | yt LKfnJQ1ch5I | capa ok
+- 2026-12-16 09:28 | shorts do documentário EUA x Brasil (a pedido do Jonas) | mindloop | yt agendados 12:00: 16/12 Uugz4NCgTC4, 17/12 eeTme-ZbcMA, 18/12 bZicKFa6NE4
