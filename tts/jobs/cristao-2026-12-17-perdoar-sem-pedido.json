@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Ele te feriu, nunca pediu desculpa e dorme tranquilo. O cristão é obrigado a perdoar mesmo assim?"
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz não abre em Lucas dezessete. Jesus fala: se o teu irmão pecar, repreende. E, se ele se arrepender, perdoa. Tem um se na frase."
+    },
+    {
+      "id": "c3",
+      "text": "E completam: nem Deus perdoa quem se recusa a se arrepender. Por que você teria que dar mais do que ele pede?"
+    },
+    {
+      "id": "c4",
+      "text": "Quem diz sim abre em Marcos onze, vinte e cinco: quando estiverem orando, perdoem, se têm alguma coisa contra alguém. Ali ninguém pediu nada."
+    },
+    {
+      "id": "c5",
+      "text": "E o detalhe que quase ninguém conhece: o verbo grego para perdoar também quer dizer soltar. É a palavra usada para largar uma dívida que alguém te devia."
+    },
+    {
+      "id": "c6",
+      "text": "Por isso muitos separam duas coisas. Perdoar você faz sozinho. Reconciliar precisa de dois. E perdoar nunca significa voltar a conviver com quem te faz mal."
+    },
+    {
+      "id": "c7",
+      "text": "E você: perdoar sem pedido, sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
