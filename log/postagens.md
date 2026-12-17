@@ -478,3 +478,4 @@
 - 2026-12-17 01:55 | produção cristã | IG: cristao-2026-12-17-talentos (07:00) e cristao-2026-12-17-perdoar-sem-pedido (19:00), lousa de giz, Fish voz 4, ~60 s com CTA; as duas filas do modo debate acabaram hoje e ganharam 6 temas novos cada. JesusIsLove: NADA PRODUZIDO (12:00 e 19:00), regra de parada de 6 Shorts abaixo de 3 mil segue sem decisão do Jonas.
 - 2026-12-17 06:56 | cristao-2026-12-17-talentos | cristao | ok 17911370988599485 (pedido feito via ig/jobs/job_ig.json por erro de nome do arquivo temporário; postado uma única vez) | jesusislove: nada nas filas
 - 2026-12-17 10:50 | 2026-12-17-ele-parou-o-mundo | curta desenho antigo (pedido do Jonas) | ok 18119040484861255 | yt não enviado
+- 2026-12-17 11:53 | — | cristao + jesusislove | nada nas filas (cristao: pendente 19:00 cristao-2026-12-17-perdoar-sem-pedido, ainda não venceu; jesusislove: fila vazia)
