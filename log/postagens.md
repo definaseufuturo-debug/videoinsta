@@ -479,3 +479,4 @@
 - 2026-12-17 06:56 | cristao-2026-12-17-talentos | cristao | ok 17911370988599485 (pedido feito via ig/jobs/job_ig.json por erro de nome do arquivo temporário; postado uma única vez) | jesusislove: nada nas filas
 - 2026-12-17 10:50 | 2026-12-17-ele-parou-o-mundo | curta desenho antigo (pedido do Jonas) | ok 18119040484861255 | yt não enviado
 - 2026-12-17 11:53 | — | cristao + jesusislove | nada nas filas (cristao: pendente 19:00 cristao-2026-12-17-perdoar-sem-pedido, ainda não venceu; jesusislove: fila vazia)
+- 2026-12-17 19:00 | 2026-12-17-resumir-pdf | agendado | ok 18136690496495785 | yt N-wvNBZadSo
