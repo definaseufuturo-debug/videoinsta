@@ -1,13 +1,9 @@
 {
   "conta": "mindloop",
   "tipo": "video",
-  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-15-como-a-ia-faz-video.mp4",
-  "caption": "Este vídeo foi desenhado por código. Sem editor de vídeo. 🎬\n\nA IA recebe a ideia, escreve o roteiro, gera a voz, escreve o código que desenha cada quadro e junta tudo em um arquivo de vídeo. Cinco passos, todos mostrados aqui.\n\n💬 Comenta VÍDEO e eu te mando o prompt pra pedir a sua primeira animação feita com código, de graça.\n🎨 Animação e narração feitas com IA.\n\nSegue a @mindloop_u: todo dia um jeito prático de usar IA.\n\n#ia #inteligenciaartificial #programacao #animacao #prompts #produtividade #claude #mindloop",
+  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-17-resumir-pdf.mp4",
+  "caption": "100 páginas de PDF viram 1 página pra ler em 2 minutos. 📄\n\nAnexa o PDF, diz pra que quer o resumo e pede os pontos principais, números, prazos e a página de onde saiu cada um. Se for longo, manda em partes e confere no original: estudos mostram que a IA aproveita pior o que está no meio do texto (Liu et al., 2024).\n\n💬 Comenta RESUMO e receba os prompts prontos + checklist, de graça.\n🎨 Animação e narração feitas com IA.\n\nSegue a @mindloop_u: todo dia um jeito prático de usar IA.\n\n#ia #inteligenciaartificial #produtividade #prompts #estudos #trabalho #dicasdeia #mindloop",
   "share_to_feed": true,
-  "thumb_offset": 1500,
-  "status": "postado",
-  "usuario": "mindloop_u",
-  "host": "graph.facebook.com",
-  "media_id": "17980740833939310",
-  "processado_em": "2026-12-16T21:53:40Z"
+  "thumb_offset": 600,
+  "status": "pendente"
 }
