@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.18,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Cem páginas de pê dê éfe viram uma página pra ler em dois minutos. Faz assim."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: anexa o pê dê éfe na i á e diz pra que você quer o resumo. Reunião, prova ou contrato."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: pede o formato. Cinco pontos principais, números e prazos, e a página de onde saiu cada um."
+    },
+    {
+      "id": "c4",
+      "text": "Antes, você pedia resume isso e recebia um texto vago. Agora recebe o prazo, a multa e a página."
+    },
+    {
+      "id": "c5",
+      "text": "Mas cuidado. Um estudo publicado em dois mil e vinte e quatro mostrou que a i á usa pior o que está no meio de um texto longo."
+    },
+    {
+      "id": "c6",
+      "text": "Passo três: manda em partes de vinte e cinco páginas, junta os resumos no fim, e confere os números no original."
+    },
+    {
+      "id": "c7",
+      "text": "Quer os prompts prontos? Comenta a palavra RESUMO que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
