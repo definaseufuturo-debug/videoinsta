@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.12,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Um restaurante. Um menino de seis anos. E um celular que resolve a noite toda em cinco minutos."
+    },
+    {
+      "id": "c2",
+      "text": "Quinze minutos de silêncio. Quando a bateria acaba, ele chora. E na fila do mercado, no banho e no carro, o celular vira a única saída."
+    },
+    {
+      "id": "c3",
+      "text": "Um dia a mãe tira o aparelho. O menino grita: você não me ama mais? Ela fica sem saber o que responder."
+    },
+    {
+      "id": "c4",
+      "text": "A OMS recomenda que bebês até 2 anos não vejam nenhuma tela. Depois disso, quem decide são os pais, com horário e regra em casa."
+    },
+    {
+      "id": "c5",
+      "text": "Quem defende diz: o celular dá paz, e a mãe consegue trabalhar. Quem é contra diz: a criança não aprende a esperar nem a se entediar."
+    },
+    {
+      "id": "c6",
+      "text": "Então, pra você, celular aos seis anos é cuidado ou abandono? Comenta CUIDADO ou ABANDONO e marca quem vai discordar."
+    }
+  ]
+}
