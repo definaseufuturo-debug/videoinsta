@@ -475,3 +475,4 @@
 - 2026-12-16 18:53 | cristao-2026-12-16-orar-em-publico | cristao | ok 18078697184770775 (Reel IG; resultado do ig-post não foi salvo no repo por conflito de merge com job.json)
 - 2026-12-16 18:53 | — | jesusislove | nada nas filas
 - 2026-12-17 00:25 | 2026-12-17-resumir-pdf | produção mindloop (IA NA PRÁTICA) | agendado 19:00, palavra RESUMO, Fish masculina, 49 s com CTA
+- 2026-12-17 01:55 | produção cristã | IG: cristao-2026-12-17-talentos (07:00) e cristao-2026-12-17-perdoar-sem-pedido (19:00), lousa de giz, Fish voz 4, ~60 s com CTA; as duas filas do modo debate acabaram hoje e ganharam 6 temas novos cada. JesusIsLove: NADA PRODUZIDO (12:00 e 19:00), regra de parada de 6 Shorts abaixo de 3 mil segue sem decisão do Jonas.
