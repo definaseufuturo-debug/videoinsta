@@ -1,0 +1,22 @@
+{
+  "voice": "pm_alex",
+  "speed": 1.1,
+  "lang": "pt-br",
+  "_comment": "Tema polêmico (pais e filhos, sem texto bíblico). Fato: OMS recomenda que bebês até 2 anos não vejam nenhuma tela; fonte: SBP, 'Crianças com menos de 2 anos não devem ter contato com telas, recomenda OMS' (sbp.com.br, 2021). Para 2 a 5 anos não há número de horas confirmado: a narração NÃO cita horas. Dois lados apresentados sem veredito: 'quem defende diz' e 'quem é contra diz'. Personagens genéricos, sem rosto realista.",
+  "say": {},
+  "fish": {
+    "voice": "a0a26a57cac94ea4918f05a2393b4259",
+    "speed": 1.12,
+    "model": "s2.1-pro-free"
+  },
+  "clips": [
+    { "id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Um restaurante. Um menino de seis anos. E um celular que resolve a noite toda em cinco minutos." },
+    { "id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.7, "text": "Quinze minutos de silêncio. Quando a bateria acaba, ele chora. E na fila do mercado, no banho e no carro, o celular vira a única saída." },
+    { "id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.7, "text": "Um dia a mãe tira o aparelho. O menino grita: você não me ama mais? Ela fica sem saber o que responder." },
+    { "id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.7, "text": "A OMS recomenda que bebês até 2 anos não vejam nenhuma tela. Depois disso, quem decide são os pais, com horário e regra em casa." },
+    { "id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.7, "text": "Quem defende diz: o celular dá paz, e a mãe consegue trabalhar. Quem é contra diz: a criança não aprende a esperar nem a se entediar." },
+    { "id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.9, "text": "Então, pra você, celular aos seis anos é cuidado ou abandono? Comenta CUIDADO ou ABANDONO e marca quem vai discordar." }
+  ],
+  "tailAfterLastClip": 2.2,
+  "keywords": []
+}
