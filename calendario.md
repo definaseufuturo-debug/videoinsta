@@ -2,7 +2,7 @@
 
 ## ⚡ FILA IA NA PRÁTICA (desde 15/12/2026, vale por cima do modo debate; palavra-chave = material grátis)
 - [x] 5 prompts para a IA fazer o trabalho chato por você (palavra: PROMPT; produzido 15/12)
-- [ ] Como resumir um PDF de 100 páginas em 2 minutos com IA (palavra: RESUMO)
+- [x] Como resumir um PDF de 100 páginas em 2 minutos com IA (palavra: RESUMO; produzido 17/12)
 - [ ] Como a IA te ajuda a estudar para prova: plano em 3 passos (palavra: ESTUDO)
 - [ ] Currículo melhor com IA: antes x depois (palavra: CURRICULO)
 - [ ] Como escrever e-mail e mensagem difícil com IA (palavra: EMAIL)

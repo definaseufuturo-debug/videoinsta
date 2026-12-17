@@ -474,3 +474,4 @@
 - 2026-12-16 18:53 | 2026-12-15-como-a-ia-faz-video | agendado | ok 17980740833939310 | yt AM-0Z-rTjvI
 - 2026-12-16 18:53 | cristao-2026-12-16-orar-em-publico | cristao | ok 18078697184770775 (Reel IG; resultado do ig-post não foi salvo no repo por conflito de merge com job.json)
 - 2026-12-16 18:53 | — | jesusislove | nada nas filas
+- 2026-12-17 00:25 | 2026-12-17-resumir-pdf | produção mindloop (IA NA PRÁTICA) | agendado 19:00, palavra RESUMO, Fish masculina, 49 s com CTA
