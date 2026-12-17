@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Ele não roubou. Não gastou. Devolveu cada moeda. E mesmo assim foi jogado nas trevas. Isso é justo?"
+    },
+    {
+      "id": "c2",
+      "text": "Jesus conta: um senhor viaja e divide a fortuna. Cinco talentos para um servo, dois para outro, um para o último."
+    },
+    {
+      "id": "c3",
+      "text": "Os dois primeiros negociam e dobram o dinheiro. O terceiro cava um buraco e enterra o dele. O motivo? Ele diz: tive medo."
+    },
+    {
+      "id": "c4",
+      "text": "Quem acha injusto pergunta: e se ele tivesse arriscado e perdido tudo? Ele devolveu inteiro. Desde quando ser cuidadoso é crime?"
+    },
+    {
+      "id": "c5",
+      "text": "Quem defende responde: um talento valia quase vinte anos de salário. E o senhor diz: bastava pôr nos banqueiros, e eu teria os juros. Ele não fez nem o mínimo."
+    },
+    {
+      "id": "c6",
+      "text": "E o detalhe que quase ninguém nota: antes de errar com o dinheiro, ele errou com o dono. Ele via o senhor como um homem duro. E quem só enxerga um Deus duro, se esconde."
+    },
+    {
+      "id": "c7",
+      "text": "E você: foi justo, sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
