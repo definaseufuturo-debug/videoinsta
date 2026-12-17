@@ -480,3 +480,4 @@
 - 2026-12-17 10:50 | 2026-12-17-ele-parou-o-mundo | curta desenho antigo (pedido do Jonas) | ok 18119040484861255 | yt não enviado
 - 2026-12-17 11:53 | — | cristao + jesusislove | nada nas filas (cristao: pendente 19:00 cristao-2026-12-17-perdoar-sem-pedido, ainda não venceu; jesusislove: fila vazia)
 - 2026-12-17 19:00 | 2026-12-17-resumir-pdf | agendado | ok 18136690496495785 | yt N-wvNBZadSo
+- 2026-12-17 19:04 | cristao-2026-12-17-perdoar-sem-pedido | cristao | ok 18161322313517473 (pedido job_cristao via ig_post; postado uma única vez; o commit de resultado do workflow falhou por conflito de git, mas a publicação saiu) | jesusislove: nada nas filas
