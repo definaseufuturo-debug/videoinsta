@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Dois irmãos criticaram Moisés. Só uma ficou leprosa. Por que Deus castigou Miriã e poupou Arão?"
+    },
+    {
+      "id": "c2",
+      "text": "Miriã e Arão falam contra Moisés por causa da esposa dele, uma mulher de Cuxe. E perguntam: o Senhor só fala por Moisés? Não fala também por nós?"
+    },
+    {
+      "id": "c3",
+      "text": "Deus chama os três até a tenda. Diz que Moisés é diferente: com ele, fala face a face. Quando a nuvem sobe, Miriã está branca como a neve."
+    },
+    {
+      "id": "c4",
+      "text": "Quem acha injusto lembra: Arão também criticou, e era o sumo sacerdote. E Miquéias diz que Deus enviou os três: Moisés, Arão e Miriã. Por que só ela?"
+    },
+    {
+      "id": "c5",
+      "text": "Quem defende nota que o texto cita Miriã primeiro, e o verbo falar, no hebraico, está no feminino. Para muitos estudiosos, ela liderou a crítica. Arão só a seguiu."
+    },
+    {
+      "id": "c6",
+      "text": "E o detalhe final: Moisés, o criticado, clama a Deus: rogo-te que a cures. E o povo inteiro fica parado sete dias, esperando por ela."
+    },
+    {
+      "id": "c7",
+      "text": "E você: foi justo, sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
