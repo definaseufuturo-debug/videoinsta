@@ -1,13 +1,9 @@
 {
   "conta": "mindloop",
   "tipo": "video",
-  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-17-resumir-pdf.mp4",
-  "caption": "100 páginas de PDF viram 1 página pra ler em 2 minutos. 📄\n\nAnexa o PDF, diz pra que quer o resumo e pede os pontos principais, números, prazos e a página de onde saiu cada um. Se for longo, manda em partes e confere no original: estudos mostram que a IA aproveita pior o que está no meio do texto (Liu et al., 2024).\n\n💬 Comenta RESUMO e receba os prompts prontos + checklist, de graça.\n🎨 Animação e narração feitas com IA.\n\nSegue a @mindloop_u: todo dia um jeito prático de usar IA.\n\n#ia #inteligenciaartificial #produtividade #prompts #estudos #trabalho #dicasdeia #mindloop",
+  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-18-estudar-com-ia.mp4",
+  "caption": "Reler a matéria 5 vezes não funciona. Faz assim com a IA. 📚\n\nCola o material, pede 10 perguntas (não resumo), responde sem olhar e manda para a IA corrigir. Depois pede um plano de revisão só com o que você errou. Em um estudo de 2006, quem se testou lembrou 61% do texto após 1 semana; quem só releu, 40% (Roediger & Karpicke, Psychological Science).\n\n💬 Comenta ESTUDO e receba os prompts prontos + plano de revisão, de graça.\n📊 Fonte: Roediger & Karpicke, 2006.\n🎨 Animação e narração feitas com IA.\n\nSegue a @mindloop_u: todo dia um jeito prático de usar IA.\n\n#ia #inteligenciaartificial #estudos #provas #produtividade #prompts #dicasdeia #mindloop",
   "share_to_feed": true,
-  "thumb_offset": 600,
-  "status": "postado",
-  "usuario": "mindloop_u",
-  "host": "graph.facebook.com",
-  "media_id": "18136690496495785",
-  "processado_em": "2026-12-17T21:54:11Z"
+  "thumb_offset": 1500,
+  "status": "pendente"
 }
