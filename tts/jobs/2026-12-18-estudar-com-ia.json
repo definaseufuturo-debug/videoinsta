@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.18,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Reler a matéria cinco vezes não funciona. Faz assim com a i á."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: cola o seu material e pede pra i á fazer dez perguntas. Perguntas, não resumo."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: responde sem olhar. Depois manda suas respostas e pede a correção, mostrando onde você errou e por quê."
+    },
+    {
+      "id": "c4",
+      "text": "Antes, você relia o texto e achava que sabia. Agora a i á mostra exatamente o que você ainda não sabe."
+    },
+    {
+      "id": "c5",
+      "text": "E tem estudo por trás. Em dois mil e seis, pesquisadores compararam reler com se testar. Depois de uma semana, quem se testou lembrou sessenta e um por cento. Quem só releu, quarenta."
+    },
+    {
+      "id": "c6",
+      "text": "Passo três: pede um plano de revisão. Hoje, daqui a três dias e daqui a uma semana, só com as perguntas que você errou."
+    },
+    {
+      "id": "c7",
+      "text": "Quer os prompts e o plano prontos? Comenta a palavra ESTUDO que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
