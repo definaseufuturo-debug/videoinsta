@@ -486,3 +486,4 @@
 - 2026-12-18 06:52 | cristao-2026-12-18-miria-lepra | cristao | ok 17922195225264606 (Tarefa F, rodada agendada)
 - 2026-12-18 06:52 | jesusislove | nada nas filas (Tarefa G: fila JesusIsLove vazia)
 - 2026-12-18 11:53 | rodada 11:52 (Tarefas F e G) | cristao: nada vencido (próximo 19:00 cristao-2026-12-18-carne-sangue) | jesusislove: nada nas filas (0 pendentes)
+- 2026-12-18 21:56 | 2026-12-18-estudar-com-ia | agendado | ok 18112928390526404 | yt -Oj91TQkzRE
