@@ -487,3 +487,5 @@
 - 2026-12-18 06:52 | jesusislove | nada nas filas (Tarefa G: fila JesusIsLove vazia)
 - 2026-12-18 11:53 | rodada 11:52 (Tarefas F e G) | cristao: nada vencido (próximo 19:00 cristao-2026-12-18-carne-sangue) | jesusislove: nada nas filas (0 pendentes)
 - 2026-12-18 21:56 | 2026-12-18-estudar-com-ia | agendado | ok 18112928390526404 | yt -Oj91TQkzRE
+- 2026-12-18 21:58 | cristao-2026-12-18-carne-sangue | cristao | ok 18021216233966395 (job_cristao; resultado gravado à mão, commit do workflow falhou por conflito)
+- 2026-12-18 21:58 | ALERTA | job.json (mindloop, pedido d108877) foi processado de novo no run 50396140762: media 18178827550414465, duplicada de 18112928390526404 — checar no @mindloop_u
