@@ -1,0 +1,19 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "IA NA PRATICA #4 (18/12/2026): estudar para prova com IA em 3 passos, palavra ESTUDO. Dado: Roediger & Karpicke (2006), 'Test-enhanced learning: taking memory tests improves long-term retention', Psychological Science 17(3):249-255 (https://pubmed.ncbi.nlm.nih.gov/16507066/); apos 1 semana, grupo que se testou repetidamente lembrou 61% do texto e o grupo que so reestudou lembrou 40% (WashU Source, 03/2006: source.washu.edu/2006/03/repeated-testtaking-better-for-retention-than-repeated-studying/). Exemplos de pergunta na tela sao ilustrativos. Material: materiais/2026-12-18-estudar-com-ia.md",
+ "say": {"IA": "i á"},
+ "fish": {"voice": "b1cab1f57b8d41aeb225d7d8bafc0806", "speed": 1.18, "model": "s2.1-pro-free"},
+ "clips": [
+  {"id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Reler a matéria cinco vezes não funciona. Faz assim com a IA."},
+  {"id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo um: cola o seu material e pede pra IA fazer dez perguntas. Perguntas, não resumo."},
+  {"id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo dois: responde sem olhar. Depois manda suas respostas e pede a correção, mostrando onde você errou e por quê."},
+  {"id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.3, "text": "Antes, você relia o texto e achava que sabia. Agora a IA mostra exatamente o que você ainda não sabe."},
+  {"id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.3, "text": "E tem estudo por trás. Em dois mil e seis, pesquisadores compararam reler com se testar. Depois de uma semana, quem se testou lembrou sessenta e um por cento. Quem só releu, quarenta."},
+  {"id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo três: pede um plano de revisão. Hoje, daqui a três dias e daqui a uma semana, só com as perguntas que você errou."},
+  {"id": "c7", "scene": 7, "minStart": 0, "gapAfterPrev": 0.3, "text": "Quer os prompts e o plano prontos? Comenta a palavra ESTUDO que eu te mando de graça. E segue a @mindloop_u."}
+ ],
+ "tailAfterLastClip": 1.0,
+ "keywords": []
+}
