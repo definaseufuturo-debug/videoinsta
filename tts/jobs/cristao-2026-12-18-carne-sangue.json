@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Bife mal passado. Chouriço. Sarapatel. Atos quinze manda os cristãos se absterem do sangue. Isso ainda vale?"
+    },
+    {
+      "id": "c2",
+      "text": "O primeiro aviso vem de Noé, muito antes da lei de Moisés: a carne com a sua vida, isto é, com o sangue, não comereis. Gênesis nove, quatro."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz que não pode lembra: os apóstolos, reunidos em Jerusalém, mandam os não judeus se absterem do sangue. Atos quinze, vinte e nove."
+    },
+    {
+      "id": "c4",
+      "text": "Quem diz que pode responde: Paulo escreve que toda criatura de Deus é boa e nada deve ser rejeitado. E aos coríntios: coma o que se vende no açougue, sem perguntar nada."
+    },
+    {
+      "id": "c5",
+      "text": "E o detalhe que quase ninguém vê: na mesma lista de Atos quinze estão também ídolos e imoralidade. Para muitos estudiosos, o pedido era sobre a mesa: judeus e não judeus convivendo."
+    },
+    {
+      "id": "c6",
+      "text": "Nenhum lado ignora o texto: um olha a ordem dos apóstolos, o outro a liberdade de Paulo. A questão é: a lista era para sempre, ou só para aquela mesa?"
+    },
+    {
+      "id": "c7",
+      "text": "E você: sim ou não, pode comer? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
