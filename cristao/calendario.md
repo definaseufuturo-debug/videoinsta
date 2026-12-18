@@ -89,7 +89,7 @@
 - [x] 15/12 07:00 ("cristao-2026-12-15-arrancar-olho", lousa de giz, voz Fish 4, 61 s com CTA) Jesus disse para arrancar o olho: é literal? (Mt 5:29-30)
 - [x] 16/12 07:00 ("cristao-2026-12-16-porcos", lousa de giz, voz Fish 4, 60 s com CTA) Jesus deixou os demônios entrarem nos porcos e 2 mil morreram (Mc 5:11-13)
 - [x] 17/12 07:00 ("cristao-2026-12-17-talentos", lousa de giz, voz Fish 4, 60 s com CTA) O servo que escondeu o talento foi lançado fora: justo? (Mt 25:14-30)
-- [ ] Deus feriu Miriã com lepra por criticar Moisés, e Arão não (Nm 12:1-15)
+- [x] 18/12 07:00 ("cristao-2026-12-18-miria-lepra", lousa de giz, voz Fish 4, 61 s com CTA) Deus feriu Miriã com lepra por criticar Moisés, e Arão não (Nm 12:1-15)
 - [ ] O homem que foi morto por catar lenha no sábado (Nm 15:32-36)
 - [ ] "Deixa os mortos enterrar os seus mortos": Jesus foi insensível? (Lc 9:59-60)
 - [ ] Deus mandou Oseias casar com uma prostituta (Os 1:2-3)
