@@ -482,3 +482,4 @@
 - 2026-12-17 19:00 | 2026-12-17-resumir-pdf | agendado | ok 18136690496495785 | yt N-wvNBZadSo
 - 2026-12-17 19:04 | cristao-2026-12-17-perdoar-sem-pedido | cristao | ok 18161322313517473 (pedido job_cristao via ig_post; postado uma única vez; o commit de resultado do workflow falhou por conflito de git, mas a publicação saiu) | jesusislove: nada nas filas
 - 2026-12-18 00:25 | 2026-12-18-estudar-com-ia | produzido IA NA PRATICA (ESTUDO), agendado 19:00; voz Fish jovem; 44,7 s; material materiais/2026-12-18-estudar-com-ia.md
+- 2026-12-18 02:00 | produção cristã | IG: cristao-2026-12-18-miria-lepra (07:00) e cristao-2026-12-18-carne-sangue (19:00), lousa de giz, Fish voz 4, ~61-63 s com CTA; 2ª fonte gotquestions/enduringword. Seguiu o CLAUDE.md (modo debate), não o prompt agendado (sexta = estudo, pôster escuro). JesusIsLove: NADA PRODUZIDO (12:00 e 19:00), regra de parada de 6 Shorts abaixo de 3 mil segue sem decisão do Jonas.

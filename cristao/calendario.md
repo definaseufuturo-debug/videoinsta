@@ -55,7 +55,7 @@
 - [x] 15/12 19:00 ("cristao-2026-12-15-processar-irmao", lousa de giz, voz Fish 4, 63 s com CTA) Crente pode processar outro crente na justiça? (1Co 6:1-7 x At 25:11)
 - [x] 16/12 19:00 ("cristao-2026-12-16-orar-em-publico", lousa de giz, voz Fish 4, 60 s com CTA) Pode orar em segredo apenas, ou a oração em público vale? (Mt 6:5-6 x 1Tm 2:8)
 - [x] 17/12 19:00 ("cristao-2026-12-17-perdoar-sem-pedido", lousa de giz, voz Fish 4, 60 s com CTA) O cristão precisa perdoar quem não pediu perdão? (Lc 17:3-4 x Mc 11:25)
-- [ ] Cristão pode comer carne com sangue? (At 15:29 x 1Tm 4:4)
+- [x] 18/12 19:00 ("cristao-2026-12-18-carne-sangue", lousa de giz, voz Fish 4, 63 s com CTA) Cristão pode comer carne com sangue? (At 15:29 x 1Tm 4:4)
 - [ ] Deus cura todo doente que tem fé? (Tg 5:15 x 2Co 12:7-9)
 - [ ] Crente precisa obedecer a toda autoridade? (Rm 13:1 x At 5:29)
 - [ ] Os mortos sabem o que acontece aqui? (Ec 9:5 x Lc 16:27-28)
