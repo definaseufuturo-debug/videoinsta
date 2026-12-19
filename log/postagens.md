@@ -493,3 +493,4 @@
 - 2026-12-19 02:00 | produção cristã | IG: cristao-2026-12-19-lenha-sabado (07:00) e cristao-2026-12-19-deus-cura (19:00), lousa de giz, Fish voz 4, ~70 s com CTA. Seguiu o CLAUDE.md (modo debate), não o prompt agendado (pôster escuro/texto cinético). JesusIsLove: NADA PRODUZIDO, regra de parada de 6 Shorts abaixo de 3 mil segue sem decisão do Jonas.
 - 2026-12-19 07:00 | cristao-2026-12-19-lenha-sabado | cristao | ok 18081079556775691
 - 2026-12-19 07:00 | jesusislove | fila vazia (nada para postar no YouTube)
+- 2026-12-19 11:53 | - | cristao+jesusislove | nada nas filas
