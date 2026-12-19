@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Deus cura todo doente que tem fé? E quem não é curado, tem pouca fé? Tiago cinco, quinze, parece prometer."
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim lembra Jesus dizendo: a tua fé te salvou. Mateus nove, vinte e dois. E a promessa de Tiago: a oração da fé salvará o enfermo, e o Senhor o levantará."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz que não lembra Paulo. Ele pediu três vezes que o espinho na carne fosse tirado, e Deus respondeu: basta-te a minha graça. Segunda Coríntios doze, sete a nove."
+    },
+    {
+      "id": "c4",
+      "text": "E não foi só ele: Paulo deixou Trófimo doente em Mileto, segunda Timóteo quatro, vinte. E mandou Timóteo usar um pouco de vinho por causa do estômago, primeira Timóteo cinco, vinte e três."
+    },
+    {
+      "id": "c5",
+      "text": "O detalhe: Lucas, que escreveu o Evangelho e Atos, era médico. Colossenses quatro, catorze. A Bíblia nunca coloca remédio contra a fé. Procurar médico não é falta de fé."
+    },
+    {
+      "id": "c6",
+      "text": "Um lado olha a promessa, o outro olha o mistério. Ninguém nega que Deus cura. A questão é: Deus sempre cura, ou às vezes a resposta é graça no meio da dor?"
+    },
+    {
+      "id": "c7",
+      "text": "E você: sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
