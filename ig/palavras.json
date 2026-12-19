@@ -11,5 +11,9 @@
   "RESUMO": {
     "material": "materiais/2026-12-17-resumir-pdf.md",
     "direct": "Oi! Aqui estão os prompts pra resumir um PDF longo com IA, prontos pra copiar e colar: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+  },
+  "ESTUDO": {
+    "material": "materiais/2026-12-18-estudar-com-ia.md",
+    "direct": "Oi! Aqui estão os prompts prontos + o plano de revisão pra estudar com IA: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
   }
 }
