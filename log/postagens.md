@@ -489,3 +489,4 @@
 - 2026-12-18 21:56 | 2026-12-18-estudar-com-ia | agendado | ok 18112928390526404 | yt -Oj91TQkzRE
 - 2026-12-18 21:58 | cristao-2026-12-18-carne-sangue | cristao | ok 18021216233966395 (job_cristao; resultado gravado à mão, commit do workflow falhou por conflito)
 - 2026-12-18 21:58 | ALERTA | job.json (mindloop, pedido d108877) foi processado de novo no run 50396140762: media 18178827550414465, duplicada de 18112928390526404 — checar no @mindloop_u
+- 2026-12-19 00:25 | 2026-12-19-curriculo-com-ia | produzido IA NA PRATICA (CURRICULO), agendado 20:00; voz Fish masculina; 52,9 s; dado TheLadders 2018 (7,4 s); material materiais/2026-12-19-curriculo-com-ia.md
