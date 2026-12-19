@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Um homem juntou lenha num sábado e foi apedrejado até a morte. Por quê? Números quinze, trinta e dois."
+    },
+    {
+      "id": "c2",
+      "text": "O povo estava no deserto. Acharam o homem e o prenderam, porque ainda não sabiam o que fazer. Então Deus disse: ele morrerá, e toda a congregação o apedrejará fora do arraial."
+    },
+    {
+      "id": "c3",
+      "text": "Quem acha duro demais lembra que era só lenha. E Jesus disse: o sábado foi feito por causa do homem, e não o homem por causa do sábado. Marcos dois, vinte e sete."
+    },
+    {
+      "id": "c4",
+      "text": "Quem defende o texto aponta o versículo anterior: Números quinze, trinta. Fala de quem peca de mão levantada, isto é, de propósito, desafiando Deus. Para o pecado sem querer, havia perdão."
+    },
+    {
+      "id": "c5",
+      "text": "E o detalhe que quase ninguém conta: o sábado era o sinal da aliança entre Deus e Israel, e o castigo valia para aquele povo, naquela aliança. Êxodo trinta e um, quinze."
+    },
+    {
+      "id": "c6",
+      "text": "Para muitos cristãos essa lei não vale hoje, porque Cristo é o descanso. Outros guardam o sábado até hoje. Todos concordam que o texto é duro. Foi justiça ou rigor demais?"
+    },
+    {
+      "id": "c7",
+      "text": "E você: justiça ou rigor? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
