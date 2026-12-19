@@ -197,16 +197,16 @@
     }
     function scene2(t) {
       write('LADO SIM', 540, 190, 110, sm(t, B[1] + 0.2, B[1] + 1.0, x => x), { color: GOLD, stroke: 10 });
-      sun(840, 400, 80, sm(t, s2.jes - 0.3, s2.jes + 0.5));
-      bubble(520, 640, 780, 200, '"A TUA FÉ TE SALVOU"', 60, sm(t, s2.jes, s2.jes + 0.4, x => x), 800, 480, GOLD);
+      sun(820, 960, 70, sm(t, s2.jes - 0.3, s2.jes + 0.5));
+      bubble(540, 560, 780, 200, '"A TUA FÉ TE SALVOU"', 60, sm(t, s2.jes, s2.jes + 0.4, x => x), 780, 850, GOLD);
       const h = t > s2.mat; woman({ x: 300, s: 2.2, mood: h ? 'smile' : 'sad', pose: h ? { legs: IDLE.legs, arms: [[2.6, 2.9], [-2.6, -2.9]] } : IDLE }); heart(300, 1000, 3, sm(t, s2.mat, s2.mat + 0.6), GOLD);
-      label('MATEUS 9:22', 540, 1300, 70, GOLD, t, s2.mat);
-      label('"A ORAÇÃO DA FÉ SALVARÁ"', 540, 1420, 56, CHALK, t, s2.pro); label('TIAGO 5:15', 540, 1510, 60, GOLD, t, s2.lev);
+      label('MATEUS 9:22', 540, 1430, 70, GOLD, t, s2.mat);
+      label('"A ORAÇÃO DA FÉ SALVARÁ"', 540, 1510, 52, CHALK, t, s2.pro); label('TIAGO 5:15', 540, 1580, 56, GOLD, t, s2.lev);
     }
     function scene3(t) {
       write('LADO NÃO', 540, 190, 110, sm(t, B[2] + 0.2, B[2] + 1.0, x => x), { color: RED, stroke: 10 });
       apostle({ x: 270, s: 2.1, c: BLUE, mood: 'sad', pose: t > s3.pau ? kneel : IDLE }); thorn(190, 1130, sm(t, s3.esp, s3.esp + 0.6));
-      label('PAULO', 270, 1230, 54, CHALK, t, s3.pau);
+      label('PAULO', 270, 1440, 54, CHALK, t, s3.pau);
       const n = t > s3.tre ? '3×' : ''; if (n) txt(n, 760, 470, 180, { color: RED, scale: pop(t, s3.tre), stroke: 18 });
       label('PEDIU', 760, 340, 60, CHALK, t, s3.pau + 0.5);
       bubble(700, 800, 600, 230, '"BASTA-TE A\nMINHA GRAÇA"', 56, sm(t, s3.gra - 0.2, s3.gra + 0.3, x => x), 500, 1000, GOLD);
@@ -223,8 +223,8 @@
     function scene5(t) {
       write('O DETALHE', 540, 190, 110, sm(t, B[4] + 0.2, B[4] + 1.0, x => x), { color: GOLD, stroke: 10 });
       apostle({ x: 270, s: 2.3, c: BLUE, beard: false, mood: 'smile', pose: t > s5.luc ? point : IDLE }); plus(270, 760, 55, sm(t, s5.med, s5.med + 0.5));
-      label('LUCAS', 270, 1050, 60, CHALK, t, s5.luc); label('MÉDICO', 270, 1130, 66, GOLD, t, s5.med);
-      label('COLOSSENSES 4:14', 760, 520, 50, GOLD, t, s5.col);
+      label('LUCAS', 720, 820, 60, CHALK, t, s5.luc); label('MÉDICO', 720, 900, 66, GOLD, t, s5.med);
+      label('COLOSSENSES 4:14', 720, 980, 46, GOLD, t, s5.col);
       if (t > s5.pro - 0.1) { const k = sm(t, s5.pro - 0.1, s5.pro + 0.4, outBack); ctx.save(); ctx.translate(540, 1330); ctx.scale(k, k); ctx.fillStyle = 'rgba(14,30,22,0.92)'; ctx.strokeStyle = GOLD; ctx.lineWidth = 7; rr(-470, -130, 940, 260, 40); ctx.fill(); ctx.stroke(); ctx.restore(); txt('PROCURAR MÉDICO', 540, 1290, 76, { color: GOLD, a: k }); txt('NÃO É FALTA DE FÉ', 540, 1385, 76, { color: CHALK, a: k }); }
     }
     function scene6(t) {
@@ -232,7 +232,7 @@
       scales(540, 640, 1, 0.22 * Math.sin(t * 2.2));
       label('PROMESSA', 390, 470, 50, GOLD, t, s6.pro); label('MISTÉRIO', 710, 470, 50, RED, t, s6.mis);
       apostle({ x: 150, s: 1.7, c: BLUE, pose: t > s6.pro ? point : IDLE }); apostle({ x: 930, dir: -1, s: 1.7, c: GOLD, pose: t > s6.mis ? point : IDLE });
-      label('SEMPRE CURA?', 540, 1330, 90, RED, t, s6.nin); label('OU GRAÇA NA DOR?', 540, 1440, 66, GOLD, t, s6.gra);
+      label('SEMPRE CURA?', 540, 340, 90, RED, t, s6.nin); label('OU GRAÇA NA DOR?', 540, 1460, 66, GOLD, t, s6.gra);
     }
     function scene7(t) { sceneCTA(t, s7, B[6], 'SIM', 'NÃO', 'SEMPRE CURA', 'NEM SEMPRE'); }
     cue(0.2, 'impact', { gain: 0.7 }); cue(s1.cur, 'pop'); cue(s1.fe, 'pop'); cue(s1.nao, 'impact', { gain: 0.6 }); cue(B[1], 'swoosh'); cue(s2.jes, 'reveal'); cue(s2.mat, 'success', { gain: 0.5 });
