@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.18,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Currículo fraco vira currículo forte em poucos minutos. Faz assim com a i á."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: cola o seu currículo e o anúncio da vaga. Pede pra i á reescrever cada item com verbo de ação e resultado."
+    },
+    {
+      "id": "c3",
+      "text": "Antes: responsável pelo atendimento. Depois: atendi quarenta clientes por dia e resolvi reclamações no primeiro contato."
+    },
+    {
+      "id": "c4",
+      "text": "Passo dois, o erro comum: deixar a i á inventar número. Dê os seus números reais. Se você não fez, não entra no currículo."
+    },
+    {
+      "id": "c5",
+      "text": "E tem pressa. Num estudo com recrutadores, a primeira olhada num currículo durou em média sete segundos. O melhor tem que vir primeiro."
+    },
+    {
+      "id": "c6",
+      "text": "Passo três: pede pra i á comparar o currículo com a vaga e mostrar o que falta. Só acrescenta o que é verdade."
+    },
+    {
+      "id": "c7",
+      "text": "Quer os prompts e o checklist prontos? Comenta a palavra CURRÍCULO que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
