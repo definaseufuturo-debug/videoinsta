@@ -491,3 +491,5 @@
 - 2026-12-18 21:58 | ALERTA | job.json (mindloop, pedido d108877) foi processado de novo no run 50396140762: media 18178827550414465, duplicada de 18112928390526404 — checar no @mindloop_u
 - 2026-12-19 00:25 | 2026-12-19-curriculo-com-ia | produzido IA NA PRATICA (CURRICULO), agendado 20:00; voz Fish masculina; 52,9 s; dado TheLadders 2018 (7,4 s); material materiais/2026-12-19-curriculo-com-ia.md
 - 2026-12-19 02:00 | produção cristã | IG: cristao-2026-12-19-lenha-sabado (07:00) e cristao-2026-12-19-deus-cura (19:00), lousa de giz, Fish voz 4, ~70 s com CTA. Seguiu o CLAUDE.md (modo debate), não o prompt agendado (pôster escuro/texto cinético). JesusIsLove: NADA PRODUZIDO, regra de parada de 6 Shorts abaixo de 3 mil segue sem decisão do Jonas.
+- 2026-12-19 07:00 | cristao-2026-12-19-lenha-sabado | cristao | ok 18081079556775691
+- 2026-12-19 07:00 | jesusislove | fila vazia (nada para postar no YouTube)
