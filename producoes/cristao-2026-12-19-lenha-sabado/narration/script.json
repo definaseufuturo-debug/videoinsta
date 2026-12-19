@@ -1,0 +1,65 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "A Bíblia que ninguém prega (07:00): Nm 15:32-36 (homem apanhando lenha no sábado); Nm 15:30-31 (pecado de mão levantada) x 15:22-29 (sem intenção); Êx 31:14-17 e 35:2 (sábado, sinal da aliança com Israel); Mc 2:27; Cl 2:16-17. Texto conferido em bibliaon.com/versiculo/numeros_15_28-36 e 2ª fonte christianity.com/bible/nlt/numbers/15-32-36 e esv.org. Sem citar denominação; cita as duas leituras (sábado hoje x Cristo é o descanso).",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Um homem juntou lenha num sábado e foi apedrejado até a morte. Por quê? Números quinze, trinta e dois."
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "O povo estava no deserto. Acharam o homem e o prenderam, porque ainda não sabiam o que fazer. Então Deus disse: ele morrerá, e toda a congregação o apedrejará fora do arraial."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem acha duro demais lembra que era só lenha. E Jesus disse: o sábado foi feito por causa do homem, e não o homem por causa do sábado. Marcos dois, vinte e sete."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem defende o texto aponta o versículo anterior: Números quinze, trinta. Fala de quem peca de mão levantada, isto é, de propósito, desafiando Deus. Para o pecado sem querer, havia perdão."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E o detalhe que quase ninguém conta: o sábado era o sinal da aliança entre Deus e Israel, e o castigo valia para aquele povo, naquela aliança. Êxodo trinta e um, quinze."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Para muitos cristãos essa lei não vale hoje, porque Cristo é o descanso. Outros guardam o sábado até hoje. Todos concordam que o texto é duro. Foi justiça ou rigor demais?"
+  },
+  {
+   "id": "c7",
+   "scene": 7,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: justiça ou rigor? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 3.3,
+ "keywords": []
+}
