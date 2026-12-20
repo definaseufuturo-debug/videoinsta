@@ -498,3 +498,5 @@
 - 2026-12-19 19:58 | 2026-12-19-curriculo-com-ia | agendado | ok 17972290944254283 | yt Zw14k7g_I8A
 - 2026-12-20 00:25 | 2026-12-20-email-com-ia | produzido IA NA PRATICA (EMAIL), agendado 20:00; voz Fish jovem; 47,7 s; sem estatística (boas práticas); material materiais/2026-12-20-email-com-ia.md
 - 2026-12-20 02:00 | produção cristã | IG: cristao-2026-12-20-deixa-mortos (07:00) e cristao-2026-12-20-autoridade (19:00), lousa de giz, Fish voz 4, ~72-74 s com CTA. Seguiu o CLAUDE.md (modo debate), não o prompt agendado (domingo=quiz, pôster escuro). JesusIsLove: NADA PRODUZIDO (12:00 e 19:00), regra de parada de 6 Shorts abaixo de 3 mil segue sem decisão do Jonas. Versículos citados de memória (ARC); 2ª fonte: resultados de busca biblehub/gotquestions/enduringword (só listagem, páginas não lidas inteiras); leitura "enterro no mesmo dia / esperar o pai morrer" atribuída a "alguns estudiosos", não conferida em página lida.
+- 2026-12-20 07:00 | cristao-2026-12-20-deixa-mortos | cristao | ok 18177232990462896
+- 2026-12-20 07:03 | - | jesusislove | nada na fila
