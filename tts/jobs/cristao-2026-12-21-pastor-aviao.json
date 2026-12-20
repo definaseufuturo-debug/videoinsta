@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Pastor com avião particular, enquanto membros passam necessidade. Isso é certo? Primeira Timóteo seis, dez."
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz que é errado lembra que Jesus mandou os discípulos não levarem bolsa nem dinheiro. Lucas nove, três. E Tiago pergunta: de que adianta dizer ao irmão com fome, vai em paz, e não dar o que ele precisa? Tiago dois, quinze e dezesseis."
+    },
+    {
+      "id": "c3",
+      "text": "E na igreja do começo, não havia necessitado entre eles, porque quem tinha repartia. Atos quatro, trinta e quatro."
+    },
+    {
+      "id": "c4",
+      "text": "Quem defende diz que o obreiro é digno do seu salário. Lucas dez, sete. E que quem anuncia o evangelho pode viver do evangelho. Primeira Coríntios nove, catorze. Para eles, o avião é ferramenta de trabalho, e a oferta é voluntária."
+    },
+    {
+      "id": "c5",
+      "text": "E o detalhe que quase ninguém conta: o próprio Paulo abriu mão desse direito. Fazia tendas para se sustentar e disse que é mais bem-aventurado dar do que receber. Atos vinte, trinta e cinco."
+    },
+    {
+      "id": "c6",
+      "text": "Paulo também cuidou da transparência com o dinheiro, para não haver acusação, fazendo o bem diante de Deus e também diante dos homens. Segunda Coríntios oito, vinte e um. Então o problema é o avião ou a falta de contas claras?"
+    },
+    {
+      "id": "c7",
+      "text": "E você: certo ou errado? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
