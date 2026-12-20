@@ -502,3 +502,4 @@
 - 2026-12-20 07:03 | - | jesusislove | nada na fila
 - 2026-12-20 11:53 | - | cristao+jesusislove | nada nas filas (proximo vazio; cristao 19:00 autoridade ainda não é hora)
 - 2026-12-20 14:50 | jil-coletanea-8 | jesusislove-longo | yt 5BqvmcbHfNQ | capa ok | obs: 16 histórias (8:47); nenhum Short novo na semana (nada produzido após 09/12), montada com os menos usados em coletâneas anteriores; abre com 'O banco da bicicleta' (nunca tinha aberto); 'chuva' fora do nicho
+- 2026-12-20 18:56 | cristao-2026-12-20-autoridade | cristao | ok 17928059376225329 (job pedido job_ig: id de arquivo errado, mas conteúdo e vídeo corretos; ig_post.sh deu timeout de 2 min e o job foi postado mesmo assim) | jesusislove: nada na fila
