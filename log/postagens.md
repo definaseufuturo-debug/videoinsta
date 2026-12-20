@@ -500,3 +500,4 @@
 - 2026-12-20 02:00 | produção cristã | IG: cristao-2026-12-20-deixa-mortos (07:00) e cristao-2026-12-20-autoridade (19:00), lousa de giz, Fish voz 4, ~72-74 s com CTA. Seguiu o CLAUDE.md (modo debate), não o prompt agendado (domingo=quiz, pôster escuro). JesusIsLove: NADA PRODUZIDO (12:00 e 19:00), regra de parada de 6 Shorts abaixo de 3 mil segue sem decisão do Jonas. Versículos citados de memória (ARC); 2ª fonte: resultados de busca biblehub/gotquestions/enduringword (só listagem, páginas não lidas inteiras); leitura "enterro no mesmo dia / esperar o pai morrer" atribuída a "alguns estudiosos", não conferida em página lida.
 - 2026-12-20 07:00 | cristao-2026-12-20-deixa-mortos | cristao | ok 18177232990462896
 - 2026-12-20 07:03 | - | jesusislove | nada na fila
+- 2026-12-20 11:53 | - | cristao+jesusislove | nada nas filas (proximo vazio; cristao 19:00 autoridade ainda não é hora)
