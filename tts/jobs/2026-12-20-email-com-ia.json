@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.18,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Aquele e-mail difícil que você adia há dias? A i á escreve o rascunho em segundos. Faz assim."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: conta a situação em três partes. Quem é a pessoa, o que aconteceu e o que você quer que ela faça."
+    },
+    {
+      "id": "c3",
+      "text": "Veja a diferença. Antes: você ainda não pagou, preciso hoje. Depois: notei que a fatura de dez de dezembro segue em aberto. Consegue confirmar o pagamento até sexta?"
+    },
+    {
+      "id": "c4",
+      "text": "O erro comum: pedir só escreve um e-mail. Sem contexto, sai texto genérico. E nunca cole senha, CPF ou dados de outras pessoas."
+    },
+    {
+      "id": "c5",
+      "text": "Passo dois: peça o tom. Firme e educado, ou gentil e curto. E peça duas versões pra você escolher a melhor."
+    },
+    {
+      "id": "c6",
+      "text": "Passo três: leia antes de enviar. A i á pode errar nome, data e valor. Confere tudo, e o e-mail só sai com a sua revisão."
+    },
+    {
+      "id": "c7",
+      "text": "Quer o prompt e o modelo prontos? Comenta a palavra EMAIL que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
