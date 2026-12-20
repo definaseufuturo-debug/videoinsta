@@ -496,3 +496,4 @@
 - 2026-12-19 11:53 | - | cristao+jesusislove | nada nas filas
 - 2026-12-19 18:55 | cristao-2026-12-19-deus-cura | cristao | ok 17870918223675289 | jesusislove: fila vazia (nada para postar no YouTube)
 - 2026-12-19 19:58 | 2026-12-19-curriculo-com-ia | agendado | ok 17972290944254283 | yt Zw14k7g_I8A
+- 2026-12-20 00:25 | 2026-12-20-email-com-ia | produzido IA NA PRATICA (EMAIL), agendado 20:00; voz Fish jovem; 47,7 s; sem estatística (boas práticas); material materiais/2026-12-20-email-com-ia.md
