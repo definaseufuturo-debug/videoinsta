@@ -19,5 +19,9 @@
   "CURRICULO": {
     "material": "materiais/2026-12-19-curriculo-com-ia.md",
     "direct": "Oi! Aqui estão os prompts prontos + o checklist pra melhorar seu currículo com IA: {link}\nConfira sempre o resultado antes de enviar e use só informações verdadeiras. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+  },
+  "EMAIL": {
+    "material": "materiais/2026-12-20-email-com-ia.md",
+    "direct": "Oi! Aqui estão o prompt pronto + o modelo de e-mail + o checklist pra escrever e-mails difíceis com IA: {link}\nConfira sempre o resultado antes de enviar e nunca cole senha ou dados de outras pessoas. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
   }
 }
