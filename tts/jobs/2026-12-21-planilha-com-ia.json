@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.18,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Planilha de gastos pronta em minutos, sem saber fórmula nenhuma? A i á monta. Faz assim."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: peça a estrutura. Diga as colunas: data, descrição, categoria e valor. E peça uma aba com o total de cada categoria."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: peça a fórmula em português. Por exemplo: some os valores da categoria mercado. A i á devolve a fórmula pronta, é só colar na célula."
+    },
+    {
+      "id": "c4",
+      "text": "Antes: gastos soltos no app do banco e em notinhas. Depois: uma tabela que mostra o total de cada categoria, e pra onde seu dinheiro vai."
+    },
+    {
+      "id": "c5",
+      "text": "O erro comum: colar a fórmula e confiar de olho fechado. Teste com três linhas que você já sabe a resposta. E nunca cole extrato com número de conta ou cartão."
+    },
+    {
+      "id": "c6",
+      "text": "Passo três: deu erro na célula? Copia a mensagem e pergunta pra i á o que houve. Peça também pra explicar a fórmula, assim você aprende."
+    },
+    {
+      "id": "c7",
+      "text": "Quer o prompt e o modelo da planilha? Comenta a palavra PLANILHA que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
