@@ -6,7 +6,7 @@
 - [x] Como a IA te ajuda a estudar para prova: plano em 3 passos (palavra: ESTUDO; produzido 18/12)
 - [x] Currículo melhor com IA: antes x depois (palavra: CURRICULO; produzido 19/12)
 - [x] Como escrever e-mail e mensagem difícil com IA (palavra: EMAIL; produzido 20/12)
-- [ ] Planilha de gastos com IA sem saber Excel (palavra: PLANILHA)
+- [x] Planilha de gastos com IA sem saber Excel (palavra: PLANILHA; produzido 21/12)
 - [ ] 3 erros que todo mundo comete ao pedir algo para a IA (palavra: ERROS)
 - [ ] Como usar IA para aprender inglês sozinho (palavra: INGLES)
 - [ ] Como criar um plano de negócio simples com IA (palavra: PLANO)
