@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.18,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "A i á te deu uma resposta fraca? O erro quase sempre está no seu pedido. São três, e todo mundo comete. Veja."
+    },
+    {
+      "id": "c2",
+      "text": "Erro um: pedido vago. Escrever só faça um texto sobre meu produto dá resposta genérica. Diga quem você é, pra quem é o texto e o objetivo."
+    },
+    {
+      "id": "c3",
+      "text": "Erro dois: não pedir o formato. Diga o tamanho e o jeito: cinco tópicos, uma tabela, até cem palavras. Assim a resposta já vem pronta pra usar."
+    },
+    {
+      "id": "c4",
+      "text": "Erro três: aceitar a primeira resposta. Não gostou? Peça pra ajustar: mais curto, mais simples, outro tom. Conversar com a i á é refinar."
+    },
+    {
+      "id": "c5",
+      "text": "Juntando tudo: contexto, tarefa e formato. Antes: faça um texto sobre meu produto. Depois: sou dono de uma loja, escreva um anúncio de três linhas para mães, em tom simpático."
+    },
+    {
+      "id": "c6",
+      "text": "Um aviso: a i á pode errar números, nomes e datas. Sempre confira o que for importante antes de usar."
+    },
+    {
+      "id": "c7",
+      "text": "Quer o modelo de prompt pronto pra copiar? Comenta a palavra ERROS que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
