@@ -516,3 +516,5 @@
 - 2026-12-22 06:55 | cristao-2026-12-22-oseias | cristao | ok 18149185915508979 (IG 07:00 @e_cosdafe, via ig-post; JesusIsLove: fila vazia, nada para o YouTube no slot da rodada)
 - 2026-12-22 11:53 | rodada 11:52 BRT | cristao+jesusislove | nada para postar agora: cristao tem 1 pendente para 19:00 (cristao-2026-12-22-dinheiro-futuro, não vencido); jesusislove fila vazia (nada nas filas no slot)
 - 2026-12-22 19:01 | 2026-12-22-3-erros-prompt | agendado | ok 18127256461731124 | yt QKYi8kI7EpY (IG 19:00 slot; atraso de ~3 min. ATENÇÃO: o pedido usou ig/jobs/job.json, mesmo nome do pedido cristão das 18:54-18:56, que sobrescreveu o arquivo. O resultado do Actions não foi gravado no git (conflito de rebase), mas o post saiu. Próximas rodadas: usar nome de job único por vídeo, ex. job-mindloop-<id>.json)
+- 2026-12-22 19:02 | cristao-2026-12-22-dinheiro-futuro | cristao | ok 18173214106489210
+- 2026-12-22 19:02 | jesusislove | nada na fila
