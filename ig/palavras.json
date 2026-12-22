@@ -23,5 +23,9 @@
   "EMAIL": {
     "material": "materiais/2026-12-20-email-com-ia.md",
     "direct": "Oi! Aqui estão o prompt pronto + o modelo de e-mail + o checklist pra escrever e-mails difíceis com IA: {link}\nConfira sempre o resultado antes de enviar e nunca cole senha ou dados de outras pessoas. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+  },
+  "PLANILHA": {
+    "material": "materiais/2026-12-21-planilha-com-ia.md",
+    "direct": "Oi! Aqui estão os prompts prontos pra montar uma planilha de gastos com IA, sem saber fórmula: {link}\nNão cole número de conta, cartão, CPF ou senha: use só data, descrição genérica e valor. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
   }
 }
