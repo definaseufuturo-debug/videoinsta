@@ -7,7 +7,7 @@
 - [x] Currículo melhor com IA: antes x depois (palavra: CURRICULO; produzido 19/12)
 - [x] Como escrever e-mail e mensagem difícil com IA (palavra: EMAIL; produzido 20/12)
 - [x] Planilha de gastos com IA sem saber Excel (palavra: PLANILHA; produzido 21/12)
-- [ ] 3 erros que todo mundo comete ao pedir algo para a IA (palavra: ERROS)
+- [x] 3 erros que todo mundo comete ao pedir algo para a IA (palavra: ERROS; produzido 22/12)
 - [ ] Como usar IA para aprender inglês sozinho (palavra: INGLES)
 - [ ] Como criar um plano de negócio simples com IA (palavra: PLANO)
 - [ ] IA para organizar sua semana e tirar a procrastinação (palavra: ROTINA)

@@ -511,3 +511,4 @@
 - 2026-12-21 11:53 | - | cristao+jesusislove | nada nas filas (proximo vazio nas duas; cristao 19:00 mortos-sabem ainda não é hora; JesusIsLove sem nada na fila desde 09/12, 12:00 e 19:00 sem Short)
 - 2026-12-21 19:00 | 2026-12-21-planilha-com-ia | agendado | ok 18138438808664873 | yt -B3YQQIJj8A
 - 2026-12-21 18:55 | cristao-2026-12-21-mortos-sabem | cristao | ok 17957505651050996 (IG 19:00 via ig-post job_ig; fila JesusIsLove vazia: nada para o YouTube)
+- 2026-12-22 00:20 | produção Mindloop IA NA PRÁTICA: 2026-12-22-3-erros-prompt (3 erros ao pedir algo para a IA, palavra ERROS, Fish voz jovem, 51,7 s com CTA) na fila para 19:00; material em materiais/2026-12-22-3-erros-prompt.md
