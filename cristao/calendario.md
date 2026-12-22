@@ -92,7 +92,7 @@
 - [x] 18/12 07:00 ("cristao-2026-12-18-miria-lepra", lousa de giz, voz Fish 4, 61 s com CTA) Deus feriu Miriã com lepra por criticar Moisés, e Arão não (Nm 12:1-15)
 - [x] 19/12 07:00 ("cristao-2026-12-19-lenha-sabado", lousa de giz, voz Fish 4, 70 s com CTA) O homem que foi morto por catar lenha no sábado (Nm 15:32-36)
 - [x] 20/12 07:00 ("cristao-2026-12-20-deixa-mortos", lousa de giz, voz Fish 4, ~72 s com CTA) "Deixa os mortos enterrar os seus mortos": Jesus foi insensível? (Lc 9:59-60)
-- [ ] Deus mandou Oseias casar com uma prostituta (Os 1:2-3)
+- [x] 22/12 07:00 ("cristao-2026-12-22-oseias", lousa de giz, voz Fish 4, ~83 s com CTA) Deus mandou Oseias casar com uma prostituta (Os 1:2-3)
 - [ ] Os trabalhadores da última hora receberam o mesmo salário: justo? (Mt 20:1-16)
 - [ ] O irmão mais velho do filho pródigo tinha razão? (Lc 15:25-32)
 
