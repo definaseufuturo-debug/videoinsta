@@ -226,7 +226,7 @@
       sack(280, GROUND - 100, 1.5, GOLD, 1); moth(280, 1090 - 20 + Math.sin(t * 5) * 14, t, sm(t, s4.tra - 0.2, s4.tra + 0.3));
       label('TRAÇA', 150, 930, 48, GOLD, t, s4.tra); label('FERRUGEM', 430, 930, 48, RED, t, s4.fer);
       const tx = lerp(1150, 640, sm(t, s4.lad - 0.3, s4.lad + 1.0)); figure({ x: tx, y: GROUND, s: 1.9, dir: -1, c: RED, a: sm(t, s4.lad - 0.4, s4.lad - 0.2), mood: 'smile', pose: (t > s4.lad - 0.3 && t < s4.lad + 1.0) ? walkP(t, 7) : { legs: IDLE.legs, arms: [[-2.0, -2.3], [-0.1, -0.1]] } });
-      label('LADRÕES', 800, 960, 48, RED, t, s4.lad);
+      label('LADRÕES', 900, 1000, 48, RED, t, s4.lad);
       label('NÃO ANDEIS ANSIOSOS', 540, 1450, 52, BLUE, t, s4.ans); label('MATEUS 6:19-20 E 34', 540, 1560, 56, GOLD, t, s4.mat);
     }
     function scene5(t) {
@@ -234,7 +234,7 @@
       const old = 1 - sm(t, s5.der, s5.der + 0.6); barn(300, GROUND, 160, 120, old); dust(300, GROUND - 60, s5.der, t, 12);
       barn(780, GROUND, 340, 260, sm(t, s5.mai - 0.2, s5.mai + 1.0));
       ap({ x: 540, s: 1.9, c: GOLD, mood: t > s5.lou ? 'shock' : 'smile', pose: t > s5.lou ? { legs: IDLE.legs, arms: [[2.3, 2.7], [-2.3, -2.7]] } : IDLE });
-      label('HOMEM RICO', 540, 880, 50, GOLD, t, s5.ric); label('"DESCANSA, COME E BEBE"', 540, 960, 40, CHALK, t, s5.des);
+      label('HOMEM RICO', 540, 820, 50, GOLD, t, s5.ric); label('"DESCANSA, COME E BEBE"', 540, 890, 40, CHALK, t, s5.des);
       moon(900, 300, 60, sm(t, s5.noi - 0.2, s5.noi + 0.6));
       bubble(480, 560, 820, 240, '"LOUCO! ESTA NOITE\nPEDIRÃO A TUA ALMA"', 50, sm(t, s5.lou - 0.2, s5.lou + 0.2, x => x), 540, 860, RED);
       label('LUCAS 12:16-20', 540, 1590, 60, GOLD, t, s5.luc);
