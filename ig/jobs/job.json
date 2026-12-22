@@ -1,13 +1,9 @@
 {
   "conta": "mindloop",
   "tipo": "video",
-  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-20-email-com-ia.mp4",
-  "caption": "Aquele e-mail difícil que você adia há dias? A IA escreve o rascunho em segundos. ✉️\n\nConta a situação em 3 partes (quem é, o que aconteceu, o que você quer), peça o tom e duas versões, e leia tudo antes de enviar: a IA pode errar nome, data e valor. Nunca cole senha, CPF ou dados de outras pessoas.\n\n💬 Comenta EMAIL e receba o prompt pronto + modelo de e-mail + checklist, de graça.\n🎨 Animação e narração feitas com IA.\n\nSegue a @mindloop_u: todo dia um jeito prático de usar IA.\n\n#ia #inteligenciaartificial #email #produtividade #trabalho #prompts #carreira #mindloop",
+  "video_url": "https://raw.githubusercontent.com/definaseufuturo-debug/videoinsta/main/videos/2026-12-22-3-erros-prompt.mp4",
+  "caption": "A IA te deu uma resposta fraca? O erro pode estar no seu pedido. 🤖\n\nSão 3 erros comuns: pedido vago, não pedir o formato e aceitar a primeira resposta. Dê contexto, diga a tarefa e o formato, e confira números, nomes e datas antes de usar.\n\n💬 Comenta ERROS e receba o modelo de prompt pronto, de graça.\n\n🎨 Animação e narração feitas com IA.\n👉 Segue a @mindloop_u: IA na prática, todo dia.\n\n#ia #inteligenciaartificial #prompt #chatgpt #claude #produtividade #iaparainiciantes #mindloop",
   "share_to_feed": true,
-  "thumb_offset": 1500,
-  "status": "postado",
-  "usuario": "mindloop_u",
-  "host": "graph.facebook.com",
-  "media_id": "18136938242303324",
-  "processado_em": "2026-12-20T22:54:50Z"
+  "thumb_offset": 1200,
+  "status": "pendente"
 }
