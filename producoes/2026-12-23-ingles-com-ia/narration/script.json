@@ -1,0 +1,19 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "IA NA PRATICA #9 (23/12/2026): aprender ingles sozinho com IA, palavra INGLES. Conteudo pratico (prompt de professora, correcao de erros, vocabulario com mini teste, simulacao de situacoes). Fato linguistico: passado irregular de go = went (I goed -> I went). Sem estatistica nem promessa de fluencia. Aviso: a IA pode errar, conferir em dicionario. Material: materiais/2026-12-23-ingles-com-ia.md",
+ "say": { "IA": "i á" },
+ "fish": { "voice": "c9d3da0bdf61417d929dc67966e4befe", "speed": 1.18, "model": "s2.1-pro-free" },
+ "clips": [
+  { "id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Quer treinar inglês sozinho, de graça, todo dia? Peça pra IA ser sua professora particular. São quatro passos. Veja." },
+  { "id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo um: conte seu nível e seu objetivo. Escreva: sou iniciante, quero me virar numa viagem. Seja minha professora e fale simples." },
+  { "id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo dois: converse em inglês e peça correção. Escreveu I goed to the market? A IA mostra o certo, I went to the market, e explica o porquê." },
+  { "id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo três: peça cinco palavras novas por dia, cada uma com uma frase de exemplo. Depois, um mini teste pra você responder." },
+  { "id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo quatro: simule uma situação real. Peça: finja ser atendente de hotel e me faça uma pergunta em inglês por vez." },
+  { "id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.3, "text": "Um aviso: a IA pode errar. Na dúvida, confira num dicionário. E fale em voz alta. Quinze minutos por dia já é um bom começo." },
+  { "id": "c7", "scene": 7, "minStart": 0, "gapAfterPrev": 0.3, "text": "Quer o prompt pronto da professora de inglês? Comenta a palavra INGLES que eu te mando de graça. E segue a @mindloop_u." }
+ ],
+ "tailAfterLastClip": 1.0,
+ "keywords": []
+}
