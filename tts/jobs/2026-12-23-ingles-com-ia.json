@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.18,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Quer treinar inglês sozinho, de graça, todo dia? Peça pra i á ser sua professora particular. São quatro passos. Veja."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: conte seu nível e seu objetivo. Escreva: sou iniciante, quero me virar numa viagem. Seja minha professora e fale simples."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: converse em inglês e peça correção. Escreveu I goed to the market? A i á mostra o certo, I went to the market, e explica o porquê."
+    },
+    {
+      "id": "c4",
+      "text": "Passo três: peça cinco palavras novas por dia, cada uma com uma frase de exemplo. Depois, um mini teste pra você responder."
+    },
+    {
+      "id": "c5",
+      "text": "Passo quatro: simule uma situação real. Peça: finja ser atendente de hotel e me faça uma pergunta em inglês por vez."
+    },
+    {
+      "id": "c6",
+      "text": "Um aviso: a i á pode errar. Na dúvida, confira num dicionário. E fale em voz alta. Quinze minutos por dia já é um bom começo."
+    },
+    {
+      "id": "c7",
+      "text": "Quer o prompt pronto da professora de inglês? Comenta a palavra INGLES que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
