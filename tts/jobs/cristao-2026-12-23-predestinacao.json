@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Deus já escolheu quem vai ser salvo? Ou todo mundo tem chance? Cristãos discordam disso há séculos, e os dois lados citam a Bíblia."
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim lembra Efésios um, quatro: Deus nos elegeu nele antes da fundação do mundo. E o verso cinco diz que ele nos predestinou para filhos de adoção. Lembra também João seis, quarenta e quatro: ninguém pode vir a Jesus se o Pai não o trouxer. Para esse lado, a salvação começa em Deus, e não em nós."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não lembra primeira Timóteo dois, quatro: Deus quer que todos os homens se salvem e venham ao conhecimento da verdade. E segunda Pedro três, nove: ele não quer que ninguém se perca, mas que todos se arrependam. Para esse lado, o convite é para todos, e cada um responde."
+    },
+    {
+      "id": "c4",
+      "text": "Os dois lados fazem uma pergunta ao outro. Quem diz sim pergunta: se a escolha fosse nossa, a salvação não virava mérito nosso? Quem diz não pergunta: se Deus escolheu só alguns, como ele pode querer todos salvos?"
+    },
+    {
+      "id": "c5",
+      "text": "E o detalhe do texto: em Efésios um, Paulo escreve para quem já crê, em tom de louvor. E a palavra-chave é nele: elegeu em Cristo. Para muitos, a eleição ali não é aviso de medo, é consolo. E os dois lados concordam numa coisa: a salvação é graça, e não mérito. Efésios dois, oito e nove."
+    },
+    {
+      "id": "c6",
+      "text": "E você: sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
