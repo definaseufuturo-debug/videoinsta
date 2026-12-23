@@ -60,7 +60,7 @@
 - [x] 20/12 19:00 ("cristao-2026-12-20-autoridade", lousa de giz, voz Fish 4, ~74 s com CTA) Crente precisa obedecer a toda autoridade? (Rm 13:1 x At 5:29)
 - [x] 21/12 19:00 ("cristao-2026-12-21-mortos-sabem", lousa de giz, voz Fish 4, ~76 s com CTA) Os mortos sabem o que acontece aqui? (Ec 9:5 x Lc 16:27-28)
 - [x] 22/12 19:00 ("cristao-2026-12-22-dinheiro-futuro", lousa de giz, voz Fish 4, ~90 s com CTA) Dá para ser cristão e guardar dinheiro pro futuro? (Pv 6:6-8 x Mt 6:19)
-- [ ] Deus já escolheu quem vai ser salvo? (Ef 1:4-5 x 1Tm 2:4)
+- [x] 23/12 19:00 ("cristao-2026-12-23-predestinacao", lousa de giz, voz Fish 4, ~84 s com CTA) Deus já escolheu quem vai ser salvo? (Ef 1:4-5 x 1Tm 2:4)
 
 ### Fila A BÍBLIA QUE NINGUÉM PREGA (07:00, pegue o próximo [ ])
 - [x] Deus mandou ursos atacarem 42 jovens por zombarem de Eliseu? (2Rs 2:23-24) — 19/11 ("cristao-2026-11-19-ursos-eliseu", 1º do modo debate, texto cinético, voz Fish 4, 67 s + CTA)

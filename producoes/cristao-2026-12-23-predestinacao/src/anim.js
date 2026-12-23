@@ -188,7 +188,7 @@
     shakes.push(s1.esc, s4.nao);
     const FX = [150, 280, 410, 540, 670, 800, 930], CHO = [1, 3, 5];
     function scene1(t) {
-      txt('DEUS JÁ ESCOLHEU', 540, 190, 108, { color: CHALK, scale: outBack(prog(t, 0.02, 0.35)), stroke: 16 });
+      txt('DEUS JÁ ESCOLHEU', 540, 190, 92, { color: CHALK, scale: outBack(prog(t, 0.02, 0.35)), stroke: 16 });
       txt('QUEM VAI SER', 540, 335, 112, { color: GOLD, scale: outBack(prog(t, 0.08, 0.42)), stroke: 16 });
       txt('SALVO?', 540, 490, 140, { color: RED, scale: outBack(prog(t, 0.16, 0.5)), rot: -0.02, stroke: 18 });
       const ck = sm(t, 0.3, 0.9); cloud(540, 760, 1.6, ck); txt('DEUS', 540, 755, 46, { color: GOLD, a: ck });
@@ -202,9 +202,9 @@
       const ck = sm(t, s2.efe - 0.3, s2.efe + 0.5); cloud(540, 440, 1.7, ck); txt('DEUS', 540, 435, 46, { color: GOLD, a: ck });
       label('EFÉSIOS 1:4', 540, 620, 62, GOLD, t, s2.efe); label('ELEGEU ANTES DO MUNDO', 540, 695, 44, CHALK, t, s2.fun);
       label('PREDESTINOU = FILHOS', 540, 755, 44, GOLD, t, s2.ado);
-      [270, 540, 810].forEach((x, i) => { const a = sm(t, s2.ele + i * 0.12, s2.ele + i * 0.12 + 0.5); figure({ x, y: GROUND, s: 1.8, c: GOLD, a: 0.35 + 0.65 * a, mood: 'smile', pose: IDLE }); arrowF(540, 520, x, 940, a, GOLD); });
+      [270, 540, 810].forEach((x, i) => { const a = sm(t, s2.ele + i * 0.12, s2.ele + i * 0.12 + 0.5); figure({ x, y: GROUND, s: 1.8, c: GOLD, a: 0.35 + 0.65 * a, mood: 'smile', pose: IDLE }); arrowF(x, 880, x, 935, a, GOLD); });
       label('JOÃO 6:44', 540, 1450, 56, GOLD, t, s2.joa); label('"O PAI TRAZ"', 540, 1520, 46, CHALK, t, s2.tro);
-      label('COMEÇA EM DEUS', 540, 840, 50, GOLD, t, s2.com);
+      label('COMEÇA EM DEUS', 540, 825, 50, GOLD, t, s2.com);
     }
     function scene3(t) {
       write('LADO "NÃO"', 540, 190, 84, sm(t, B[2] + 0.2, B[2] + 1.0, x => x), { color: RED, stroke: 10 });
@@ -230,7 +230,7 @@
       label('PARA QUEM', 250, 700, 44, CHALK, t, s5.cre - 0.3); label('JÁ CRÊ', 250, 750, 44, GOLD, t, s5.cre);
       figure({ x: 820, y: GROUND, s: 1.9, dir: -1, c: PINK, skirt: true, bun: true, mood: t > s5.con ? 'smile' : 'sad', pose: t > s5.lou ? { legs: IDLE.legs, arms: [[2.4, 2.8], [-2.4, -2.8]] } : IDLE });
       label('NÃO É AVISO DE MEDO', 800, 700, 38, RED, t, s5.med); label('É CONSOLO', 800, 760, 50, GOLD, t, s5.con);
-      heart(800, 900, 3.0, sm(t, s5.con, s5.con + 0.5, outBack));
+      heart(800, 845, 2.6, sm(t, s5.con, s5.con + 0.5, outBack));
       label('GRAÇA ≠ MÉRITO', 540, 1450, 64, GOLD, t, s5.gra); label('EFÉSIOS 2:8-9', 540, 1560, 58, GOLD, t, s5.oit);
     }
     function scene6(t) { sceneCTA(t, s6, B[5], 'SIM', 'NÃO', 'JÁ ESCOLHEU', 'TEM CHANCE', 120); }
