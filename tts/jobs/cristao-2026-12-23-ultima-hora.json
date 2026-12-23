@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Quem trabalhou o dia inteiro recebeu o mesmo que quem trabalhou uma hora só. Mateus vinte. Isso é justo?"
+    },
+    {
+      "id": "c2",
+      "text": "Jesus conta que o dono de uma vinha contratou trabalhadores de manhã cedo, por um denário, o pagamento de um dia. Depois saiu de novo, e mais uma vez, até quase o fim da tarde, na hora onze. Mateus vinte, um a seis."
+    },
+    {
+      "id": "c3",
+      "text": "Na hora de pagar, ele começou pelos últimos. Quem chegou na hora onze recebeu um denário. Os do dia inteiro viram isso e esperaram receber mais. Mas cada um recebeu também um denário. Mateus vinte, oito a dez."
+    },
+    {
+      "id": "c4",
+      "text": "E eles reclamaram: estes trabalharam uma hora só, e você os igualou a nós, que aguentamos o peso e o calor do dia. Quem lê assim diz: a reclamação é justa. Quem trabalha mais deveria receber mais. Mateus vinte, doze."
+    },
+    {
+      "id": "c5",
+      "text": "Mas o dono respondeu: amigo, eu não te faço injustiça. Não combinaste comigo um denário? Quem lê assim diz: ele pagou exatamente o que prometeu, e a bondade dele não tirou nada de ninguém. Mateus vinte, treze a quinze."
+    },
+    {
+      "id": "c6",
+      "text": "E o detalhe que quase ninguém vê: os últimos não estavam parados por preguiça. Eles disseram: ninguém nos contratou. Esperavam trabalho na praça, e um denário era o salário de um dia. Muitos entendem que Jesus fala da graça de Deus, que não se mede em horas de serviço. Mateus vinte, três a sete, e dezesseis."
+    },
+    {
+      "id": "c7",
+      "text": "E você: justo ou injusto? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
