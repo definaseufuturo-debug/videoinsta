@@ -61,7 +61,8 @@
 - [x] 21/12 19:00 ("cristao-2026-12-21-mortos-sabem", lousa de giz, voz Fish 4, ~76 s com CTA) Os mortos sabem o que acontece aqui? (Ec 9:5 x Lc 16:27-28)
 - [x] 22/12 19:00 ("cristao-2026-12-22-dinheiro-futuro", lousa de giz, voz Fish 4, ~90 s com CTA) Dá para ser cristão e guardar dinheiro pro futuro? (Pv 6:6-8 x Mt 6:19)
 - [x] 23/12 19:00 ("cristao-2026-12-23-predestinacao", lousa de giz, voz Fish 4, ~84 s com CTA) Deus já escolheu quem vai ser salvo? (Ef 1:4-5 x 1Tm 2:4)
-- [x] 24/12 19:00 ("cristao-2026-12-24-arvore-natal", lousa de giz, voz Fish 4, ~80 s com CTA, tema quente da véspera de Natal) Árvore de Natal é pecado? (Jr 10:2-5 x Rm 14:3,5-6,23, Cl 2:16)
+- [x] 24/12 19:00 ("cristao-2026-12-24-crente-natal", pedido do Jonas, lousa de giz, voz Fish 4, ~74 s com CTA) Crente pode comemorar o Natal? (Lc 2:10-11, Mt 2:11 x Gl 4:10-11, Rm 14:6)
+- [x] 25/12 07:00, remanejado ("cristao-2026-12-24-arvore-natal", lousa de giz, voz Fish 4, ~80 s com CTA, tema quente da véspera de Natal) Árvore de Natal é pecado? (Jr 10:2-5 x Rm 14:3,5-6,23, Cl 2:16)
 - [ ] (FILA ACABOU: criar novos temas)
 
 ### Fila A BÍBLIA QUE NINGUÉM PREGA (07:00, pegue o próximo [ ])

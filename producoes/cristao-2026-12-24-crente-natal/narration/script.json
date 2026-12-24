@@ -1,0 +1,51 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate 19:00 (pedido do Jonas, 24/12): Lc 2:10-11 e 2:20, Mt 2:11 (SIM) x Gl 4:10-11 (NÃO; Bíblia não dá data nem manda celebrar; 25/12 só séculos depois) + Rm 14:6. Texto de memória (ARC); conferir em biblehub.com / gotquestions.org (Christmas). Sem igreja/denominação; não fecha a questão.",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Crente pode comemorar o Natal? A Bíblia não manda celebrar o nascimento de Jesus, e também não proíbe. Então, quem tem razão?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz sim, lê Lucas dois, dez e onze: o anjo anunciou uma grande alegria para todo o povo, porque nasceu o Salvador. Os pastores voltaram glorificando a Deus, e os magos foram adorar o menino, Mateus dois, onze. Para esse lado, celebrar o nascimento de Cristo é alegria que a própria Bíblia mostra."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz não, lembra que a Bíblia nunca dá a data, nem manda celebrar o nascimento de Jesus. O dia vinte e cinco de dezembro só aparece séculos depois, e muitos citam Gálatas quatro, dez e onze: guardais dias, e meses, e tempos, e anos; temo por vós. Para esse lado, não se deve criar festa que Deus não mandou."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E o detalhe que quase ninguém lê: muitos entendem que Gálatas quatro fala de quem guardava dias como obrigação para ser aceito por Deus. Já Romanos catorze, seis, diz que quem faz caso do dia, para o Senhor o faz. Para muitos, o que importa é para quem você faz, e por quê."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: pode comemorar o Natal? Sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. Feliz Natal, e segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 3.3,
+ "keywords": []
+}
