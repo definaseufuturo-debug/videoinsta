@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate 19:00 (tema quente de 24/12): Jr 10:2-5 (caminho dos gentios; madeiro cortado do bosque, enfeitado com prata e ouro, fixado com pregos; v.5 não falam, são levados, não podem andar, não tenhais receio) x Rm 14:5-6, Rm 14:3 e 14:23, Cl 2:16. Texto de memória (ARC); conferir em biblehub.com / gotquestions.org (Jr 10 e árvore de Natal). Jeremias c. séc. VII a.C.; Natal só séc. IV. Sem nome de igreja; não fecha a questão.",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Árvore de Natal é pecado? Muitos cristãos citam Jeremias dez para dizer que sim. Outros dizem que isso não tem nada a ver. Quem tem razão?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz sim, lê Jeremias dez, dois a quatro: não aprendais o caminho dos gentios. Cortam um madeiro do bosque, enfeitam com prata e ouro, e prendem com pregos para que não se mova. Para esse lado, isso descreve a árvore de Natal."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz não, lê Romanos catorze, cinco e seis: um faz diferença entre dia e dia, outro julga todos iguais, e quem faz caso do dia, para o Senhor o faz. E Colossenses dois, dezesseis: ninguém vos julgue por causa de dias de festa. Para esse lado, enfeitar a casa é liberdade, não adoração."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E o detalhe que quase ninguém lê: Jeremias dez, versículo cinco, mostra o que é esse madeiro. É um ídolo que não fala e precisa ser carregado, porque não anda. O alvo do texto é quem o teme e o adora. E Jeremias viveu séculos antes do primeiro Natal."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E tem um aviso para os dois lados. Romanos catorze, vinte e três: o que não é de fé é pecado. Quem tem a consciência pesada não deve fazer. E Romanos catorze, três: quem não faz não julgue quem faz, e quem faz não despreze quem não faz."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: é pecado? Sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. Feliz Natal, e segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 3.3,
+ "keywords": []
+}

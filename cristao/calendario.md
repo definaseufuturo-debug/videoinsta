@@ -61,6 +61,8 @@
 - [x] 21/12 19:00 ("cristao-2026-12-21-mortos-sabem", lousa de giz, voz Fish 4, ~76 s com CTA) Os mortos sabem o que acontece aqui? (Ec 9:5 x Lc 16:27-28)
 - [x] 22/12 19:00 ("cristao-2026-12-22-dinheiro-futuro", lousa de giz, voz Fish 4, ~90 s com CTA) Dá para ser cristão e guardar dinheiro pro futuro? (Pv 6:6-8 x Mt 6:19)
 - [x] 23/12 19:00 ("cristao-2026-12-23-predestinacao", lousa de giz, voz Fish 4, ~84 s com CTA) Deus já escolheu quem vai ser salvo? (Ef 1:4-5 x 1Tm 2:4)
+- [x] 24/12 19:00 ("cristao-2026-12-24-arvore-natal", lousa de giz, voz Fish 4, ~80 s com CTA, tema quente da véspera de Natal) Árvore de Natal é pecado? (Jr 10:2-5 x Rm 14:3,5-6,23, Cl 2:16)
+- [ ] (FILA ACABOU: criar novos temas)
 
 ### Fila A BÍBLIA QUE NINGUÉM PREGA (07:00, pegue o próximo [ ])
 - [x] Deus mandou ursos atacarem 42 jovens por zombarem de Eliseu? (2Rs 2:23-24) — 19/11 ("cristao-2026-11-19-ursos-eliseu", 1º do modo debate, texto cinético, voz Fish 4, 67 s + CTA)
@@ -94,7 +96,8 @@
 - [x] 20/12 07:00 ("cristao-2026-12-20-deixa-mortos", lousa de giz, voz Fish 4, ~72 s com CTA) "Deixa os mortos enterrar os seus mortos": Jesus foi insensível? (Lc 9:59-60)
 - [x] 22/12 07:00 ("cristao-2026-12-22-oseias", lousa de giz, voz Fish 4, ~83 s com CTA) Deus mandou Oseias casar com uma prostituta (Os 1:2-3)
 - [x] 23/12 07:00 ("cristao-2026-12-23-ultima-hora", lousa de giz, voz Fish 4, ~84 s com CTA) Os trabalhadores da última hora receberam o mesmo salário: justo? (Mt 20:1-16)
-- [ ] O irmão mais velho do filho pródigo tinha razão? (Lc 15:25-32)
+- [x] 24/12 07:00 ("cristao-2026-12-24-irmao-mais-velho", lousa de giz, voz Fish 4, ~91 s com CTA) O irmão mais velho do filho pródigo tinha razão? (Lc 15:25-32)
+- [ ] (FILA ACABOU: criar novos temas)
 
 ## DIVISÃO DOS CANAIS (desde 02/11/2026, decisão do Jonas)
 | Canal | O que posta | Quando |
