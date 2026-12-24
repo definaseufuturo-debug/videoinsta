@@ -532,3 +532,4 @@
 - 2026-12-24 12:05 | cristao-2026-12-24-crente-natal | pedido do Jonas 'Crente pode comemorar o Natal?' (Lc 2:10-11, Mt 2:11 x Gl 4:10-11, Rm 14:6; lousa de giz, voz Fish 4, ~74 s com CTA) na fila para 19:00 de hoje; cristao-2026-12-24-arvore-natal remanejado para 25/12 07:00. Versículos de memória (ARC).
 - 2026-12-24 12:13 | cristao-2026-12-24-crente-natal | cristao | ok 18216742603368233 (postado antes das 19:00 a pedido do Jonas)
 - 2026-12-24 18:57 | rodada 18:52 BRT | cristao e jesusislove | nada para postar agora: cristao tem 1 pendente para 25/12 07:00 (cristao-2026-12-25-arvore-natal ou o id listado em fila.py status, não vencido); jesusislove fila vazia desde 22/12 (0 pendentes, 0 reserva; nada postado no slot das 19:00)
+- 2026-12-24 19:00 | 2026-12-24-plano-de-negocio-com-ia | agendado | ok 17922322431263392 | yt 60vnBQ9cYrY (rodada automática; job Instagram 'job' em ig/jobs/job.json, publicado via ig_post.sh)
