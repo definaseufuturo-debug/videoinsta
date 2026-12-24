@@ -9,8 +9,11 @@
 - [x] Planilha de gastos com IA sem saber Excel (palavra: PLANILHA; produzido 21/12)
 - [x] 3 erros que todo mundo comete ao pedir algo para a IA (palavra: ERROS; produzido 22/12)
 - [x] Como usar IA para aprender inglês sozinho (palavra: INGLES; produzido 23/12)
-- [ ] Como criar um plano de negócio simples com IA (palavra: PLANO)
+- [x] Como criar um plano de negócio simples com IA (palavra: PLANO; produzido 24/12)
 - [ ] IA para organizar sua semana e tirar a procrastinação (palavra: ROTINA)
+- [ ] Como pedir à IA para explicar qualquer assunto difícil como se você tivesse 10 anos (palavra: EXPLICA)
+- [ ] Como usar IA para preparar uma entrevista de emprego: simulação com feedback (palavra: ENTREVISTA)
+- [ ] Como a IA ajuda a decidir entre duas opções: tabela de prós e contras (palavra: DECIDIR)
 
 ## ⚡ MODO DEBATE (desde 18/11/2026, decisão do Jonas: "zero comentário, zero compartilhamento, tá tudo informativo")
 **Vale por cima dos pilares abaixo.** A Mindloop vira **"o assunto que divide o Brasil, explicado com dados"**: todo dia 1 tema ATUAL ou POLÊMICO, que faz a pessoa tomar partido. Mapas, gráficos e números continuam, mas agora são a munição de cada lado do debate, não uma aula.

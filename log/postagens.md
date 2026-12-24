@@ -524,3 +524,4 @@
 - 2026-12-23 07:00 | jesusislove | nada nas filas
 - 2026-12-23 11:53 | cristao e jesusislove | nada nas filas (cristao: próximo 19:00 cristao-2026-12-23-predestinacao ainda não é hora; jesusislove fila vazia)
 - 2026-12-23 19:00 | 2026-12-23-ingles-com-ia | agendado | ok 18142470133631929 | yt Yp6XnyAgW94
+- 2026-12-24 00:21 | 2026-12-24-plano-de-negocio-com-ia | IA na prática #10 (PLANO) | agendado p/ 19:00 (quinta), 56 s com CTA, Fish voz jovem; material materiais/2026-12-24-plano-de-negocio-com-ia.md; palavra PLANO em ig/palavras.json; fila IA NA PRÁTICA reabastecida (ROTINA, EXPLICA, ENTREVISTA, DECIDIR)

@@ -35,5 +35,9 @@
  "INGLES": {
   "material": "materiais/2026-12-23-ingles-com-ia.md",
   "direct": "Oi! Aqui está o prompt da professora de inglês com IA, pronto pra copiar e colar: {link}\nA IA pode errar: na dúvida, confira num dicionário. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "PLANO": {
+  "material": "materiais/2026-12-24-plano-de-negocio-com-ia.md",
+  "direct": "Oi! Aqui estão os prompts prontos + o checklist pra montar um plano de negócio simples com IA: {link}\nA IA não conhece seu mercado e os números dela são estimativas: valide com clientes reais antes de investir. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
  }
 }

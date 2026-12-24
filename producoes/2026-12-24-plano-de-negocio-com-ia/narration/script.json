@@ -1,0 +1,19 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "IA NA PRATICA #10 (24/12/2026): plano de negocio simples com IA, palavra PLANO. Conteudo pratico e metodologico (descrever a ideia, a IA pergunta, plano de 1 pagina com 6 blocos, riscos e teste barato). Sem estatistica, sem promessa de lucro; aviso de que numeros da IA sao estimativas e que e preciso validar com clientes reais. Exemplo da marmita e ilustrativo (precos do exemplo sao ficticios). Estrutura de plano simples (cliente, oferta, preco, custos, canais, primeiros passos) e padrao em guias de planejamento (ex.: Sebrae/Shopify BR). Material: materiais/2026-12-24-plano-de-negocio-com-ia.md",
+ "say": { "IA": "i á" },
+ "fish": { "voice": "b1cab1f57b8d41aeb225d7d8bafc0806", "speed": 1.18, "model": "s2.1-pro-free" },
+ "clips": [
+  { "id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Tem uma ideia de negócio, mas não sabe nem por onde começar? Em poucos minutos a IA te ajuda a montar um rascunho de plano, de uma página. São quatro passos. Veja." },
+  { "id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo um: descreva sua ideia. O que você vende, pra quem e onde. Escreva: quero vender marmitas pra quem trabalha perto de casa. E peça: me faça uma pergunta de cada vez." },
+  { "id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo dois: responda às perguntas da IA. Quem é seu cliente? Quanto vai cobrar? Quais são seus custos? Quanto mais real a resposta, melhor o plano." },
+  { "id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo três: peça o plano de uma página. Cliente, oferta, preço, custos, como vender e o que fazer na primeira semana. Tudo em tópicos curtos." },
+  { "id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo quatro: peça pra IA apontar os pontos fracos. Quais os três maiores riscos? E um teste barato pra fazer antes de gastar dinheiro." },
+  { "id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.3, "text": "Um aviso: a IA não conhece o seu mercado, e os números dela são estimativas. Converse com clientes de verdade antes de investir. Plano não é promessa de lucro." },
+  { "id": "c7", "scene": 7, "minStart": 0, "gapAfterPrev": 0.3, "text": "Quer o prompt pronto do plano de negócio? Comenta a palavra PLANO que eu te mando de graça. E segue a @mindloop_u." }
+ ],
+ "tailAfterLastClip": 1.0,
+ "keywords": []
+}
