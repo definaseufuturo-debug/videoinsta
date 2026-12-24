@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Árvore de Natal é pecado? Muitos cristãos citam Jeremias dez para dizer que sim. Outros dizem que isso não tem nada a ver. Quem tem razão?"
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim, lê Jeremias dez, dois a quatro: não aprendais o caminho dos gentios. Cortam um madeiro do bosque, enfeitam com prata e ouro, e prendem com pregos para que não se mova. Para esse lado, isso descreve a árvore de Natal."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não, lê Romanos catorze, cinco e seis: um faz diferença entre dia e dia, outro julga todos iguais, e quem faz caso do dia, para o Senhor o faz. E Colossenses dois, dezesseis: ninguém vos julgue por causa de dias de festa. Para esse lado, enfeitar a casa é liberdade, não adoração."
+    },
+    {
+      "id": "c4",
+      "text": "E o detalhe que quase ninguém lê: Jeremias dez, versículo cinco, mostra o que é esse madeiro. É um ídolo que não fala e precisa ser carregado, porque não anda. O alvo do texto é quem o teme e o adora. E Jeremias viveu séculos antes do primeiro Natal."
+    },
+    {
+      "id": "c5",
+      "text": "E tem um aviso para os dois lados. Romanos catorze, vinte e três: o que não é de fé é pecado. Quem tem a consciência pesada não deve fazer. E Romanos catorze, três: quem não faz não julgue quem faz, e quem faz não despreze quem não faz."
+    },
+    {
+      "id": "c6",
+      "text": "E você: é pecado? Sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. Feliz Natal, e segue: todo dia um debate da fé."
+    }
+  ]
+}
