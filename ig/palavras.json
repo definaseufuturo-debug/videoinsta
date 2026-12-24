@@ -1,35 +1,39 @@
 {
-  "_info": "Palavra-chave (sem acento, maiúscula ou minúscula) -> material entregue por mensagem privada a quem comentar. Uma entrada por vídeo. 'material' é o arquivo em materiais/ (link raw público). 'direct' é o texto do direct (até ~900 caracteres); {link} vira o endereço do material.",
-  "PROMPT": {
-    "material": "materiais/2026-12-15-5-prompts.md",
-    "direct": "Oi! Aqui estão os 5 prompts do vídeo, prontos pra copiar e colar: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
-  },
-  "VIDEO": {
-    "material": "materiais/2026-12-15-como-a-ia-faz-video.md",
-    "direct": "Oi! Aqui está o prompt pra pedir sua primeira animação feita com código: {link}\nConfira sempre o resultado antes de publicar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
-  },
-  "RESUMO": {
-    "material": "materiais/2026-12-17-resumir-pdf.md",
-    "direct": "Oi! Aqui estão os prompts pra resumir um PDF longo com IA, prontos pra copiar e colar: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
-  },
-  "ESTUDO": {
-    "material": "materiais/2026-12-18-estudar-com-ia.md",
-    "direct": "Oi! Aqui estão os prompts prontos + o plano de revisão pra estudar com IA: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
-  },
-  "CURRICULO": {
-    "material": "materiais/2026-12-19-curriculo-com-ia.md",
-    "direct": "Oi! Aqui estão os prompts prontos + o checklist pra melhorar seu currículo com IA: {link}\nConfira sempre o resultado antes de enviar e use só informações verdadeiras. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
-  },
-  "EMAIL": {
-    "material": "materiais/2026-12-20-email-com-ia.md",
-    "direct": "Oi! Aqui estão o prompt pronto + o modelo de e-mail + o checklist pra escrever e-mails difíceis com IA: {link}\nConfira sempre o resultado antes de enviar e nunca cole senha ou dados de outras pessoas. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
-  },
-  "PLANILHA": {
-    "material": "materiais/2026-12-21-planilha-com-ia.md",
-    "direct": "Oi! Aqui estão os prompts prontos pra montar uma planilha de gastos com IA, sem saber fórmula: {link}\nNão cole número de conta, cartão, CPF ou senha: use só data, descrição genérica e valor. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
-  },
-  "ERROS": {
-    "material": "materiais/2026-12-22-3-erros-prompt.md",
-    "direct": "Oi! Aqui está o modelo de prompt pronto + os 3 erros que deixam a resposta da IA fraca: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
-  }
+ "_info": "Palavra-chave (sem acento, maiúscula ou minúscula) -> material entregue por mensagem privada a quem comentar. Uma entrada por vídeo. 'material' é o arquivo em materiais/ (link raw público). 'direct' é o texto do direct (até ~900 caracteres); {link} vira o endereço do material.",
+ "PROMPT": {
+  "material": "materiais/2026-12-15-5-prompts.md",
+  "direct": "Oi! Aqui estão os 5 prompts do vídeo, prontos pra copiar e colar: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "VIDEO": {
+  "material": "materiais/2026-12-15-como-a-ia-faz-video.md",
+  "direct": "Oi! Aqui está o prompt pra pedir sua primeira animação feita com código: {link}\nConfira sempre o resultado antes de publicar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "RESUMO": {
+  "material": "materiais/2026-12-17-resumir-pdf.md",
+  "direct": "Oi! Aqui estão os prompts pra resumir um PDF longo com IA, prontos pra copiar e colar: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "ESTUDO": {
+  "material": "materiais/2026-12-18-estudar-com-ia.md",
+  "direct": "Oi! Aqui estão os prompts prontos + o plano de revisão pra estudar com IA: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "CURRICULO": {
+  "material": "materiais/2026-12-19-curriculo-com-ia.md",
+  "direct": "Oi! Aqui estão os prompts prontos + o checklist pra melhorar seu currículo com IA: {link}\nConfira sempre o resultado antes de enviar e use só informações verdadeiras. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "EMAIL": {
+  "material": "materiais/2026-12-20-email-com-ia.md",
+  "direct": "Oi! Aqui estão o prompt pronto + o modelo de e-mail + o checklist pra escrever e-mails difíceis com IA: {link}\nConfira sempre o resultado antes de enviar e nunca cole senha ou dados de outras pessoas. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "PLANILHA": {
+  "material": "materiais/2026-12-21-planilha-com-ia.md",
+  "direct": "Oi! Aqui estão os prompts prontos pra montar uma planilha de gastos com IA, sem saber fórmula: {link}\nNão cole número de conta, cartão, CPF ou senha: use só data, descrição genérica e valor. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "ERROS": {
+  "material": "materiais/2026-12-22-3-erros-prompt.md",
+  "direct": "Oi! Aqui está o modelo de prompt pronto + os 3 erros que deixam a resposta da IA fraca: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "INGLES": {
+  "material": "materiais/2026-12-23-ingles-com-ia.md",
+  "direct": "Oi! Aqui está o prompt da professora de inglês com IA, pronto pra copiar e colar: {link}\nA IA pode errar: na dúvida, confira num dicionário. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ }
 }
