@@ -1,0 +1,29 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Crente pode comemorar o Natal? A Bíblia não manda celebrar o nascimento de Jesus, e também não proíbe. Então, quem tem razão?"
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim, lê Lucas dois, dez e onze: o anjo anunciou uma grande alegria para todo o povo, porque nasceu o Salvador. Os pastores voltaram glorificando a Deus, e os magos foram adorar o menino, Mateus dois, onze. Para esse lado, celebrar o nascimento de Cristo é alegria que a própria Bíblia mostra."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não, lembra que a Bíblia nunca dá a data, nem manda celebrar o nascimento de Jesus. O dia vinte e cinco de dezembro só aparece séculos depois, e muitos citam Gálatas quatro, dez e onze: guardais dias, e meses, e tempos, e anos; temo por vós. Para esse lado, não se deve criar festa que Deus não mandou."
+    },
+    {
+      "id": "c4",
+      "text": "E o detalhe que quase ninguém lê: muitos entendem que Gálatas quatro fala de quem guardava dias como obrigação para ser aceito por Deus. Já Romanos catorze, seis, diz que quem faz caso do dia, para o Senhor o faz. Para muitos, o que importa é para quem você faz, e por quê."
+    },
+    {
+      "id": "c5",
+      "text": "E você: pode comemorar o Natal? Sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. Feliz Natal, e segue: todo dia um debate da fé."
+    }
+  ]
+}
