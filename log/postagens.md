@@ -530,3 +530,4 @@
 - 2026-12-24 06:58 | jesusislove | nada na fila (jesusislove)
 - 2026-12-24 11:57 | cristao-2026-12-24-irmao-mais-velho | cristao | ok 18133884100867312 (rodada 11:52, atrasado do 07:00; o 07:00 já tinha saído com predestinacao às 06:58) | jesusislove | nada na fila
 - 2026-12-24 12:05 | cristao-2026-12-24-crente-natal | pedido do Jonas 'Crente pode comemorar o Natal?' (Lc 2:10-11, Mt 2:11 x Gl 4:10-11, Rm 14:6; lousa de giz, voz Fish 4, ~74 s com CTA) na fila para 19:00 de hoje; cristao-2026-12-24-arvore-natal remanejado para 25/12 07:00. Versículos de memória (ARC).
+- 2026-12-24 12:13 | cristao-2026-12-24-crente-natal | cristao | ok 18216742603368233 (postado antes das 19:00 a pedido do Jonas)
