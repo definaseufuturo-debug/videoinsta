@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.18,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Tem uma ideia de negócio, mas não sabe nem por onde começar? Em poucos minutos a i á te ajuda a montar um rascunho de plano, de uma página. São quatro passos. Veja."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: descreva sua ideia. O que você vende, pra quem e onde. Escreva: quero vender marmitas pra quem trabalha perto de casa. E peça: me faça uma pergunta de cada vez."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: responda às perguntas da i á. Quem é seu cliente? Quanto vai cobrar? Quais são seus custos? Quanto mais real a resposta, melhor o plano."
+    },
+    {
+      "id": "c4",
+      "text": "Passo três: peça o plano de uma página. Cliente, oferta, preço, custos, como vender e o que fazer na primeira semana. Tudo em tópicos curtos."
+    },
+    {
+      "id": "c5",
+      "text": "Passo quatro: peça pra i á apontar os pontos fracos. Quais os três maiores riscos? E um teste barato pra fazer antes de gastar dinheiro."
+    },
+    {
+      "id": "c6",
+      "text": "Um aviso: a i á não conhece o seu mercado, e os números dela são estimativas. Converse com clientes de verdade antes de investir. Plano não é promessa de lucro."
+    },
+    {
+      "id": "c7",
+      "text": "Quer o prompt pronto do plano de negócio? Comenta a palavra PLANO que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
