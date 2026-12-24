@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "O filho pródigo voltou, e o pai fez uma festa. Mas o irmão mais velho ficou do lado de fora, com raiva. Será que ele tinha razão? Lucas quinze."
+    },
+    {
+      "id": "c2",
+      "text": "Esse irmão estava no campo, trabalhando, quando ouviu música e dança na casa. Perguntou a um servo o que era, e ouviu: seu irmão voltou, e seu pai mandou matar o bezerro cevado. Lucas quinze, vinte e cinco a vinte e sete."
+    },
+    {
+      "id": "c3",
+      "text": "Ele se irou e não quis entrar. O pai saiu e foi pedir que entrasse. E ele respondeu: há tantos anos eu te sirvo, e nunca me deste nem um cabrito para festejar com os meus amigos. Lucas quinze, vinte e oito a trinta."
+    },
+    {
+      "id": "c4",
+      "text": "Quem lê assim diz: a mágoa dele faz sentido. Foram anos de fidelidade, sem festa nenhuma, e o irmão que gastou os bens do pai ganhou um banquete. Lucas quinze, vinte e nove e trinta."
+    },
+    {
+      "id": "c5",
+      "text": "Mas o pai respondeu: filho, tu estás sempre comigo, e tudo o que é meu é teu. Era justo festejar, porque este teu irmão estava morto e reviveu, estava perdido e foi achado. Muitos leem assim: o problema dele não era a festa, era o coração. Lucas quinze, trinta e um e trinta e dois."
+    },
+    {
+      "id": "c6",
+      "text": "E o detalhe que quase ninguém vê: o irmão diz este teu filho, como se não fosse da família. O pai responde este teu irmão. Jesus contou isso para os fariseus, que reclamavam de ele receber pecadores. E a história termina sem dizer se o irmão entrou na festa. Lucas quinze, um e dois."
+    },
+    {
+      "id": "c7",
+      "text": "E você: ele tinha razão? Sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
