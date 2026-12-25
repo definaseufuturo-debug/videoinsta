@@ -6,5 +6,9 @@
   "caption": "O que acontece no seu cérebro quando você aprende algo? 🧠✨\n\nNeurônios trocam sinais e, com a prática, as conexões ficam mais fortes. É por isso que treinar funciona.\n\n🎨 Animação e narração feitas com IA.\n\nSegue a @mindloop_u pra entender como as coisas funcionam por dentro 👇\n\n#cerebro #neurociencia #aprendizado #comofunciona #curiosidades #ciencia #estudos",
   "share_to_feed": true,
   "thumb_offset": 3000,
-  "status": "pendente"
+  "status": "erro",
+  "usuario": "mindloop_u",
+  "host": "graph.facebook.com",
+  "erro": "HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"A conta do Instagram não atende ao requisito de seguidores para reels de teste para criar reels de teste.\",\"error_user_title\":\"Número insuficiente de seguidores para reels de teste\",\"fbtrace_id\":\"ALcUI6FxdEnVc_92tuYGlyc\"}}",
+  "processado_em": "2026-12-25T00:53:17Z"
 }
