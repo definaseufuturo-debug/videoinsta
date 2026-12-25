@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Instrui o menino no caminho em que deve andar. Isso é uma promessa de que o filho nunca vai se desviar? Sim ou não?"
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim, lê Provérbios vinte e dois, seis: ainda quando for velho, não se desviará dele. Para esse lado, quem planta a Palavra cedo colhe filhos fiéis."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não, lembra que Provérbios é sabedoria, regra geral, não garantia. E que cada filho tem a sua própria escolha, como o filho pródigo em Lucas quinze. Bons pais também tiveram filhos que se afastaram."
+    },
+    {
+      "id": "c4",
+      "text": "O detalhe: o pai da parábola não desistiu. Lucas quinze, vinte: quando o filho ainda estava longe, o pai o viu e correu ao seu encontro. Quem ora e espera não perde a esperança."
+    },
+    {
+      "id": "c5",
+      "text": "Os dois lados concordam: o seu papel é plantar e orar. A decisão final é de Deus e do seu filho. Plante sem desistir."
+    },
+    {
+      "id": "c6",
+      "text": "E você: é promessa? Sim ou não? Marca aquele irmão que vai discordar. Comenta com o versículo. E segue o perfil para mais."
+    }
+  ]
+}

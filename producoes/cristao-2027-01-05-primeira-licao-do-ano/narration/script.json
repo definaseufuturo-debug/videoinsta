@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.0,
+ "lang": "pt-br",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free"
+ },
+ "tailAfterLastClip": 3.3,
+ "keywords": [],
+ "_comment": "Série FILHOS + livro de colorir (25/12/2026). Versículos de memória (ARC), conferir em biblehub.com. Sem promessa de resultado. Ponte do livro entra após o clip 3 (pipeline/ponte_livro.py).",
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "A mochila está pronta, o caderno também. Mas o seu filho já levou a primeira lição do ano? A que vale mais que qualquer nota."
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Provérbios um, sete: o temor do Senhor é o princípio do conhecimento. Antes da matemática e do português, a Bíblia coloca a primeira lição: respeitar a Deus."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E Lucas dois, cinquenta e dois diz que Jesus crescia em sabedoria, em estatura e em graça. Mente, corpo e coração. Uma boa escola cuida da mente, e a fé se aprende em casa."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Três passos para a volta às aulas. Um: ore com ele antes de sair de casa. Dois: escreva um versículo no bilhete da lancheira. Três: pergunte à noite: onde você viu Deus hoje?"
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Ele vai esquecer muita coisa da escola. Mas não vai esquecer o bilhete na lancheira e a sua oração na porta."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Marca agora aquele pai ou aquela mãe que precisa ver isso. E comenta: eu vou. Começa hoje. E segue o perfil para mais."
+  }
+ ]
+}

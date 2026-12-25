@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.0,
+ "lang": "pt-br",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free"
+ },
+ "tailAfterLastClip": 3.3,
+ "keywords": [],
+ "_comment": "Série FILHOS + livro de colorir (25/12/2026). Versículos de memória (ARC), conferir em biblehub.com. Sem promessa de resultado. Ponte do livro entra após o clip 3 (pipeline/ponte_livro.py).",
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Seu filho já pediu a história de Noé? Você sabe contar sem assustar, do jeito que ele entende? São só três passos."
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Passo um: comece pelo cuidado de Deus. Noé obedeceu e construiu a arca, e Deus fechou a porta, Gênesis sete, dezesseis. Conte que Deus protegeu Noé, a família e os animais."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Passo dois: deixe ele participar. Pergunte: que animais você levaria? Como será que era lá dentro? Gênesis oito, onze: a pomba voltou com um ramo de oliveira. Peça para ele imitar a pomba."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Passo três: termine com a promessa. Gênesis nove, treze: Deus colocou o arco-íris como sinal. Toda vez que ele vir um arco-íris, vai lembrar: Deus cumpre o que promete."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Histórias da Bíblia viram memória quando são contadas com carinho, com voz, com gesto e com a criança no colo."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Marca agora aquele pai ou aquela mãe que precisa ver isso. E comenta: eu quero. Começa hoje. E segue o perfil para mais."
+  }
+ ]
+}

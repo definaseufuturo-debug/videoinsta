@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Vó, vô: seu neto ainda vai lembrar da sua voz contando uma história. E tem uma história que só você pode contar."
+    },
+    {
+      "id": "c2",
+      "text": "Segunda Timóteo um, cinco: a fé de Timóteo habitou primeiro na avó Lóide. Uma avó que viveu a fé de verdade, e a fé passou de geração em geração."
+    },
+    {
+      "id": "c3",
+      "text": "Deuteronômio quatro, nove: faze-as saber a teus filhos e aos filhos de teus filhos. A Bíblia manda os avós participarem. Os netos precisam das suas histórias."
+    },
+    {
+      "id": "c4",
+      "text": "O que fazer? Três passos. Um: conte como Deus agiu na sua vida. Dois: ore com seus netos, mesmo por telefone. Três: dê de presente uma Bíblia ou um livro para colorir e sente com ele."
+    },
+    {
+      "id": "c5",
+      "text": "O que você viveu com Deus é uma herança que nenhum dinheiro paga. Conta. Eles vão guardar."
+    },
+    {
+      "id": "c6",
+      "text": "Marca agora aquele avô ou aquela avó que precisa ver isso. E comenta: amém. Manda hoje. E segue o perfil para mais."
+    }
+  ]
+}

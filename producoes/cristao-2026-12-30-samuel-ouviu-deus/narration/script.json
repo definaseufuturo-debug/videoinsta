@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.0,
+ "lang": "pt-br",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free"
+ },
+ "tailAfterLastClip": 3.3,
+ "keywords": [],
+ "_comment": "Série FILHOS + livro de colorir (25/12/2026). Versículos de memória (ARC), conferir em biblehub.com. Sem promessa de resultado. Ponte do livro entra após o clip 3 (pipeline/ponte_livro.py).",
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Samuel era só um menino quando ouviu a voz de Deus. Será que o seu filho conseguiria ouvir, no meio de tanto barulho?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Primeiro Samuel três: de noite, Samuel ouviu alguém chamar. Correu até o sacerdote Eli. Eli disse: não chamei, volta a dormir. Aconteceu três vezes."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Na terceira vez, Eli entendeu e ensinou o menino a responder: Fala, Senhor, que o teu servo ouve. Alguém mais velho ensinou a criança a ouvir Deus. Esse alguém pode ser você."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Três passos. Um: ensine seu filho que Deus fala, principalmente na Bíblia. Dois: reserve um momento de silêncio, sem tela, para ele ouvir. Três: ensine a oração do Samuel: fala, Senhor, que eu ouço."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "O barulho do mundo é grande. Mas uma criança que aprendeu a ouvir a Deus em casa carrega essa voz para onde for."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Marca agora aquele pai ou aquela mãe que precisa ver isso. E comenta: eu vou. Começa hoje. E segue o perfil para mais."
+  }
+ ]
+}

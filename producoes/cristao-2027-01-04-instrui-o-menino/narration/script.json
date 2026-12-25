@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.0,
+ "lang": "pt-br",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free"
+ },
+ "tailAfterLastClip": 3.3,
+ "keywords": [],
+ "_comment": "Série FILHOS + livro de colorir (25/12/2026). Versículos de memória (ARC), conferir em biblehub.com. Sem promessa de resultado. Ponte do livro entra após o clip 3 (pipeline/ponte_livro.py).",
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Instrui o menino no caminho em que deve andar. Isso é uma promessa de que o filho nunca vai se desviar? Sim ou não?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz sim, lê Provérbios vinte e dois, seis: ainda quando for velho, não se desviará dele. Para esse lado, quem planta a Palavra cedo colhe filhos fiéis."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz não, lembra que Provérbios é sabedoria, regra geral, não garantia. E que cada filho tem a sua própria escolha, como o filho pródigo em Lucas quinze. Bons pais também tiveram filhos que se afastaram."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "O detalhe: o pai da parábola não desistiu. Lucas quinze, vinte: quando o filho ainda estava longe, o pai o viu e correu ao seu encontro. Quem ora e espera não perde a esperança."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Os dois lados concordam: o seu papel é plantar e orar. A decisão final é de Deus e do seu filho. Plante sem desistir."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: é promessa? Sim ou não? Marca aquele irmão que vai discordar. Comenta com o versículo. E segue o perfil para mais."
+  }
+ ]
+}

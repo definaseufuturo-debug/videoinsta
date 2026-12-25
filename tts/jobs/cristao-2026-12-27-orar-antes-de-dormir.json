@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Como o seu filho dorme todas as noites? Com o celular na mão, ou com uma oração no coração?"
+    },
+    {
+      "id": "c2",
+      "text": "Deuteronômio seis, sete, diz: ensina teus filhos ao deitar e ao levantar. A hora de dormir é um dos momentos em que a criança mais se abre. Silêncio, luz baixa, e você por perto."
+    },
+    {
+      "id": "c3",
+      "text": "O Salmo quatro, oito diz: em paz me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança. Ensine seu filho a dormir assim: confiando, e não com medo da escuridão."
+    },
+    {
+      "id": "c4",
+      "text": "Como fazer? Três passos. Um: desligue as telas dez minutos antes de dormir. Dois: agradeça com ele por uma coisa do dia. Três: termine com uma oração curta, de mãos dadas."
+    },
+    {
+      "id": "c5",
+      "text": "Daqui a alguns anos ele não vai lembrar do que você comprou. Vai lembrar da sua voz orando no escuro, e vai levar isso para a vida toda."
+    },
+    {
+      "id": "c6",
+      "text": "Marca agora aquele pai ou aquela mãe que precisa ver isso. E comenta: amém. Começa hoje. E segue o perfil para mais."
+    }
+  ]
+}

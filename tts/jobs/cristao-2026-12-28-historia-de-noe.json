@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Seu filho já pediu a história de Noé? Você sabe contar sem assustar, do jeito que ele entende? São só três passos."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: comece pelo cuidado de Deus. Noé obedeceu e construiu a arca, e Deus fechou a porta, Gênesis sete, dezesseis. Conte que Deus protegeu Noé, a família e os animais."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: deixe ele participar. Pergunte: que animais você levaria? Como será que era lá dentro? Gênesis oito, onze: a pomba voltou com um ramo de oliveira. Peça para ele imitar a pomba."
+    },
+    {
+      "id": "c4",
+      "text": "Passo três: termine com a promessa. Gênesis nove, treze: Deus colocou o arco-íris como sinal. Toda vez que ele vir um arco-íris, vai lembrar: Deus cumpre o que promete."
+    },
+    {
+      "id": "c5",
+      "text": "Histórias da Bíblia viram memória quando são contadas com carinho, com voz, com gesto e com a criança no colo."
+    },
+    {
+      "id": "c6",
+      "text": "Marca agora aquele pai ou aquela mãe que precisa ver isso. E comenta: eu quero. Começa hoje. E segue o perfil para mais."
+    }
+  ]
+}

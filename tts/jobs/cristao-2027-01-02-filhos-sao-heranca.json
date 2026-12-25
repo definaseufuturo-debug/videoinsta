@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Seu filho não é um peso. A Bíblia diz que ele é uma herança do Senhor. Será que você tem tratado ele assim?"
+    },
+    {
+      "id": "c2",
+      "text": "Salmo cento e vinte e sete, três: herança do Senhor são os filhos, e o fruto do ventre o seu galardão. Galardão quer dizer recompensa. Deus chama o seu filho de presente."
+    },
+    {
+      "id": "c3",
+      "text": "E o versículo quatro diz: como flechas na mão do valente, assim são os filhos. Flecha não se joga ao acaso: alguém a segura, a molda e a aponta para um alvo."
+    },
+    {
+      "id": "c4",
+      "text": "Como apontar essa flecha? Três passos. Um: mostre a ele quem Deus é pela sua vida. Dois: ensine uma verdade da Bíblia por semana. Três: ore pelo futuro dele, para onde ele vai."
+    },
+    {
+      "id": "c5",
+      "text": "No fim, a flecha sai da sua mão. O que você puser nela hoje é o que ela leva para longe."
+    },
+    {
+      "id": "c6",
+      "text": "Marca agora aquele pai ou aquela mãe que precisa ver isso. E comenta: amém. Começa hoje. E segue o perfil para mais."
+    }
+  ]
+}

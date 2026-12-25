@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Antes de ensinar o filho a orar, uma mãe orou por ele durante anos. Você já orou pelo seu filho, falando o nome dele?"
+    },
+    {
+      "id": "c2",
+      "text": "Primeiro Samuel um: Ana chorava diante do Senhor, pedindo um filho. Fez uma promessa e orou tanto que o sacerdote achou que ela estava embriagada."
+    },
+    {
+      "id": "c3",
+      "text": "Deus ouviu. E quando o menino nasceu, Ana disse: por este menino orava eu. Primeiro Samuel um, vinte e sete. Ela nunca esqueceu quem pediu esse filho."
+    },
+    {
+      "id": "c4",
+      "text": "Como orar pelo seu filho? Um: ore o nome dele em voz alta. Dois: ore pelo caráter dele, não só pelas notas. Três: ore enquanto ele dorme, com a mão perto dele."
+    },
+    {
+      "id": "c5",
+      "text": "Em todo começo de ano, uma oração de pai ou de mãe é o melhor presente. Ele pode nem entender hoje. Mas um dia vai saber que foi orado."
+    },
+    {
+      "id": "c6",
+      "text": "Marca agora aquela mãe ou aquele pai que precisa ver isso. E comenta: amém. Começa hoje. E segue o perfil para mais."
+    }
+  ]
+}

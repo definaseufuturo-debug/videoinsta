@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.0,
+ "lang": "pt-br",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free"
+ },
+ "tailAfterLastClip": 3.3,
+ "keywords": [],
+ "_comment": "Série FILHOS + livro de colorir (25/12/2026). Versículos de memória (ARC), conferir em biblehub.com. Sem promessa de resultado. Ponte do livro entra após o clip 3 (pipeline/ponte_livro.py).",
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Seu filho não é um peso. A Bíblia diz que ele é uma herança do Senhor. Será que você tem tratado ele assim?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Salmo cento e vinte e sete, três: herança do Senhor são os filhos, e o fruto do ventre o seu galardão. Galardão quer dizer recompensa. Deus chama o seu filho de presente."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E o versículo quatro diz: como flechas na mão do valente, assim são os filhos. Flecha não se joga ao acaso: alguém a segura, a molda e a aponta para um alvo."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Como apontar essa flecha? Três passos. Um: mostre a ele quem Deus é pela sua vida. Dois: ensine uma verdade da Bíblia por semana. Três: ore pelo futuro dele, para onde ele vai."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "No fim, a flecha sai da sua mão. O que você puser nela hoje é o que ela leva para longe."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Marca agora aquele pai ou aquela mãe que precisa ver isso. E comenta: amém. Começa hoje. E segue o perfil para mais."
+  }
+ ]
+}
