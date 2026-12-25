@@ -539,3 +539,4 @@
 - 2026-12-25 06:52 | cristao-2026-12-24-arvore-natal | cristao | ok 18084767282394101 (Instagram @e_cosdafe, agendado 07:00; Tarefa F)
 - 2026-12-25 06:52 | jesusislove | nada na fila (Tarefa G, sem Short para o horário das 12:00)
 - 2026-12-25 09:50 | cristao-2026-12-25-tres-reis | EXPERIMENTO a pedido do Jonas: cartão do livro de colorir movido do fim para o MEIO (aos 35 s, depois do LADO SIM x NÃO), com ponte falada Fish voz 4 e volta "Agora, voltando ao debate"; vídeo final ~88 s; script pipeline/ponte_livro.py. Medir comentários/retenção deste post contra os anteriores.
+- 2026-12-25 11:53 | - | cristao+jesusislove | nada nas filas
