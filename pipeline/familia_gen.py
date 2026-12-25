@@ -17,7 +17,7 @@ def sc(head=None, els=None, lines=None, cta=None, dim=None, hc=None, hs=None):
     if hc: d['hc'] = hc
     if hs: d['hs'] = hs
     return d
-def cta(l1, l2, word, anchor, ws=90): return dict(l1=l1, l2=l2, word=word, anchor=anchor, ws=ws)
+def cta(l1, l2, word, anchor, ws=90, s2=None): return dict(l1=l1, l2=l2, word=word, anchor=anchor, ws=ws, **({'s2': s2} if s2 else {}))
 def tail(quem, word, extra="Começa hoje."): return f"Marca agora {quem} que precisa ver isso. E comenta: {word}. {extra} E segue o perfil para mais."
 
 V = []
@@ -46,7 +46,7 @@ add('cristao-2026-12-27-orar-antes-de-dormir', '2026-12-27', [
  "Como fazer? Três passos. Um: desligue as telas dez minutos antes de dormir. Dois: agradeça com ele por uma coisa do dia. Três: termine com uma oração curta, de mãos dadas.",
  "Daqui a alguns anos ele não vai lembrar do que você comprou. Vai lembrar da sua voz orando no escuro, e vai levar isso para a vida toda.",
  tail("aquele pai ou aquela mãe", "amém")], [
- sc(lines=[("COMO SEU FILHO", 190, 84, 'CHALK'), ("DORME À NOITE?", 300, 96, 'GOLD')], els=[P('bed', 540, 1300, 'dorme'), P('moon', 840, 560, 'noites'), P('phone', 220, 1000, 'celular', 0.9), P('heart', 820, 960, 'coracao', 0.9), L("CELULAR?", 240, 1180, 'celular', 44, 'BLUE'), L("OU ORAÇÃO?", 800, 1180, 'oracao', 44)]),
+ sc(lines=[("COMO SEU FILHO", 190, 84, 'CHALK'), ("DORME À NOITE?", 300, 96, 'GOLD')], els=[P('bed', 540, 1300, 'dorme'), P('moon', 840, 560, 'noites'), P('phone', 220, 1000, 'celular', 0.9), P('heart', 830, 800, 'coracao', 0.9), L("CELULAR?", 220, 1230, 'celular', 44, 'BLUE'), L("OU ORAÇÃO?", 830, 1000, 'oracao', 44)]),
  sc(head="DEUTERONÔMIO 6:7", els=[P('moon', 200, 480, 'deitar'), P('sun', 880, 480, 'levantar'), L("AO DEITAR", 200, 590, 'deitar', 38, 'BLUE'), L("AO LEVANTAR", 880, 590, 'levantar', 38), F('mom', 300, 'hold', 'silencio'), F('kid', 600, at='silencio', s=1.3), P('candle', 840, 1340, 'luz', 1.2)]),
  sc(head="SALMO 4:8", els=[P('bed', 540, 1300, 'paz'), P('star', 300, 520, 'paz'), P('star', 780, 480, 'seguranca', 0.7), P('heart', 540, 720, 'seguranca'), L("EM PAZ ME DEITAREI", 540, 1450, 'paz', 52), L("SEM MEDO DA ESCURIDÃO", 540, 1530, 'escuridao', 46, 'BLUE')]),
  sc(head="3 PASSOS ANTES DE DORMIR", hs=56, els=[P('phone', 200, 880, 'desligue', 0.9), P('cross', 200, 880, 'telas', 0.9), F('dad', 440, at='agradeca', p2='kneel', p2at='oracao'), F('kid', 780, at='agradeca', s=1.3, p2='kneel', p2at='oracao'), P('heart', 600, 760, 'agradeca'), L("1  SEM TELAS", 540, 1450, 'telas', 48), L("2  AGRADECER", 540, 1520, 'agradeca', 48, 'CHALK'), L("3  ORAÇÃO CURTA", 540, 1590, 'oracao', 48)]),
@@ -92,7 +92,7 @@ add('cristao-2026-12-30-samuel-ouviu-deus', '2026-12-30', [
  "O barulho do mundo é grande. Mas uma criança que aprendeu a ouvir a Deus em casa carrega essa voz para onde for.",
  tail("aquele pai ou aquela mãe", "eu vou")], [
  sc(lines=[("SAMUEL OUVIU DEUS", 190, 84, 'CHALK'), ("AINDA MENINO", 300, 96, 'GOLD')], els=[F('sam', 540, at='menino', s=1.6), P('moon', 820, 540, 'voz'), P('phone', 200, 960, 'barulho', 0.9), L("TANTO BARULHO", 540, 1450, 'barulho', 58, 'RED')]),
- sc(head="1 SAMUEL 3", els=[P('bed', 230, 1300, 'noite'), P('moon', 200, 520, 'noite'), F('sam', 420, 'walk', 'correu', s=1.5), F('elder', 800, 'point', 'sacerdote', dir=-1), BB('"NÃO CHAMEI, VOLTA A DORMIR"', 640, 640, 800, 920, 'chamei', 860, 150, 40), L("3 VEZES", 540, 1450, 'vezes', 70)]),
+ sc(head="1 SAMUEL 3", els=[P('bed', 230, 1300, 'noite'), P('moon', 200, 520, 'noite'), F('sam', 420, 'walk', 'correu', s=1.5), F('elder', 800, 'point', 'sacerdote', dir=-1), BB('"NÃO CHAMEI, VOLTA A DORMIR"', 590, 640, 800, 920, 'chamei', 760, 150, 38), L("3 VEZES", 540, 1450, 'vezes', 70)]),
  sc(head="1 SAMUEL 3:9", els=[F('elder', 800, 'point', 'eli', dir=-1), F('sam', 330, at='terceira', s=1.5), BB('"FALA, SENHOR, QUE O TEU SERVO OUVE"', 540, 560, 360, 930, 'fala', 900, 170, 38), P('heart', 560, 780, 'voce', 0.9), L("VOCÊ PODE SER ESSE ALGUÉM", 540, 1450, 'voce', 50)]),
  sc(head="3 PASSOS PARA OUVIR", els=[P('book', 260, 760, 'biblia', 0.9), P('phone', 800, 880, 'tela', 0.8), P('cross', 800, 880, 'tela', 0.8), F('dad', 400, 'hold', 'silencio'), F('kid', 660, at='silencio', s=1.3), L("1  DEUS FALA NA BÍBLIA", 540, 1450, 'biblia', 44), L("2  SILÊNCIO, SEM TELA", 540, 1520, 'silencio', 44, 'CHALK'), L("3  \"FALA, SENHOR, QUE EU OUÇO\"", 540, 1590, 'samuel', 40)]),
  sc(head="A VOZ QUE ELE CARREGA", els=[P('cloud', 220, 520, 'barulho', 0.9), P('cloud', 860, 560, 'barulho', 0.9), F('kid', 540, 'idle', 'crianca', s=1.5, exit='onde'), P('heart', 540, 700, 'voz'), L("ELE CARREGA ESSA VOZ", 540, 1450, 'voz', 52)]),
@@ -171,7 +171,7 @@ add('cristao-2027-01-04-instrui-o-menino', '2027-01-04', [
  sc(head="LADO NÃO: SABEDORIA, NÃO GARANTIA", hs=44, hc='RED', els=[F('dad', 250, 'idle', 'bons', mood='sad'), F('kid', 800, 'walk', 'prodigo', s=1.3, exit='prodigo'), P('cross', 540, 700, 'garantia', 1.0), L("CADA FILHO ESCOLHE", 540, 1450, 'escolha', 54, 'RED'), L("LUCAS 15", 540, 1530, 'prodigo', 50, 'CHALK')]),
  sc(head="O DETALHE: LUCAS 15:20", hs=56, els=[F('kid', 900, 'walk', 'longe', s=1.3, dir=-1), F('dad', 300, 'up', 'correu'), P('heart', 300, 700, 'correu', 1.0), L("ELE CORREU AO ENCONTRO", 540, 1450, 'correu', 52), L("QUEM ORA E ESPERA", 540, 1530, 'esperanca', 46, 'CHALK')]),
  sc(head="OS DOIS LADOS CONCORDAM", hs=52, els=[P('tree', 280, 1340, 'plantar', 1.0), F('dad', 650, 'kneel', 'orar'), P('heart', 650, 800, 'decisao', 1.0), L("PLANTE SEM DESISTIR", 540, 1450, 'desistir', 58)]),
- sc(cta=cta("SIM OU NÃO?", "MARCA QUEM DISCORDA", "SIM OU NÃO", 'versiculo', 80))])
+ sc(cta=cta("SIM OU NÃO?", "MARCA QUEM DISCORDA", "SIM OU NÃO", 'versiculo', 80, 62))])
 
 # 11 Volta às aulas (05/01)
 add('cristao-2027-01-05-primeira-licao-do-ano', '2027-01-05', [
