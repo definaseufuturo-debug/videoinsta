@@ -198,7 +198,7 @@
     const dad = (o) => figure(Object.assign({ c: BLUE, y: GROUND, s: 2.2 }, o));
     const mom = (o) => figure(Object.assign({ c: PINK, skirt: true, bun: true, y: GROUND, s: 2.2 }, o));
     function scene1(t) {
-      txt('SEU FILHO VAI APRENDER', 540, 170, 80, { color: CHALK, scale: outBack(prog(t, 0.02, 0.35)), stroke: 14 });
+      txt('SEU FILHO VAI APRENDER', 540, 170, 66, { color: CHALK, scale: outBack(prog(t, 0.02, 0.35)), stroke: 14 });
       txt('SOBRE DEUS', 540, 275, 112, { color: GOLD, scale: outBack(prog(t, 0.1, 0.45)), stroke: 16 });
       txt('COM QUEM?', 540, 440, 130, { color: RED, scale: outBack(prog(t, s1.quem - 0.1, s1.quem + 0.35)), rot: -0.02, stroke: 18 });
       kid({ x: 540, s: 1.5, mood: t > s1.quem ? 'sad' : 'smile', pose: t < s1.tela ? IDLE : { legs: IDLE.legs, arms: [[0.9, 1.3], [-0.9, -1.3]] } });
@@ -210,16 +210,16 @@
       const wk = walkP(t, 5); const walking = t > s2.cam - 0.2 && t < s2.dei - 0.3;
       const px = walking ? lerp(250, 640, prog(t, s2.cam, s2.dei - 0.4)) : (t > s2.dei - 0.3 ? 820 : 250);
       dad({ x: px, s: 2.0, pose: walking ? wk : IDLE, mood: 'smile' }); kid({ x: px + 150, s: 1.3, pose: walking ? walkP(t + 1, 5) : IDLE, mood: 'smile' });
-      house(110, 760, sm(t, s2.ass - 0.3, s2.ass + 0.6, x => x)); label('EM CASA', 215, 830, 42, CHALK, t, s2.ass);
-      label('ANDANDO', 540, 640, 42, CHALK, t, s2.cam); sun(880, 560, 50, sm(t, s2.lev - 0.2, s2.lev + 0.5), GOLD); label('AO LEVANTAR', 880, 700, 38, GOLD, t, s2.lev); moon(190, 560, 56, sm(t, s2.dei - 0.2, s2.dei + 0.5)); label('AO DEITAR', 190, 680, 38, BLUE, t, s2.dei);
+      house(485, 600, sm(t, s2.ass - 0.3, s2.ass + 0.6, x => x)); label('EM CASA', 540, 665, 40, CHALK, t, s2.ass);
+      label('ANDANDO', 540, 930, 44, CHALK, t, s2.cam); sun(860, 480, 50, sm(t, s2.lev - 0.2, s2.lev + 0.5), GOLD); label('AO LEVANTAR', 860, 640, 38, GOLD, t, s2.lev); moon(200, 500, 56, sm(t, s2.dei - 0.2, s2.dei + 0.5)); label('AO DEITAR', 200, 600, 38, BLUE, t, s2.dei);
       label('NÃO É SÓ NO DOMINGO', 540, 1450, 54, GOLD, t, s2.dom); label('CAFÉ, CARRO, HORA DE DORMIR', 540, 1530, 44, CHALK, t, s2.caf);
     }
     function scene3(t) {
       write('2 TIMÓTEO 1:5', 540, 190, 66, sm(t, B[2] + 0.2, B[2] + 1.0, x => x), { color: GOLD, stroke: 10 });
       figure({ x: 200, y: GROUND, s: 2.0, c: PINK, skirt: true, bun: true, mood: 'smile', pose: IDLE }); figure({ x: 540, y: GROUND, s: 2.0, c: BLUE, skirt: true, bun: true, mood: 'smile', pose: IDLE, a: sm(t, s3.mae - 0.2, s3.mae + 0.3) }); kid({ x: 880, s: 1.5, mood: 'smile', pose: t > s3.cri ? { legs: IDLE.legs, arms: [[0.9, 1.5], [0.7, 1.4]] } : IDLE });
-      book(880, 1000, 0.8, sm(t, s3.tim, s3.tim + 0.4), GOLD, true);
-      label('LÓIDE', 200, 1000, 44, PINK, t, s3.avo); label('EUNICE', 540, 1000, 44, BLUE, t, s3.mae); label('TIMÓTEO', 880, 1120, 44, GREEN, t, s3.tim);
-      heart(370, 640, 1.8, sm(t, s3.avo, s3.avo + 0.5, outBack)); heart(710, 640, 1.8, sm(t, s3.mae + 0.2, s3.mae + 0.7, outBack));
+      book(880, 900, 0.8, sm(t, s3.tim, s3.tim + 0.4), GOLD, true);
+      label('LÓIDE', 200, 790, 46, PINK, t, s3.avo); label('EUNICE', 540, 790, 46, BLUE, t, s3.mae); label('TIMÓTEO', 880, 790, 46, GREEN, t, s3.tim);
+      heart(370, 560, 1.8, sm(t, s3.avo, s3.avo + 0.5, outBack)); heart(710, 560, 1.8, sm(t, s3.mae + 0.2, s3.mae + 0.7, outBack));
       label('NÃO FOI PASTOR FAMOSO', 540, 1450, 52, RED, t, s3.pas); label('FOI GENTE DE CASA', 540, 1530, 56, GOLD, t, s3.gen);
     }
     function scene4(t) {
