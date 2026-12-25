@@ -544,3 +544,5 @@
 - 2026-12-25 13:40 | cristao-2026-12-26-ensinar-filhos | cristao | ok 18149416843611555 (postado na hora a pedido do Jonas, antes do slot de 26/12 07:00)
 - 2026-12-25 14:00 | série FILHOS + livro de colorir | produzidos e na fila 11 vídeos do Instagram @e_cosdafe, 1 por dia às 07:00 de 26/12 a 05/01 (mãe de Moisés, orar antes de dormir, história de Noé, deixai vir os pequeninos, Samuel, Ana, menino dos pães, filhos são herança, avós, debate Pv 22:6, volta às aulas). Todos com a ponte do livro de colorir aos ~22-26 s (pipeline/ponte_livro.py, PONTE_TEMPO=1.0, "assunto") e sem cartão do livro no fim. Gerados por pipeline/familia_gen.py + familia_engine.js. Voz Fish 4 (speed 1.0), lousa de giz, ~64-70 s. Versículos de memória (ARC), sem 2ª fonte. Natal omitido (já passou).
 - 2026-12-25 19:00 | 2026-12-25-rotina-com-ia | agendado | ok 18107240594552141 | yt 9GXUXPI5xyU
+- 2026-12-25 19:00 | cristao-2026-12-25-tres-reis | cristao | ok 18363459700172768 (rodada 18:52 UTC-3 atrasada; resultado registrado manualmente, o commit do workflow conflitou)
+- 2026-12-25 19:00 | jesusislove | nada na fila (YouTube JesusIsLove sem item)
