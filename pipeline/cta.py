@@ -78,4 +78,5 @@ def main():
         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
         "-movflags", "+faststart", sai], check=True)
     print("ok", sai)
-main()
+if __name__ == "__main__":
+    main()
