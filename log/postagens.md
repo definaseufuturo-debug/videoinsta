@@ -540,3 +540,4 @@
 - 2026-12-25 06:52 | jesusislove | nada na fila (Tarefa G, sem Short para o horário das 12:00)
 - 2026-12-25 09:50 | cristao-2026-12-25-tres-reis | EXPERIMENTO a pedido do Jonas: cartão do livro de colorir movido do fim para o MEIO (aos 35 s, depois do LADO SIM x NÃO), com ponte falada Fish voz 4 e volta "Agora, voltando ao debate"; vídeo final ~88 s; script pipeline/ponte_livro.py. Medir comentários/retenção deste post contra os anteriores.
 - 2026-12-25 11:53 | - | cristao+jesusislove | nada nas filas
+- 2026-12-25 13:30 | cristao-2026-12-26-ensinar-filhos | pedido do Jonas: "como os pais devem ensinar a Palavra aos filhos", emocionante, com o livro de colorir NO MEIO (ponte falada aos 27 s + cartão + "voltando ao assunto"); lousa de giz, Fish voz 4, ~74 s; na fila para 26/12 07:00. Versículos de memória (ARC; Dt 6:6-7, 2Tm 1:5 e 3:15, Sl 78:4). Fish agora recusa speed≠1.0 no modelo free; ponte_livro.py aceita PONTE_TEMPO.

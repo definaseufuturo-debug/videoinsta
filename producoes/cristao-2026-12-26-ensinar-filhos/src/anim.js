@@ -189,7 +189,7 @@
     const s1 = { apr: wt('c1', 'aprender'), deus: wt('c1', 'deus'), quem: wt('c1', 'quem'), tela: wt('c1', 'tela'), voce: wt('c1', 'voce') };
     const s2 = { deu: wt('c2', 'deuteronomio'), ass: wt('c2', 'assentado'), cam: wt('c2', 'caminho'), dei: wt('c2', 'deitar'), lev: wt('c2', 'levantar'), dom: wt('c2', 'domingo'), caf: wt('c2', 'cafe'), car: wt('c2', 'carro'), dor: wt('c2', 'dormir') };
     const s3 = { tim: wt('c3', 'timoteo'), cri: wt('c3', 'crianca'), seg: wt('c3', 'segunda'), avo: wt('c3', 'avo'), mae: wt('c3', 'mae'), pas: wt('c3', 'pastor'), gen: wt('c3', 'gente') };
-    const s4 = { pas: wt('c4', 'passos'), um: wt('c4', 'um'), ver: wt('c4', 'versiculo'), dois: wt('c4', 'dois', 1), per: wt('c4', 'pergunte'), tres: wt('c4', 'tres'), ora: wt('c4', 'orando'), cop: wt('c4', 'copia') };
+    const s4 = { pas: wt('c4', 'passos'), um: wt('c4', 'um'), ver: wt('c4', 'versiculo'), dois: wt('c4', 'dois', 1), per: wt('c4', 'pergunte'), tres: wt('c4', 'tres', 1), ora: wt('c4', 'orando'), cop: wt('c4', 'copia') };
     const s5 = { cre: wt('c5', 'cresce'), sil: wt('c5', 'silencio'), pla: wt('c5', 'plantou'), sal: wt('c5', 'salmo'), ger: wt('c5', 'geracao') };
     const s6 = { mar: wt('c6', 'marca'), pai: wt('c6', 'pai'), cmt: wt('c6', 'comenta'), vou: wt('c6', 'vou'), hoj: wt('c6', 'hoje'), seg: wt('c6', 'segue') };
     shakes.push(s1.quem);
