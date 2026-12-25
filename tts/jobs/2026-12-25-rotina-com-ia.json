@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.18,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Lista de tarefas gigante e você nem sabe por onde começar? Em dois minutos a i á transforma essa bagunça num plano da semana. São quatro passos. Veja."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: despeje tudo. Escreva todas as tarefas, do jeito que vierem, sem ordem. E diga quanto tempo livre você tem por dia."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: peça pra i á separar o que é urgente do que pode esperar. O que precisa sair essa semana? E o que dá pra deixar pra depois?"
+    },
+    {
+      "id": "c4",
+      "text": "Passo três: peça o plano dia por dia. No máximo três tarefas por dia, e a mais difícil primeiro."
+    },
+    {
+      "id": "c5",
+      "text": "Passo quatro: contra a procrastinação, escolha a tarefa que você adia e peça pra i á quebrar em passos de dez minutos. O primeiro tem que ser tão pequeno que dá vergonha de não fazer."
+    },
+    {
+      "id": "c6",
+      "text": "Um erro comum: encher a agenda sem folga. Peça sempre um intervalo por dia, e lembre: o plano é uma sugestão. Ajuste quando a semana mudar."
+    },
+    {
+      "id": "c7",
+      "text": "Quer o prompt pronto pra organizar sua semana? Comenta a palavra ROTINA que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
