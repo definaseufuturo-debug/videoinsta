@@ -67,6 +67,8 @@ for jf in sorted((ROOT / "ig/jobs").glob("*.json")):
         elif job["tipo"] == "video":
             p = {"media_type": "REELS", "video_url": job["video_url"], "caption": job.get("caption", ""), "share_to_feed": str(job.get("share_to_feed", True)).lower()}
             if job.get("thumb_offset") is not None: p["thumb_offset"] = job["thumb_offset"]
+            if job.get("trial"):  # Reels de teste (só não seguidores): "MANUAL" ou "SS_PERFORMANCE"
+                p.pop("share_to_feed"); p["trial_params"] = json.dumps({"graduation_strategy": job["trial"]})
             cid = call("POST", f"{uid}/media", token, **p)["id"]; wait(cid, token)
             job["media_id"] = call("POST", f"{uid}/media_publish", token, creation_id=cid)["id"]
         elif job["tipo"] == "carrossel":
