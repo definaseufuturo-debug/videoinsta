@@ -1,0 +1,19 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.12,
+ "lang": "pt-br",
+ "_comment": "IA NA PRATICA #11 (25/12/2026): organizar a semana com IA e vencer a procrastinacao, palavra ROTINA. Conteudo metodologico (despejar tarefas, separar urgente de adiavel, plano por dia com no maximo 3 tarefas, quebrar a tarefa adiada em passos de 10 min). Sem estatistica, sem promessa de resultado. Tecnicas comuns de planejamento (matriz urgente x importante de Eisenhower; dividir tarefa em passos pequenos). Exemplo de tarefas ficticio. Material: materiais/2026-12-25-rotina-com-ia.md",
+ "say": { "IA": "i á" },
+ "fish": { "voice": "c9d3da0bdf61417d929dc67966e4befe", "speed": 1.18, "model": "s2.1-pro-free" },
+ "clips": [
+  { "id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Lista de tarefas gigante e você nem sabe por onde começar? Em dois minutos a IA transforma essa bagunça num plano da semana. São quatro passos. Veja." },
+  { "id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo um: despeje tudo. Escreva todas as tarefas, do jeito que vierem, sem ordem. E diga quanto tempo livre você tem por dia." },
+  { "id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo dois: peça pra IA separar o que é urgente do que pode esperar. O que precisa sair essa semana? E o que dá pra deixar pra depois?" },
+  { "id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo três: peça o plano dia por dia. No máximo três tarefas por dia, e a mais difícil primeiro." },
+  { "id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.3, "text": "Passo quatro: contra a procrastinação, escolha a tarefa que você adia e peça pra IA quebrar em passos de dez minutos. O primeiro tem que ser tão pequeno que dá vergonha de não fazer." },
+  { "id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.3, "text": "Um erro comum: encher a agenda sem folga. Peça sempre um intervalo por dia, e lembre: o plano é uma sugestão. Ajuste quando a semana mudar." },
+  { "id": "c7", "scene": 7, "minStart": 0, "gapAfterPrev": 0.3, "text": "Quer o prompt pronto pra organizar sua semana? Comenta a palavra ROTINA que eu te mando de graça. E segue a @mindloop_u." }
+ ],
+ "tailAfterLastClip": 1.0,
+ "keywords": []
+}

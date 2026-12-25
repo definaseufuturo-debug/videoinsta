@@ -10,7 +10,7 @@
 - [x] 3 erros que todo mundo comete ao pedir algo para a IA (palavra: ERROS; produzido 22/12)
 - [x] Como usar IA para aprender inglês sozinho (palavra: INGLES; produzido 23/12)
 - [x] Como criar um plano de negócio simples com IA (palavra: PLANO; produzido 24/12)
-- [ ] IA para organizar sua semana e tirar a procrastinação (palavra: ROTINA)
+- [x] IA para organizar sua semana e tirar a procrastinação (palavra: ROTINA; produzido 25/12)
 - [ ] Como pedir à IA para explicar qualquer assunto difícil como se você tivesse 10 anos (palavra: EXPLICA)
 - [ ] Como usar IA para preparar uma entrevista de emprego: simulação com feedback (palavra: ENTREVISTA)
 - [ ] Como a IA ajuda a decidir entre duas opções: tabela de prós e contras (palavra: DECIDIR)
