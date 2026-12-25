@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate 19:00 (25/12): Mt 2:1-2 (magos do oriente; 'viemos adorá-lo'), Mt 2:11 (entrando na casa; ouro, incenso e mirra), Mt 2:16 (meninos de dois anos para baixo, segundo o tempo inquirido dos magos), Sl 72:10-11 (reis trarão presentes). O texto não diz quantos magos nem que eram reis; 3 vem dos 3 presentes (tradição). Texto de memória (ARC); conferir em biblehub.com / gotquestions.org (magos). Sem nome de igreja; não fecha a questão.",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Eram três reis magos? Todo presépio de Natal tem três reis. Mas será que a Bíblia diz isso mesmo? Sim ou não?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz sim, lembra que Mateus dois, onze, fala de três presentes: ouro, incenso e mirra. E o Salmo setenta e dois, dez e onze, diz que reis trarão presentes ao Senhor. Para esse lado, três presentes, três reis, e a tradição guardou isso por séculos."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz não, abre Mateus dois, um: vieram uns magos do oriente. Magos, não reis. E o texto nunca diz quantos eram. Três são os presentes, não os visitantes. Podia ser qualquer número."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E tem um detalhe que quase ninguém lê. Mateus dois, onze: eles entraram na casa e acharam o menino. Não foi na manjedoura. E Herodes mandou matar os meninos de dois anos para baixo, pelo tempo que perguntou aos magos. Isso sugere que a visita veio depois do nascimento."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E tem uma lição para os dois lados. Mateus dois, dois: os magos disseram: viemos adorá-lo. O centro do texto não é o número de visitantes. É a adoração a Jesus."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: eram três reis? Sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. Feliz Natal, e segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 3.3,
+ "keywords": []
+}
