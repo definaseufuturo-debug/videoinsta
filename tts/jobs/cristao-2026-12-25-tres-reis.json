@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Eram três reis magos? Todo presépio de Natal tem três reis. Mas será que a Bíblia diz isso mesmo? Sim ou não?"
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim, lembra que Mateus dois, onze, fala de três presentes: ouro, incenso e mirra. E o Salmo setenta e dois, dez e onze, diz que reis trarão presentes ao Senhor. Para esse lado, três presentes, três reis, e a tradição guardou isso por séculos."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não, abre Mateus dois, um: vieram uns magos do oriente. Magos, não reis. E o texto nunca diz quantos eram. Três são os presentes, não os visitantes. Podia ser qualquer número."
+    },
+    {
+      "id": "c4",
+      "text": "E tem um detalhe que quase ninguém lê. Mateus dois, onze: eles entraram na casa e acharam o menino. Não foi na manjedoura. E Herodes mandou matar os meninos de dois anos para baixo, pelo tempo que perguntou aos magos. Isso sugere que a visita veio depois do nascimento."
+    },
+    {
+      "id": "c5",
+      "text": "E tem uma lição para os dois lados. Mateus dois, dois: os magos disseram: viemos adorá-lo. O centro do texto não é o número de visitantes. É a adoração a Jesus."
+    },
+    {
+      "id": "c6",
+      "text": "E você: eram três reis? Sim ou não? Comenta com o versículo. Marca aquele irmão que vai discordar. Feliz Natal, e segue: todo dia um debate da fé."
+    }
+  ]
+}
