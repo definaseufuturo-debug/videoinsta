@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Seu filho vai aprender sobre Deus com alguém. A pergunta é: com quem? Com a tela, ou com você?"
+    },
+    {
+      "id": "c2",
+      "text": "Deuteronômio seis, seis e sete, manda ensinar os filhos em casa: assentado, andando pelo caminho, ao deitar e ao levantar. Ou seja, não é só no domingo. É no café, no carro, na hora de dormir."
+    },
+    {
+      "id": "c3",
+      "text": "Timóteo conhecia as Escrituras desde criança. E quem ensinou? Segunda Timóteo um, cinco: a fé habitou primeiro na avó Lóide e na mãe Eunice. Não foi um pastor famoso. Foi gente de casa."
+    },
+    {
+      "id": "c4",
+      "text": "Como fazer? Três passos. Um: leia um versículo curto com ele, dois minutos bastam. Dois: pergunte, o que você entendeu? Três: deixe ele ver você orando, porque criança copia o que vê."
+    },
+    {
+      "id": "c5",
+      "text": "Porque criança cresce rápido. Um dia a casa fica em silêncio, e o que você plantou é o que ele leva. Salmo setenta e oito, quatro: contar à próxima geração os louvores do Senhor."
+    },
+    {
+      "id": "c6",
+      "text": "Marca agora aquele pai ou aquela mãe que precisa ver isso. E comenta: eu vou. Começa hoje. E segue o perfil para mais."
+    }
+  ]
+}
