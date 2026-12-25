@@ -1,0 +1,17 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 0.91,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "E se o seu filho passa muito tempo na tela, e você não sabe mais o que fazer? Eu tenho uma novidade para você. Histórias da Bíblia para colorir, com versículos, para ele se divertir e conhecer a Palavra. É só clicar no link da bio."
+    },
+    {
+      "id": "c2",
+      "text": "Agora, voltando ao debate."
+    }
+  ]
+}
