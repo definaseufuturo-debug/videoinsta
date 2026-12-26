@@ -550,3 +550,5 @@
 - 2026-12-26 01:55 | cristao-2026-12-26-planos-ano-novo | produção cristã | IG 19:00 produzido (debate 'Cristão deve fazer planos para o ano novo?', lousa de giz, Fish voz 4 speed 1.0, ~72 s com cartão de seguir + cartão do livro no fim). IG 07:00 de hoje já estava na fila (cristao-2026-12-26-mae-de-moises). YouTube JesusIsLove 12:00 e 19:00: NADA PRODUZIDO (regra de parada do calendário: 6 Shorts abaixo de 3 mil sem decisão do Jonas; pôster escuro do prompt agendado superado pelo CLAUDE.md). Versículos de memória (ARC), 2ª fonte não consultada. Fila do debate 19:00 acabou de novo: precisa de novos temas.
 - 2026-12-26 06:57 | cristao-2026-12-26-mae-de-moises | cristao | ok 17998308939070824 (job job-ig; sem YouTube, Reels não vão ao YouTube)
 - 2026-12-26 06:57 | - | jesusislove | nada na fila (0 pendentes, reserva 0)
+- 2026-12-26 11:53 | - | cristao | nada para postar agora (próximo: 19:00 cristao-2026-12-26-planos-ano-novo, 11 pendentes)
+- 2026-12-26 11:53 | - | jesusislove | nada na fila (0 pendentes, reserva 0)
