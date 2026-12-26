@@ -546,3 +546,4 @@
 - 2026-12-25 19:00 | 2026-12-25-rotina-com-ia | agendado | ok 18107240594552141 | yt 9GXUXPI5xyU
 - 2026-12-25 19:00 | cristao-2026-12-25-tres-reis | cristao | ok 18363459700172768 (rodada 18:52 UTC-3 atrasada; resultado registrado manualmente, o commit do workflow conflitou)
 - 2026-12-25 19:00 | jesusislove | nada na fila (YouTube JesusIsLove sem item)
+- 2026-12-26 00:25 | 2026-12-26-explica-como-crianca | produção IA na prática #12 | tema: explicar assunto difícil como se tivesse 10 anos | palavra EXPLICA | slot 2026-12-26 20:00 | voz Fish jovem speed 1.0 (s2.1-pro-free recusou speed 1.18, HTTP 400) | 54 s | material: materiais/2026-12-26-explica-como-crianca.md

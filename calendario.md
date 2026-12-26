@@ -11,7 +11,7 @@
 - [x] Como usar IA para aprender inglês sozinho (palavra: INGLES; produzido 23/12)
 - [x] Como criar um plano de negócio simples com IA (palavra: PLANO; produzido 24/12)
 - [x] IA para organizar sua semana e tirar a procrastinação (palavra: ROTINA; produzido 25/12)
-- [ ] Como pedir à IA para explicar qualquer assunto difícil como se você tivesse 10 anos (palavra: EXPLICA)
+- [x] Como pedir à IA para explicar qualquer assunto difícil como se você tivesse 10 anos (palavra: EXPLICA; produzido 26/12)
 - [ ] Como usar IA para preparar uma entrevista de emprego: simulação com feedback (palavra: ENTREVISTA)
 - [ ] Como a IA ajuda a decidir entre duas opções: tabela de prós e contras (palavra: DECIDIR)
 
