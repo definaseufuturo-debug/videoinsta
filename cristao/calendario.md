@@ -64,6 +64,7 @@
 - [x] 24/12 19:00 ("cristao-2026-12-24-crente-natal", pedido do Jonas, lousa de giz, voz Fish 4, ~74 s com CTA) Crente pode comemorar o Natal? (Lc 2:10-11, Mt 2:11 x Gl 4:10-11, Rm 14:6)
 - [x] 25/12 07:00, remanejado ("cristao-2026-12-24-arvore-natal", lousa de giz, voz Fish 4, ~80 s com CTA, tema quente da véspera de Natal) Árvore de Natal é pecado? (Jr 10:2-5 x Rm 14:3,5-6,23, Cl 2:16)
 - [x] 25/12 19:00 ("cristao-2026-12-25-tres-reis", lousa de giz, voz Fish 4, ~74 s com CTA) Eram três reis magos? (Mt 2:1, 2:11, 2:16 x Sl 72:10-11) — tema de Natal
+- [x] 26/12 19:00 ("cristao-2026-12-26-planos-ano-novo", lousa de giz, voz Fish 4, ~72 s com cartões) Cristão deve fazer planos para o ano novo? (Pv 21:5, Pv 16:9 x Tg 4:13-15, Mt 6:34; Lc 14:28)
 - [ ] (FILA ACABOU: criar novos temas)
 
 ### Fila A BÍBLIA QUE NINGUÉM PREGA (07:00, pegue o próximo [ ])

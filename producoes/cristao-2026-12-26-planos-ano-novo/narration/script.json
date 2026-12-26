@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate 19:00 (26/12): Tg 4:13-15 (planos sem Deus; 'se o Senhor quiser'), Mt 6:34 (não vos inquieteis pelo dia de amanhã), Pv 21:5 (pensamentos do diligente), Pv 16:9 (o homem considera o caminho, o Senhor dirige os passos), Lc 14:28 (calcular os gastos antes de edificar a torre). Texto de memória (ARC); conferir em biblehub.com / gotquestions.org. Sem nome de igreja; não fecha a questão.",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Cristão deve fazer planos para o ano novo? Ou isso é falta de confiança em Deus? Sim ou não?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz sim, lembra Provérbios vinte e um, cinco: os pensamentos do diligente tendem só à abundância. E Provérbios dezesseis, nove: o homem pensa o seu caminho. Para esse lado, planejar é sabedoria."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz não, abre Tiago quatro, treze e catorze: hoje ou amanhã vamos para tal cidade e vamos lucrar, mas você nem sabe o que o amanhã traz. E Jesus, em Mateus seis, trinta e quatro, disse: não vos inquieteis pelo dia de amanhã."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E tem um detalhe que quase ninguém lê. Tiago quatro, quinze, não proíbe planejar. Manda dizer: se o Senhor quiser, faremos isto ou aquilo. O erro é planejar sem Deus, não é planejar. E em Lucas catorze, vinte e oito, Jesus fala de quem faz as contas antes de construir uma torre."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Então tem lição para os dois lados. Faça o plano, escreva as metas, mas com as mãos abertas. Provérbios dezesseis, nove: o homem pensa o caminho, e o Senhor dirige os passos."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: planejar o ano é sabedoria? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. Feliz ano novo, e segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 3.3,
+ "keywords": []
+}
