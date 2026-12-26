@@ -552,3 +552,4 @@
 - 2026-12-26 06:57 | - | jesusislove | nada na fila (0 pendentes, reserva 0)
 - 2026-12-26 11:53 | - | cristao | nada para postar agora (próximo: 19:00 cristao-2026-12-26-planos-ano-novo, 11 pendentes)
 - 2026-12-26 11:53 | - | jesusislove | nada na fila (0 pendentes, reserva 0)
+- 2026-12-26 12:19 | 2026-12-26-pause-no-2027 | agendado (extra, pedido do Jonas) | ok 18137839375771028 | yt ERRO
