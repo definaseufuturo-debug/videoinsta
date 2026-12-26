@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Cristão deve fazer planos para o ano novo? Ou isso é falta de confiança em Deus? Sim ou não?"
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim, lembra Provérbios vinte e um, cinco: os pensamentos do diligente tendem só à abundância. E Provérbios dezesseis, nove: o homem pensa o seu caminho. Para esse lado, planejar é sabedoria."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não, abre Tiago quatro, treze e catorze: hoje ou amanhã vamos para tal cidade e vamos lucrar, mas você nem sabe o que o amanhã traz. E Jesus, em Mateus seis, trinta e quatro, disse: não vos inquieteis pelo dia de amanhã."
+    },
+    {
+      "id": "c4",
+      "text": "E tem um detalhe que quase ninguém lê. Tiago quatro, quinze, não proíbe planejar. Manda dizer: se o Senhor quiser, faremos isto ou aquilo. O erro é planejar sem Deus, não é planejar. E em Lucas catorze, vinte e oito, Jesus fala de quem faz as contas antes de construir uma torre."
+    },
+    {
+      "id": "c5",
+      "text": "Então tem lição para os dois lados. Faça o plano, escreva as metas, mas com as mãos abertas. Provérbios dezesseis, nove: o homem pensa o caminho, e o Senhor dirige os passos."
+    },
+    {
+      "id": "c6",
+      "text": "E você: planejar o ano é sabedoria? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. Feliz ano novo, e segue: todo dia um debate da fé."
+    }
+  ]
+}
