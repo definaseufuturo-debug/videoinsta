@@ -39,5 +39,9 @@
  "PLANO": {
   "material": "materiais/2026-12-24-plano-de-negocio-com-ia.md",
   "direct": "Oi! Aqui estão os prompts prontos + o checklist pra montar um plano de negócio simples com IA: {link}\nA IA não conhece seu mercado e os números dela são estimativas: valide com clientes reais antes de investir. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "ROTINA": {
+  "material": "materiais/2026-12-25-rotina-com-ia.md",
+  "direct": "Oi! Aqui estão os prompts prontos pra organizar sua semana e vencer a procrastinação com IA: {link}\nA IA sugere, você decide: ajuste o plano à sua realidade. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
  }
 }
