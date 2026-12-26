@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.18,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Não entendeu nada daquele assunto difícil? Peça pra i á explicar como se você tivesse dez anos. São quatro passos. Veja."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: diga o assunto e a idade. Escreva: explique inflação como se eu tivesse dez anos. Sem enrolação."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: peça uma analogia do dia a dia. Por exemplo, comparar com uma padaria."
+    },
+    {
+      "id": "c4",
+      "text": "Passo três: peça um exemplo com números pequenos. O pão custava dois reais e agora custa três. Seu dinheiro compra menos. Pronto, é isso a inflação."
+    },
+    {
+      "id": "c5",
+      "text": "Passo quatro: teste se entendeu. Explique com as suas palavras e peça pra i á corrigir o que estiver errado."
+    },
+    {
+      "id": "c6",
+      "text": "Um erro comum: aceitar tudo sem conferir. A i á pode errar. Quando o assunto for importante, confira numa fonte confiável."
+    },
+    {
+      "id": "c7",
+      "text": "Quer os prompts prontos pra entender qualquer assunto? Comenta a palavra EXPLICA que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
