@@ -555,3 +555,4 @@
 - 2026-12-26 12:19 | 2026-12-26-pause-no-2027 | agendado (extra, pedido do Jonas) | ok 18137839375771028 | yt GNIyY9wp3tw
 - 2026-12-26 18:57 | cristao-2026-12-26-planos-ano-novo | cristao | ok 18123260543000199
 - 2026-12-26 18:57 | - | jesusislove | nada na fila
+- 2026-12-26 19:58 | 2026-12-26-explica-como-crianca | agendado | ok 18124565807125515 | yt S6lKkmhJUaA
