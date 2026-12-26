@@ -1,5 +1,5 @@
 {
-  "status": "pendente",
+  "status": "erro",
   "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
   "speed": 1.18,
   "model": "s2.1-pro-free",
@@ -33,5 +33,6 @@
       "id": "c7",
       "text": "Quer os prompts prontos pra entender qualquer assunto? Comenta a palavra EXPLICA que eu te mando de graça. E segue a @mindloop_u."
     }
-  ]
+  ],
+  "erro": "HTTP 400: {\"message\":\"Model s2.1-pro-free does not support custom prosody speed control (prosody.speed). Omit it to use the default speed (1.0), or use a paid model.\",\"status\":400}"
 }
