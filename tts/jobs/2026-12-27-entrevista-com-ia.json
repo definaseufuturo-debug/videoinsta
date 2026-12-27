@@ -1,5 +1,5 @@
 {
-  "status": "pronto",
+  "status": "pendente",
   "voice": "c9d3da0bdf61417d929dc67966e4befe",
   "speed": 1.0,
   "model": "s2.1-pro-free",
@@ -7,27 +7,27 @@
   "clips": [
     {
       "id": "c1",
-      "text": "Entrevista de emprego marcada? Treine antes com a i á, de graça, e chegue bem mais preparado. São quatro passos. Veja."
+      "text": "Entrevista marcada? Treine antes com a i á, de graça. São quatro passos. Veja."
     },
     {
       "id": "c2",
-      "text": "Passo um: cole a vaga e peça as perguntas mais prováveis. Escreva: aja como recrutador e me faça cinco perguntas dessa vaga."
+      "text": "Passo um: cole a vaga e escreva: aja como recrutador e me faça cinco perguntas dessa vaga."
     },
     {
       "id": "c3",
-      "text": "Passo dois: faça a simulação. Peça uma pergunta de cada vez e responda como se fosse de verdade."
+      "text": "Passo dois: a simulação. Uma pergunta de cada vez, e responda como se fosse de verdade."
     },
     {
       "id": "c4",
-      "text": "Passo três: peça o feedback. Pergunte o que ficou vago e o que faltou. Um bom modelo é situação, ação e resultado."
+      "text": "Passo três: peça o feedback. O que ficou vago? O que faltou? Um bom modelo é situação, ação e resultado."
     },
     {
       "id": "c5",
-      "text": "Passo quatro: peça uma versão melhorada da sua resposta, mas usando só o que realmente aconteceu com você."
+      "text": "Passo quatro: peça uma versão melhorada, usando só o que realmente aconteceu com você."
     },
     {
       "id": "c6",
-      "text": "Um erro comum: decorar a resposta da i á ou inventar experiência. Isso aparece na hora. Use a i á para treinar, e fale com as suas palavras."
+      "text": "Um erro comum: decorar a resposta da i á ou inventar experiência. Isso aparece na hora. Fale com as suas palavras."
     },
     {
       "id": "c7",
