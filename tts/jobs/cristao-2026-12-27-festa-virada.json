@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Cristão pode ir à festa de virada de ano? Ou isso é se misturar com o mundo? Sim ou não?"
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim, lembra Eclesiastes três, quatro: há tempo de chorar e tempo de rir, tempo de dançar. E Neemias oito, dez: a alegria do Senhor é a vossa força. Para esse lado, celebrar é bênção."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não, abre Romanos treze, treze: andemos honestamente, não em glutonarias e bebedeiras. E Primeira Pedro quatro, três: o tempo passado bastou para andar em excessos. Para esse lado, é fugir da bagunça."
+    },
+    {
+      "id": "c4",
+      "text": "E tem um detalhe que quase ninguém nota. Jesus foi tantas vezes a festas que o chamaram de comilão e bebedor de vinho. Lucas sete, trinta e quatro. Só que ele nunca perdeu o juízo. A pergunta talvez não seja a festa, e sim o que você faz lá dentro."
+    },
+    {
+      "id": "c5",
+      "text": "Então tem lição para os dois lados. Escolha aonde ir, com quem ir e como voltar para casa. Efésios cinco, quinze e dezesseis: vede prudentemente como andais, remindo o tempo."
+    },
+    {
+      "id": "c6",
+      "text": "E você: cristão pode ir à festa de virada? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. Feliz ano novo, e segue: todo dia um debate da fé."
+    }
+  ]
+}
