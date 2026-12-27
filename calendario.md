@@ -12,8 +12,11 @@
 - [x] Como criar um plano de negócio simples com IA (palavra: PLANO; produzido 24/12)
 - [x] IA para organizar sua semana e tirar a procrastinação (palavra: ROTINA; produzido 25/12)
 - [x] Como pedir à IA para explicar qualquer assunto difícil como se você tivesse 10 anos (palavra: EXPLICA; produzido 26/12)
-- [ ] Como usar IA para preparar uma entrevista de emprego: simulação com feedback (palavra: ENTREVISTA)
+- [x] Como usar IA para preparar uma entrevista de emprego: simulação com feedback (palavra: ENTREVISTA; produzido 27/12)
 - [ ] Como a IA ajuda a decidir entre duas opções: tabela de prós e contras (palavra: DECIDIR)
+- [ ] Como usar IA para planejar metas de 2027 em 4 passos (palavra: METAS)
+- [ ] Como usar IA para escrever uma mensagem de LinkedIn/apresentação profissional sem parecer robô (palavra: PERFIL)
+- [ ] Como pedir à IA para revisar seu texto sem perder o seu jeito de escrever (palavra: REVISAR)
 
 ## ⚡ MODO DEBATE (desde 18/11/2026, decisão do Jonas: "zero comentário, zero compartilhamento, tá tudo informativo")
 **Vale por cima dos pilares abaixo.** A Mindloop vira **"o assunto que divide o Brasil, explicado com dados"**: todo dia 1 tema ATUAL ou POLÊMICO, que faz a pessoa tomar partido. Mapas, gráficos e números continuam, mas agora são a munição de cada lado do debate, não uma aula.

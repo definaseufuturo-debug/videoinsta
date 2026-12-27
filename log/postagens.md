@@ -556,3 +556,4 @@
 - 2026-12-26 18:57 | cristao-2026-12-26-planos-ano-novo | cristao | ok 18123260543000199
 - 2026-12-26 18:57 | - | jesusislove | nada na fila
 - 2026-12-26 19:58 | 2026-12-26-explica-como-crianca | agendado | ok 18124565807125515 | yt S6lKkmhJUaA
+- 2026-12-27 00:25 | 2026-12-27-entrevista-com-ia | produzido (IA na prática #13, ENTREVISTA) | na fila p/ 2026-12-27T20:00
