@@ -560,3 +560,4 @@
 - 2026-12-27 02:00 | cristao-2026-12-27-festa-virada | produção cristã | IG 19:00 produzido (debate 'Cristão pode ir à festa de virada?', lousa de giz, Fish voz 4, ~69 s com cartões), na fila p/ 19:00. IG 07:00 já estava na fila (orar-antes-de-dormir). Domingo = debate (CLAUDE.md supera o quiz do prompt). YouTube JesusIsLove 12:00/19:00: NADA PRODUZIDO (pôster escuro pausado desde 23/11; 6 Shorts abaixo de 3 mil sem decisão do Jonas). Versículos de memória (ARC), 2ª fonte não consultada. Fila do debate 19:00 acabou de novo: precisa de novos temas.
 - 2026-12-27 06:57 | cristao-2026-12-27-orar-antes-de-dormir | cristao | ok 18671598583051483
 - 2026-12-27 06:57 | - | jesusislove | nada na fila
+- 2026-12-27 11:53 | - | cristao+jesusislove | nada nas filas (IG cristao: sem vídeo vencido, próximo 19:00 cristao-2026-12-27-festa-virada; YouTube JesusIsLove: fila vazia, 0 pendentes)
