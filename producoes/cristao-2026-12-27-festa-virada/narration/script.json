@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate 19:00 (27/12): Ec 3:4 (tempo de rir e de dançar), Ne 8:10 (a alegria do Senhor é a vossa força), Rm 13:13 (não em glutonarias e bebedeiras), 1Pe 4:3 (o tempo passado bastou para andar em excessos), Lc 7:34 (Jesus chamado de comilão e bebedor de vinho), Ef 5:15-16 (vede prudentemente como andais). Texto de memória (ARC); conferir em biblehub.com. Sem nome de igreja; não fecha a questão.",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Cristão pode ir à festa de virada de ano? Ou isso é se misturar com o mundo? Sim ou não?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz sim, lembra Eclesiastes três, quatro: há tempo de chorar e tempo de rir, tempo de dançar. E Neemias oito, dez: a alegria do Senhor é a vossa força. Para esse lado, celebrar é bênção."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz não, abre Romanos treze, treze: andemos honestamente, não em glutonarias e bebedeiras. E Primeira Pedro quatro, três: o tempo passado bastou para andar em excessos. Para esse lado, é fugir da bagunça."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E tem um detalhe que quase ninguém nota. Jesus foi tantas vezes a festas que o chamaram de comilão e bebedor de vinho. Lucas sete, trinta e quatro. Só que ele nunca perdeu o juízo. A pergunta talvez não seja a festa, e sim o que você faz lá dentro."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Então tem lição para os dois lados. Escolha aonde ir, com quem ir e como voltar para casa. Efésios cinco, quinze e dezesseis: vede prudentemente como andais, remindo o tempo."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: cristão pode ir à festa de virada? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. Feliz ano novo, e segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 3.3,
+ "keywords": []
+}

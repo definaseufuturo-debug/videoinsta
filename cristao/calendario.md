@@ -65,6 +65,7 @@
 - [x] 25/12 07:00, remanejado ("cristao-2026-12-24-arvore-natal", lousa de giz, voz Fish 4, ~80 s com CTA, tema quente da véspera de Natal) Árvore de Natal é pecado? (Jr 10:2-5 x Rm 14:3,5-6,23, Cl 2:16)
 - [x] 25/12 19:00 ("cristao-2026-12-25-tres-reis", lousa de giz, voz Fish 4, ~74 s com CTA) Eram três reis magos? (Mt 2:1, 2:11, 2:16 x Sl 72:10-11) — tema de Natal
 - [x] 26/12 19:00 ("cristao-2026-12-26-planos-ano-novo", lousa de giz, voz Fish 4, ~72 s com cartões) Cristão deve fazer planos para o ano novo? (Pv 21:5, Pv 16:9 x Tg 4:13-15, Mt 6:34; Lc 14:28)
+- [x] 27/12 19:00 ("cristao-2026-12-27-festa-virada", lousa de giz, voz Fish 4, ~69 s com cartões) Cristão pode ir à festa de virada? (Ec 3:4, Ne 8:10 x Rm 13:13, 1Pe 4:3; Lc 7:34, Ef 5:15-16)
 - [ ] (FILA ACABOU: criar novos temas)
 
 ### Fila A BÍBLIA QUE NINGUÉM PREGA (07:00, pegue o próximo [ ])
@@ -100,6 +101,7 @@
 - [x] 22/12 07:00 ("cristao-2026-12-22-oseias", lousa de giz, voz Fish 4, ~83 s com CTA) Deus mandou Oseias casar com uma prostituta (Os 1:2-3)
 - [x] 23/12 07:00 ("cristao-2026-12-23-ultima-hora", lousa de giz, voz Fish 4, ~84 s com CTA) Os trabalhadores da última hora receberam o mesmo salário: justo? (Mt 20:1-16)
 - [x] 24/12 07:00 ("cristao-2026-12-24-irmao-mais-velho", lousa de giz, voz Fish 4, ~91 s com CTA) O irmão mais velho do filho pródigo tinha razão? (Lc 15:25-32)
+- [x] 27/12 19:00 ("cristao-2026-12-27-festa-virada", lousa de giz, voz Fish 4, ~69 s com cartões) Cristão pode ir à festa de virada? (Ec 3:4, Ne 8:10 x Rm 13:13, 1Pe 4:3; Lc 7:34, Ef 5:15-16)
 - [ ] (FILA ACABOU: criar novos temas)
 
 ## DIVISÃO DOS CANAIS (desde 02/11/2026, decisão do Jonas)
