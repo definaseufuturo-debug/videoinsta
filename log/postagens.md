@@ -564,3 +564,4 @@
 - 2026-12-27 15:05 | jil-coletanea-9 | jesusislove-longo | yt VN6j6Pp97LU | capa ok | obs: 20 histórias (8:27); nenhum Short novo na semana (nada produzido após 09/12), montada com os de menos aparições em coletâneas anteriores (1 vez cada); abre com 'Um dia ela solta sua mão'; 'chuva' fora do nicho
 - 2026-12-27 18:58 | cristao-2026-12-27-festa-virada | cristao | ok 18135809188691494
 - 2026-12-27 18:58 | jesusislove | nada na fila (0 pendentes)
+- 2026-12-27 20:00 | 2026-12-27-entrevista-com-ia | agendado | ok 18236028802326551 | yt OwOiNMuf3f4
