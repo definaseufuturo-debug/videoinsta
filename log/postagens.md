@@ -561,3 +561,4 @@
 - 2026-12-27 06:57 | cristao-2026-12-27-orar-antes-de-dormir | cristao | ok 18671598583051483
 - 2026-12-27 06:57 | - | jesusislove | nada na fila
 - 2026-12-27 11:53 | - | cristao+jesusislove | nada nas filas (IG cristao: sem vídeo vencido, próximo 19:00 cristao-2026-12-27-festa-virada; YouTube JesusIsLove: fila vazia, 0 pendentes)
+- 2026-12-27 15:05 | jil-coletanea-9 | jesusislove-longo | yt VN6j6Pp97LU | capa ok | obs: 20 histórias (8:27); nenhum Short novo na semana (nada produzido após 09/12), montada com os de menos aparições em coletâneas anteriores (1 vez cada); abre com 'Um dia ela solta sua mão'; 'chuva' fora do nicho
