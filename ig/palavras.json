@@ -43,5 +43,9 @@
  "ROTINA": {
   "material": "materiais/2026-12-25-rotina-com-ia.md",
   "direct": "Oi! Aqui estão os prompts prontos pra organizar sua semana e vencer a procrastinação com IA: {link}\nA IA sugere, você decide: ajuste o plano à sua realidade. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "EXPLICA": {
+  "material": "materiais/2026-12-26-explica-como-crianca.md",
+  "direct": "Oi! Aqui estão os prompts prontos pra pedir à IA que explique qualquer assunto difícil como se você tivesse 10 anos: {link}\nConfira sempre o resultado em uma fonte confiável. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
  }
 }
