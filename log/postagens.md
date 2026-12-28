@@ -565,3 +565,4 @@
 - 2026-12-27 18:58 | cristao-2026-12-27-festa-virada | cristao | ok 18135809188691494
 - 2026-12-27 18:58 | jesusislove | nada na fila (0 pendentes)
 - 2026-12-27 20:00 | 2026-12-27-entrevista-com-ia | agendado | ok 18236028802326551 | yt OwOiNMuf3f4
+- 2026-12-28 00:20 | 2026-12-28-decidir-com-ia | produzido IA NA PRÁTICA #14 | DECIDIR | fila 19:00 | voz Fish jovem (b1cab1f5)
