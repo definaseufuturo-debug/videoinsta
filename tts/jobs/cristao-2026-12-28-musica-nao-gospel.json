@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Cristão pode ouvir música que não é gospel? Ou isso é abrir a porta para o mundo? Sim ou não?"
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim, lembra Filipenses quatro, oito: tudo o que é verdadeiro, honesto, puro e amável, nisso pensai. Para esse lado, o que importa é o conteúdo da letra, e não o selo de gospel na capa."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não, abre o Salmo cento e um, três: não porei coisa má diante dos meus olhos. E Romanos doze, dois: não vos conformeis com este mundo. Para esse lado, o que entra pelo ouvido molda o coração."
+    },
+    {
+      "id": "c4",
+      "text": "E tem um detalhe que quase ninguém nota. Em Atos dezessete, vinte e oito, Paulo cita um poeta grego, que nem era da fé: dele também somos geração. E muitos estudiosos ligam Primeira Coríntios quinze, trinta e três a um autor de teatro grego. Paulo conhecia a cultura de fora, e separava o que era verdade do que não era."
+    },
+    {
+      "id": "c5",
+      "text": "Então tem lição para os dois lados. Pergunte: o que essa música planta em mim? Ela me aproxima de Deus, ou me leva para longe? Primeira Tessalonicenses cinco, vinte e um: examinai tudo, retende o bem."
+    },
+    {
+      "id": "c6",
+      "text": "E você: cristão pode ouvir música que não é gospel? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
