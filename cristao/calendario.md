@@ -66,7 +66,13 @@
 - [x] 25/12 19:00 ("cristao-2026-12-25-tres-reis", lousa de giz, voz Fish 4, ~74 s com CTA) Eram três reis magos? (Mt 2:1, 2:11, 2:16 x Sl 72:10-11) — tema de Natal
 - [x] 26/12 19:00 ("cristao-2026-12-26-planos-ano-novo", lousa de giz, voz Fish 4, ~72 s com cartões) Cristão deve fazer planos para o ano novo? (Pv 21:5, Pv 16:9 x Tg 4:13-15, Mt 6:34; Lc 14:28)
 - [x] 27/12 19:00 ("cristao-2026-12-27-festa-virada", lousa de giz, voz Fish 4, ~69 s com cartões) Cristão pode ir à festa de virada? (Ec 3:4, Ne 8:10 x Rm 13:13, 1Pe 4:3; Lc 7:34, Ef 5:15-16)
-- [ ] (FILA ACABOU: criar novos temas)
+- [x] 28/12 19:00 ("cristao-2026-12-28-musica-nao-gospel", lousa de giz, voz Fish 4, ~64 s + cartões) Cristão pode ouvir música que não é gospel? (Fp 4:8 x Sl 101:3, Rm 12:2; virada At 17:28, 1Co 15:33)
+- [ ] Cristão pode jogar videogame? (Sl 101:3, Ef 5:16 x Ec 3:1, Fp 4:8)
+- [ ] Crente pode ir ao cinema e assistir filme de terror? (Fp 4:8 x Sl 101:3)
+- [ ] Cristão pode fazer yoga ou meditação? (1Tm 4:8, Sl 1:2 x 1Co 10:20-21)
+- [ ] Cristão pode comemorar o Halloween? (Ef 5:11 x Rm 14:5-6)
+- [ ] Orar por quem morreu adianta? (Hb 9:27, Lc 16:26 x 2Mc 12:45 como leitura católica)
+- [ ] (acrescentar mais temas quando restarem menos de 3)
 
 ### Fila A BÍBLIA QUE NINGUÉM PREGA (07:00, pegue o próximo [ ])
 - [x] Deus mandou ursos atacarem 42 jovens por zombarem de Eliseu? (2Rs 2:23-24) — 19/11 ("cristao-2026-11-19-ursos-eliseu", 1º do modo debate, texto cinético, voz Fish 4, 67 s + CTA)
