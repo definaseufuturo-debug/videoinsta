@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Indeciso entre duas opções? A i á monta uma tabela de prós e contras em segundos. São quatro passos. Veja."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: conte a decisão e as duas opções. Escreva o que você quer e o que te preocupa."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: peça uma tabela de prós e contras das duas opções, em colunas."
+    },
+    {
+      "id": "c4",
+      "text": "Passo três: diga o que mais importa pra você e peça uma nota de um a cinco, para cada opção, em cada critério."
+    },
+    {
+      "id": "c5",
+      "text": "Passo quatro: peça pra i á fazer o papel de advogado do diabo. O que você pode estar esquecendo?"
+    },
+    {
+      "id": "c6",
+      "text": "Um erro comum: deixar a i á decidir por você. Ela só conhece o que você contou. A decisão final é sua."
+    },
+    {
+      "id": "c7",
+      "text": "Quer os prompts prontos pra decidir melhor? Comenta a palavra DECIDIR que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
