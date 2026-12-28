@@ -569,3 +569,4 @@
 - 2026-12-28 02:00 | cristao-2026-12-28-musica-nao-gospel | produção cristã | IG 19:00 produzido (debate 'Cristão pode ouvir música que não é gospel?', lousa de giz, Fish voz 4, ~71 s com cartões), na fila p/ 19:00; 2ª fonte: biblehub Greek Poets/Christianity Today (At 17:28, 1Co 15:33). IG 07:00 já estava na fila (historia-de-noe). Seguiu o CLAUDE.md (modo debate), não o prompt agendado (segunda=mapa, pôster escuro). YouTube JesusIsLove 12:00/19:00: NADA PRODUZIDO (pôster escuro pausado desde 23/11; fila vazia desde 09/12, regra de parada 'abaixo de 3 mil' sem decisão do Jonas). Fila do debate reabastecida com 5 temas.
 - 2026-12-28 06:52 | cristao-2026-12-28-historia-de-noe | cristao | ok 18093188414537048
 - 2026-12-28 06:52 | jesusislove | nada na fila JesusIsLove (sem vídeo pendente)
+- 2026-12-28 11:53 | cristao | nada vencido (próximo IG 19:00 cristao-2026-12-28-musica-nao-gospel na fila) | jesusislove | nada na fila JesusIsLove (fila vazia, 0 pendentes)
