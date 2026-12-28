@@ -571,3 +571,5 @@
 - 2026-12-28 06:52 | jesusislove | nada na fila JesusIsLove (sem vídeo pendente)
 - 2026-12-28 11:53 | cristao | nada vencido (próximo IG 19:00 cristao-2026-12-28-musica-nao-gospel na fila) | jesusislove | nada na fila JesusIsLove (fila vazia, 0 pendentes)
 - 2026-12-28 19:00 | 2026-12-28-decidir-com-ia | agendado | ok 18067006082572721 | yt 2enCEWR94MY (rodada 18:52 BRT: IG postou; o job de write-back do ig-post falhou com conflito de merge e o run duplicado foi cancelado antes de postar de novo)
+- 2026-12-28 19:07 | cristao-2026-12-28-musica-nao-gospel | cristao | ok 18067006082572721 (postado pelo job do workflow; resultado registrado a mão após conflito de push)
+- 2026-12-28 19:07 | - | jesusislove | nada na fila
