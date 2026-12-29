@@ -14,7 +14,7 @@
 - [x] Como pedir à IA para explicar qualquer assunto difícil como se você tivesse 10 anos (palavra: EXPLICA; produzido 26/12)
 - [x] Como usar IA para preparar uma entrevista de emprego: simulação com feedback (palavra: ENTREVISTA; produzido 27/12)
 - [x] Como a IA ajuda a decidir entre duas opções: tabela de prós e contras (palavra: DECIDIR) (produzido 28/12)
-- [ ] Como usar IA para planejar metas de 2027 em 4 passos (palavra: METAS)
+- [x] Como usar IA para planejar metas de 2027 em 4 passos (palavra: METAS; produzido 29/12)
 - [ ] Como usar IA para escrever uma mensagem de LinkedIn/apresentação profissional sem parecer robô (palavra: PERFIL)
 - [ ] Como pedir à IA para revisar seu texto sem perder o seu jeito de escrever (palavra: REVISAR)
 

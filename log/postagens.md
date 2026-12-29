@@ -573,3 +573,4 @@
 - 2026-12-28 19:00 | 2026-12-28-decidir-com-ia | agendado | ok 18067006082572721 | yt 2enCEWR94MY (rodada 18:52 BRT: IG postou; o job de write-back do ig-post falhou com conflito de merge e o run duplicado foi cancelado antes de postar de novo)
 - 2026-12-28 19:07 | cristao-2026-12-28-musica-nao-gospel | cristao | INCERTO (run 52393860829 cancelada durante a chamada à API; sem media_id confirmado; media 18067006082572721 pertence ao mindloop decidir-com-ia, NÃO usar). Verificar @e_cosdafe antes de repostar; fila em status incerto
 - 2026-12-28 19:07 | - | jesusislove | nada na fila
+- 2026-12-29 00:25 | 2026-12-29-metas-2027-com-ia | produção IA na prática | adicionado à fila p/ 19:00 (METAS, voz masculina)
