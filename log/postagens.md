@@ -575,3 +575,5 @@
 - 2026-12-28 19:07 | - | jesusislove | nada na fila
 - 2026-12-29 00:25 | 2026-12-29-metas-2027-com-ia | produção IA na prática | adicionado à fila p/ 19:00 (METAS, voz masculina)
 - 2026-12-29 01:55 | cristao-2026-12-29-videogame | produção cristã | IG 19:00 produzido (debate 'Cristão pode jogar videogame?', lousa de giz, Fish voz 4, ~78 s com cartões), na fila p/ 19:00. IG 07:00 já estava na fila (deixai-vir-os-pequeninos). Terça = debate (CLAUDE.md supera o personagem do prompt). Versículos ARC de memória, 2ª fonte não consultada. YouTube JesusIsLove 12:00/19:00: NADA PRODUZIDO (pôster escuro pausado desde 23/11; fila vazia desde 09/12, sem decisão do Jonas). PENDENTE: cristao-2026-12-28-musica-nao-gospel segue 'incerto' na fila (run cancelada em 28/12 19:07): conferir se postou no @e_cosdafe antes de reenviar.
+- 2026-12-29 06:52 | cristao-2026-12-29-deixai-vir-os-pequeninos | cristao | ok 18110935967361177 (@e_cosdafe, job ig/jobs/.job_cristao.json: o id saiu com ponto por erro de nome do arquivo temporário no ig_post.sh; postou uma vez só)
+- 2026-12-29 06:52 | - | jesusislove | nada na fila
