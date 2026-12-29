@@ -67,7 +67,7 @@
 - [x] 26/12 19:00 ("cristao-2026-12-26-planos-ano-novo", lousa de giz, voz Fish 4, ~72 s com cartões) Cristão deve fazer planos para o ano novo? (Pv 21:5, Pv 16:9 x Tg 4:13-15, Mt 6:34; Lc 14:28)
 - [x] 27/12 19:00 ("cristao-2026-12-27-festa-virada", lousa de giz, voz Fish 4, ~69 s com cartões) Cristão pode ir à festa de virada? (Ec 3:4, Ne 8:10 x Rm 13:13, 1Pe 4:3; Lc 7:34, Ef 5:15-16)
 - [x] 28/12 19:00 ("cristao-2026-12-28-musica-nao-gospel", lousa de giz, voz Fish 4, ~64 s + cartões) Cristão pode ouvir música que não é gospel? (Fp 4:8 x Sl 101:3, Rm 12:2; virada At 17:28, 1Co 15:33)
-- [ ] Cristão pode jogar videogame? (Sl 101:3, Ef 5:16 x Ec 3:1, Fp 4:8)
+- [x] 29/12 19:00 ("cristao-2026-12-29-videogame", lousa de giz, voz Fish 4, ~78 s com cartões) Cristão pode jogar videogame? (Sl 101:3, Ef 5:16 x Ec 3:1, Fp 4:8; virada 1Co 9:24-25 e 6:12)
 - [ ] Crente pode ir ao cinema e assistir filme de terror? (Fp 4:8 x Sl 101:3)
 - [ ] Cristão pode fazer yoga ou meditação? (1Tm 4:8, Sl 1:2 x 1Co 10:20-21)
 - [ ] Cristão pode comemorar o Halloween? (Ef 5:11 x Rm 14:5-6)
