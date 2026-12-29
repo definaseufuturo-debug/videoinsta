@@ -579,3 +579,4 @@
 - 2026-12-29 06:52 | - | jesusislove | nada na fila
 - 2026-12-29 11:53 | - | cristao | nada na fila (próximo 19:00 cristao-2026-12-29-videogame)
 - 2026-12-29 11:53 | - | jesusislove | nada na fila
+- 2026-12-29 19:00 | 2026-12-29-metas-2027-com-ia | agendado | ok 18385621996246593 | yt Ycl9FAN6yko
