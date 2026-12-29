@@ -1,5 +1,5 @@
 {
-  "status": "pronto",
+  "status": "pendente",
   "voice": "c9d3da0bdf61417d929dc67966e4befe",
   "speed": 1.0,
   "model": "s2.1-pro-free",
@@ -7,31 +7,31 @@
   "clips": [
     {
       "id": "c1",
-      "text": "Todo ano você faz metas e abandona em fevereiro? Use a i á para transformar um desejo vago num plano para 2027. São quatro passos. Veja."
+      "text": "Abandona suas metas em fevereiro? Use a i á para virar o desejo em plano para 2027. Quatro passos. Veja."
     },
     {
       "id": "c2",
-      "text": "Passo um: conte pra i á o que você quer mudar e o tempo que você tem de verdade. Quanto mais contexto, melhor o plano."
+      "text": "Passo um: conte o que você quer mudar e o tempo que tem de verdade."
     },
     {
       "id": "c3",
-      "text": "Passo dois: peça no máximo três metas claras, com número e prazo. Em vez de, quero economizar, vira, guardar tanto por mês até dezembro."
+      "text": "Passo dois: peça no máximo três metas claras, com número e prazo. Em vez de economizar, guardar trezentos reais por mês."
     },
     {
       "id": "c4",
-      "text": "Passo três: peça pra quebrar cada meta em marcos por mês e uma ação pequena por semana."
+      "text": "Passo três: quebre cada meta em marcos por mês e uma ação pequena por semana."
     },
     {
       "id": "c5",
-      "text": "Passo quatro: peça os obstáculos mais prováveis e um plano B pra cada um. E marque uma revisão no fim de todo mês."
+      "text": "Passo quatro: peça os obstáculos mais prováveis, um plano B pra cada, e uma revisão todo mês."
     },
     {
       "id": "c6",
-      "text": "Um erro comum: pedir dez metas de uma vez. Meta demais vira meta nenhuma. A i á organiza o plano, mas quem cumpre é você."
+      "text": "Um erro comum: pedir dez metas de uma vez. Meta demais vira meta nenhuma. A i á organiza, quem cumpre é você."
     },
     {
       "id": "c7",
-      "text": "Quer os prompts prontos pra planejar 2027? Comenta a palavra METAS que eu te mando de graça. E segue a @mindloop_u."
+      "text": "Quer os prompts prontos? Comenta a palavra METAS que eu te mando de graça. E segue a @mindloop_u."
     }
   ]
 }
