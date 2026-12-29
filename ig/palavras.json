@@ -51,5 +51,9 @@
  "EXPLICA": {
   "material": "materiais/2026-12-26-explica-como-crianca.md",
   "direct": "Oi! Aqui estão os prompts prontos pra pedir à IA que explique qualquer assunto difícil como se você tivesse 10 anos: {link}\nConfira sempre o resultado em uma fonte confiável. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "DECIDIR": {
+  "material": "materiais/2026-12-28-decidir-com-ia.md",
+  "direct": "Oi! Aqui estão os prompts prontos pra decidir entre duas opções com IA (tabela de prós e contras): {link}\nA IA ajuda a organizar, mas a decisão final é sua. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
  }
 }
