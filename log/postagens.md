@@ -580,3 +580,4 @@
 - 2026-12-29 11:53 | - | cristao | nada na fila (próximo 19:00 cristao-2026-12-29-videogame)
 - 2026-12-29 11:53 | - | jesusislove | nada na fila
 - 2026-12-29 19:00 | 2026-12-29-metas-2027-com-ia | agendado | ok 18385621996246593 | yt Ycl9FAN6yko
+- 2026-12-29 19:02 | cristao-2026-12-29-videogame | cristao | ok 18109129697386077 (postado pelo workflow ig-post; resultado não salvou por conflito de merge, marcado à mão) | jesusislove: nada na fila | NOTA: o job.json anterior (musica-nao-gospel 28/12, status incerto) foi sobrescrito; verificar @e_cosdafe
