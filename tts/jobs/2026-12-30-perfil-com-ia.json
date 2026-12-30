@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Seu perfil profissional parece escrito por robô? Use a i á para ter uma apresentação com a sua cara. Três passos. Veja."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: entregue a matéria-prima. Conte suas conquistas reais, com número, e o jeito que você fala."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: proíba os clichês. Peça frases curtas, na primeira pessoa, sem proativo e sem apaixonado por desafios."
+    },
+    {
+      "id": "c4",
+      "text": "Passo três: peça três versões. Misture as melhores frases e leia em voz alta. Se você não falaria assim, reescreva."
+    },
+    {
+      "id": "c5",
+      "text": "Olha a diferença. Antes: dinâmico, proativo, apaixonado por desafios. Depois: uma frase com número e com o seu jeito."
+    },
+    {
+      "id": "c6",
+      "text": "Um erro comum: deixar a i á inventar cargo ou resultado. Confira tudo. O perfil leva o seu nome."
+    },
+    {
+      "id": "c7",
+      "text": "Quer os prompts prontos? Comenta a palavra PERFIL que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
