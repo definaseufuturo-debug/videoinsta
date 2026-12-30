@@ -55,5 +55,9 @@
  "DECIDIR": {
   "material": "materiais/2026-12-28-decidir-com-ia.md",
   "direct": "Oi! Aqui estão os prompts prontos pra decidir entre duas opções com IA (tabela de prós e contras): {link}\nA IA ajuda a organizar, mas a decisão final é sua. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "METAS": {
+  "material": "materiais/2026-12-29-metas-2027-com-ia.md",
+  "direct": "Oi! Aqui estão os prompts prontos pra planejar suas metas de 2027 com IA: {link}\nConfira sempre o resultado e, pra metas de saúde ou dinheiro, converse também com um profissional. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
  }
 }
