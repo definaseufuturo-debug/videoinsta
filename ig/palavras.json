@@ -59,5 +59,9 @@
  "METAS": {
   "material": "materiais/2026-12-29-metas-2027-com-ia.md",
   "direct": "Oi! Aqui estão os prompts prontos pra planejar suas metas de 2027 com IA: {link}\nConfira sempre o resultado e, pra metas de saúde ou dinheiro, converse também com um profissional. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "PERFIL": {
+  "material": "materiais/2026-12-30-perfil-com-ia.md",
+  "direct": "Oi! Aqui estão os prompts prontos pra escrever sua apresentação profissional com IA sem parecer robô: {link}\nConfira sempre cada dado antes de publicar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
  }
 }
