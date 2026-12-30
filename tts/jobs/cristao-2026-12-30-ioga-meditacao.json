@@ -1,5 +1,5 @@
 {
-  "status": "pendente",
+  "status": "erro",
   "voice": "a0a26a57cac94ea4918f05a2393b4259",
   "speed": 1.12,
   "model": "s2.1-pro-free",
@@ -29,5 +29,6 @@
       "id": "c6",
       "text": "E você: cristão pode fazer ioga ou meditação? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
     }
-  ]
+  ],
+  "erro": "HTTP 400: {\"message\":\"Model s2.1-pro-free does not support custom prosody speed control (prosody.speed). Omit it to use the default speed (1.0), or use a paid model.\",\"status\":400}"
 }
