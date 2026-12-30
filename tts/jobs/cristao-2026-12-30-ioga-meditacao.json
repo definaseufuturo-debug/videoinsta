@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Cristão pode fazer ioga ou meditação? Ou isso é abrir a porta para outra religião? Sim ou não?"
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim, lembra que a Bíblia manda meditar. Salmo um, dois: o seu prazer está na lei do Senhor, e nela medita de dia e de noite. Isaque saiu ao campo para meditar, em Gênesis vinte e quatro, sessenta e três. E Primeira Timóteo quatro, oito, reconhece que o exercício do corpo tem algum proveito. Para esse lado, alongar o corpo e aquietar a mente é cuidar do templo."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não, abre Primeira Coríntios dez, vinte: as coisas que os gentios sacrificam, sacrificam aos demônios, e não quero que sejais participantes. E Colossenses dois, oito: cuidado com filosofias vãs. Para esse lado, a ioga nasceu como prática religiosa de outra fé, e o corpo e a respiração fazem parte da devoção."
+    },
+    {
+      "id": "c4",
+      "text": "E tem um detalhe que quase ninguém nota. A palavra hebraica de Salmo um e de Josué um, oito, vem de um verbo que dá ideia de murmurar, repetir baixinho. Meditar, na Bíblia, não é esvaziar a mente: é encher a mente com a Palavra. E o Salmo quarenta e seis, dez, diz: aquietai-vos, e sabei que eu sou Deus. O silêncio da Bíblia tem endereço."
+    },
+    {
+      "id": "c5",
+      "text": "Então tem lição para os dois lados. Pergunte: o que eu estou enchendo na minha mente? E esse exercício me aproxima de Deus, ou de outra devoção? Tiago um, cinco: se falta sabedoria, peça a Deus. E Primeira Tessalonicenses cinco, vinte e um: examinai tudo, retende o bem."
+    },
+    {
+      "id": "c6",
+      "text": "E você: cristão pode fazer ioga ou meditação? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
