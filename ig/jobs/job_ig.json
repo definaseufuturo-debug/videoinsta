@@ -9,5 +9,6 @@
   "usuario": "e_cosdafe",
   "host": "graph.facebook.com",
   "media_id": "17967619422251630",
-  "processado_em": "2026-12-30T21:59:35Z"
+  "processado_em": "2026-12-30T21:59:35Z",
+  "nota": "ATENCAO: postado DUAS vezes em @e_cosdafe: media 17967619422251630 (21:59) e 18024986708736767 (22:07, run do mindloop que reprocessou este job). Apagar uma delas no app."
 }
