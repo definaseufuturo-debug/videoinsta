@@ -589,3 +589,4 @@
 - 2026-12-30 11:56 | nada na fila cristao (@e_cosdafe, Tarefa F)
 - 2026-12-30 19:03 | cristao-2026-12-30-ioga-meditacao | cristao | ok 17967619422251630
 - 2026-12-30 19:03 | jil-2026-12-30-bicicleta-guardada | jesusislove | yt 7OEL0O5wPDw
+- 2026-12-30 19:00 | 2026-12-30-perfil-com-ia | agendado | ok 18103963181439981 | yt FfchkXFU3qc (Tarefa A via ig_post.sh + yt_post.sh; job.json reusado sobrescreveu o pedido de 29/12 e o resultado do workflow não salvou por conflito, corrigido à mão; job_ig (ioga @e_cosdafe) foi postado DUAS vezes: 17967619422251630 e 18024986708736767, apagar uma)
