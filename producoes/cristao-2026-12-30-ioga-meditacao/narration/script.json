@@ -1,0 +1,18 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate 19:00 (30/12), 2º [ ] da fila (cinema/terror foi pulado porque repetiria Fp 4:8 + Sl 101:3 dos 2 debates anteriores: música e videogame; fica para outro dia). Sl 1:2 (no seu aviso medita de dia e de noite), Gn 24:63 (Isaque saiu a meditar no campo), 1Tm 4:8 (o exercício corporal para pouco aproveita, mas a piedade para tudo), Sl 46:10 (aquietai-vos e sabei que eu sou Deus), Js 1:8 (meditarás nele dia e noite), 1Co 10:20-21 (o que os gentios sacrificam, sacrificam aos demônios; não podeis beber o cálice do Senhor e o dos demônios), Cl 2:8 (filosofias e vãs sutilezas), Tg 1:5, 1Ts 5:21. O verbo hebraico hagah (Sl 1:2, Js 1:8) tem o sentido de murmurar/ruminar em voz baixa (léxicos hebraicos). Ioga: prática com raízes nas tradições religiosas da Índia. Versículos ARC de memória; 2ª fonte (léxico) de memória, não consultada online. Sem nome de pessoa nem igreja; não fecha a questão.",
+ "say": {},
+ "fish": {"voice": "a0a26a57cac94ea4918f05a2393b4259", "speed": 1.0, "model": "s2.1-pro-free"},
+ "clips": [
+  {"id": "c1", "scene": 1, "minStart": 0.3, "gapAfterPrev": 0, "text": "Cristão pode fazer ioga ou meditação? Ou isso é abrir a porta para outra religião? Sim ou não?"},
+  {"id": "c2", "scene": 2, "minStart": 0, "gapAfterPrev": 0.45, "text": "Quem diz sim, lembra que a Bíblia manda meditar. Salmo um, dois: o seu prazer está na lei do Senhor, e nela medita de dia e de noite. Isaque saiu ao campo para meditar, em Gênesis vinte e quatro, sessenta e três. E Primeira Timóteo quatro, oito, reconhece que o exercício do corpo tem algum proveito. Para esse lado, alongar o corpo e aquietar a mente é cuidar do templo."},
+  {"id": "c3", "scene": 3, "minStart": 0, "gapAfterPrev": 0.45, "text": "Quem diz não, abre Primeira Coríntios dez, vinte: as coisas que os gentios sacrificam, sacrificam aos demônios, e não quero que sejais participantes. E Colossenses dois, oito: cuidado com filosofias vãs. Para esse lado, a ioga nasceu como prática religiosa de outra fé, e o corpo e a respiração fazem parte da devoção."},
+  {"id": "c4", "scene": 4, "minStart": 0, "gapAfterPrev": 0.45, "text": "E tem um detalhe que quase ninguém nota. A palavra hebraica de Salmo um e de Josué um, oito, vem de um verbo que dá ideia de murmurar, repetir baixinho. Meditar, na Bíblia, não é esvaziar a mente: é encher a mente com a Palavra. E o Salmo quarenta e seis, dez, diz: aquietai-vos, e sabei que eu sou Deus. O silêncio da Bíblia tem endereço."},
+  {"id": "c5", "scene": 5, "minStart": 0, "gapAfterPrev": 0.45, "text": "Então tem lição para os dois lados. Pergunte: o que eu estou enchendo na minha mente? E esse exercício me aproxima de Deus, ou de outra devoção? Tiago um, cinco: se falta sabedoria, peça a Deus. E Primeira Tessalonicenses cinco, vinte e um: examinai tudo, retende o bem."},
+  {"id": "c6", "scene": 6, "minStart": 0, "gapAfterPrev": 0.45, "text": "E você: cristão pode fazer ioga ou meditação? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."}
+ ],
+ "tailAfterLastClip": 3.3,
+ "keywords": []
+}
