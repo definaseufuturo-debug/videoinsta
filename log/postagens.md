@@ -582,3 +582,4 @@
 - 2026-12-29 19:00 | 2026-12-29-metas-2027-com-ia | agendado | ok 18385621996246593 | yt Ycl9FAN6yko
 - 2026-12-29 19:02 | cristao-2026-12-29-videogame | cristao | ok 18109129697386077 (postado pelo workflow ig-post; resultado não salvou por conflito de merge, marcado à mão) | jesusislove: nada na fila | NOTA: o job.json anterior (musica-nao-gospel 28/12, status incerto) foi sobrescrito; verificar @e_cosdafe
 - 2026-12-30 00:21 | 2026-12-30-perfil-com-ia | produzido IA na prática (palavra PERFIL) | agendado 19:00 | voz Fish jovem
+- 2026-12-30 02:00 | jil-2026-12-30-colo-que-nao-cabe, jil-2026-12-30-bicicleta-guardada | produção cristã | YouTube JesusIsLove 12:00 e 19:00 produzidos em BONEQUINHOS "MOMENTOS QUE PASSAM" (próximos [ ] da fila; o pôster escuro do prompt está pausado desde 23/11 no calendário), cartão cta jesusislove, na fila jesusislove. Versículos ARA/ARC de memória (Is 66:13, Ec 3:1).
