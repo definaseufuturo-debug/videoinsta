@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate 19:00 (31/12), tema quente de Réveillon (a fila tinha Halloween e orar por mortos, fora de época). Rm 14:5-6 (quem faz caso do dia, para o Senhor o faz), 1Co 10:31 (quer comais, quer bebais... fazei tudo para glória de Deus), Dt 18:10-12 (adivinhador, agoureiro, feiticeiro), Gl 4:10 (guardais dias, meses, tempos e anos), Gn 25:34 (Esaú vende a primogenitura por pão e cozinhado de lentilhas), Sl 20:7 (uns confiam em carros, outros em cavalos, mas nós faremos menção do nome do Senhor), 1Ts 5:21. Versículos ARC de memória, não consultados online; roupa branca, lentilha e sete ondas são tradições populares brasileiras e não aparecem na Bíblia. Sem nome de pessoa nem igreja; não fecha a questão.",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Cristão pode fazer simpatia de Ano Novo? Roupa branca, lentilha, pular sete ondas. É tradição ou é superstição? Sim ou não?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz sim, lembra que vestir branco e comer lentilha é costume cultural, sem poder nenhum. Romanos catorze, cinco e seis: quem faz caso do dia, para o Senhor o faz. E Primeira Coríntios dez, trinta e um: quer comais, quer bebais, fazei tudo para a glória de Deus. Para esse lado, é festa em família, não é ritual."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz não, abre Deuteronômio dezoito, dez a doze: que entre ti não se ache adivinhador, nem agoureiro, nem feiticeiro. E Gálatas quatro, dez: guardais dias, e meses, e tempos, e anos. Para esse lado, quando a roupa ou a lentilha viram promessa de sorte, a confiança sai de Deus e vai para o ritual."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E tem um detalhe que quase ninguém nota. A única lentilha famosa da Bíblia não trouxe sorte nenhuma: Esaú vendeu a primogenitura por um prato de lentilhas, em Gênesis vinte e cinco, trinta e quatro. E a roupa branca e as sete ondas nem aparecem na Bíblia. O que conta é onde está a confiança. Salmo vinte, sete: uns confiam em carros, outros em cavalos, mas nós faremos menção do nome do Senhor."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Então tem lição para os dois lados. Pergunte: eu faço isso por costume, ou eu acho que isso garante o meu ano? Se garante, a confiança está no lugar errado. Se é só festa, vá em paz, mas respeite o irmão que pensa diferente. Primeira Tessalonicenses cinco, vinte e um: examinai tudo, retende o bem."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: cristão pode fazer simpatia de Ano Novo? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 3.3,
+ "keywords": []
+}

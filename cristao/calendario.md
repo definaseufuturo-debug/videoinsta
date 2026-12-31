@@ -70,6 +70,7 @@
 - [x] 29/12 19:00 ("cristao-2026-12-29-videogame", lousa de giz, voz Fish 4, ~78 s com cartões) Cristão pode jogar videogame? (Sl 101:3, Ef 5:16 x Ec 3:1, Fp 4:8; virada 1Co 9:24-25 e 6:12)
 - [ ] Crente pode ir ao cinema e assistir filme de terror? (Fp 4:8 x Sl 101:3)
 - [x] 30/12 19:00 ("cristao-2026-12-30-ioga-meditacao", lousa de giz, voz Fish 4, ~79 s + cartões) Cristão pode fazer yoga ou meditação? (Sl 1:2, Gn 24:63, 1Tm 4:8 x 1Co 10:20-21, Cl 2:8; virada: Js 1:8 e Sl 46:10). Cinema/terror ficou para depois (repetiria Fp 4:8 + Sl 101:3 de música e videogame)
+- [x] 31/12 19:00 ("cristao-2026-12-31-simpatia-ano-novo", lousa de giz, voz Fish 4 1.12x, ~80 s + cartões, tema quente de Réveillon fora da fila) Cristão pode fazer simpatia de Ano Novo? (Rm 14:5-6, 1Co 10:31 x Dt 18:10-12, Gl 4:10; virada Gn 25:34, Sl 20:7)
 - [ ] Cristão pode comemorar o Halloween? (Ef 5:11 x Rm 14:5-6)
 - [ ] Orar por quem morreu adianta? (Hb 9:27, Lc 16:26 x 2Mc 12:45 como leitura católica)
 - [ ] (acrescentar mais temas quando restarem menos de 3)
