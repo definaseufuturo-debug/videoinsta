@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Cristão pode fazer simpatia de Ano Novo? Roupa branca, lentilha, pular sete ondas. É tradição ou é superstição? Sim ou não?"
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim, lembra que vestir branco e comer lentilha é costume cultural, sem poder nenhum. Romanos catorze, cinco e seis: quem faz caso do dia, para o Senhor o faz. E Primeira Coríntios dez, trinta e um: quer comais, quer bebais, fazei tudo para a glória de Deus. Para esse lado, é festa em família, não é ritual."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não, abre Deuteronômio dezoito, dez a doze: que entre ti não se ache adivinhador, nem agoureiro, nem feiticeiro. E Gálatas quatro, dez: guardais dias, e meses, e tempos, e anos. Para esse lado, quando a roupa ou a lentilha viram promessa de sorte, a confiança sai de Deus e vai para o ritual."
+    },
+    {
+      "id": "c4",
+      "text": "E tem um detalhe que quase ninguém nota. A única lentilha famosa da Bíblia não trouxe sorte nenhuma: Esaú vendeu a primogenitura por um prato de lentilhas, em Gênesis vinte e cinco, trinta e quatro. E a roupa branca e as sete ondas nem aparecem na Bíblia. O que conta é onde está a confiança. Salmo vinte, sete: uns confiam em carros, outros em cavalos, mas nós faremos menção do nome do Senhor."
+    },
+    {
+      "id": "c5",
+      "text": "Então tem lição para os dois lados. Pergunte: eu faço isso por costume, ou eu acho que isso garante o meu ano? Se garante, a confiança está no lugar errado. Se é só festa, vá em paz, mas respeite o irmão que pensa diferente. Primeira Tessalonicenses cinco, vinte e um: examinai tudo, retende o bem."
+    },
+    {
+      "id": "c6",
+      "text": "E você: cristão pode fazer simpatia de Ano Novo? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
