@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Você pede para a i á revisar seu texto e ela muda tudo? Dá para corrigir sem perder o seu jeito de escrever. Três passos. Veja."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: diga o que não pode mudar. O seu vocabulário, o seu tom e o sentido de cada frase."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: peça só os apontamentos. Erro de português, frase confusa e repetição, em uma lista, sem reescrever o texto."
+    },
+    {
+      "id": "c4",
+      "text": "Passo três: você decide. Aceite o que fizer sentido, ignore o resto e peça uma nova checagem só do que mudou."
+    },
+    {
+      "id": "c5",
+      "text": "Olha a diferença. Antes: a i á reescreve tudo e o texto vira de outra pessoa. Depois: só o necessário muda e a voz continua sua."
+    },
+    {
+      "id": "c6",
+      "text": "Um erro comum: pedir melhore meu texto. Isso dá carta branca para a i á reescrever. Seja específico no que revisar."
+    },
+    {
+      "id": "c7",
+      "text": "Quer os prompts prontos? Comenta a palavra REVISAR que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
