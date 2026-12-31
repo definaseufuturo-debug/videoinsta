@@ -16,7 +16,10 @@
 - [x] Como a IA ajuda a decidir entre duas opções: tabela de prós e contras (palavra: DECIDIR) (produzido 28/12)
 - [x] Como usar IA para planejar metas de 2027 em 4 passos (palavra: METAS; produzido 29/12)
 - [x] Como usar IA para escrever uma mensagem de LinkedIn/apresentação profissional sem parecer robô (palavra: PERFIL; produzido 30/12)
-- [ ] Como pedir à IA para revisar seu texto sem perder o seu jeito de escrever (palavra: REVISAR)
+- [x] Como pedir à IA para revisar seu texto sem perder o seu jeito de escrever (palavra: REVISAR; produzido 31/12)
+- [ ] Como usar IA para resumir uma reunião ou aula em ata com tarefas (palavra: ATA)
+- [ ] Como pedir à IA para montar um cardápio e lista de compras da semana (palavra: CARDAPIO)
+- [ ] Como usar IA para treinar uma conversa difícil antes dela acontecer (palavra: ENSAIO)
 
 ## ⚡ MODO DEBATE (desde 18/11/2026, decisão do Jonas: "zero comentário, zero compartilhamento, tá tudo informativo")
 **Vale por cima dos pilares abaixo.** A Mindloop vira **"o assunto que divide o Brasil, explicado com dados"**: todo dia 1 tema ATUAL ou POLÊMICO, que faz a pessoa tomar partido. Mapas, gráficos e números continuam, mas agora são a munição de cada lado do debate, não uma aula.
