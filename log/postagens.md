@@ -595,3 +595,6 @@
 - 2026-12-31 02:15 | cristao-2026-12-31-simpatia-ano-novo | produção cristã | IG 19:00 produzido (debate 'simpatia de Ano Novo', lousa de giz, Fish voz 4 + atempo 1.12, ~80 s + cartões), na fila p/ 19:00; tema quente de Réveillon em vez da fila (Halloween/orar por mortos fora de época). Hoje é quinta (prompt pedia MAPA) mas o modo debate do CLAUDE.md manda no 19:00. Versículos ARC de memória.
 - 2026-12-31 06:53 | cristao-2026-12-31-ana-orou-pelo-filho | cristao | ok 18118623515241332
 - 2026-12-31 11:52 | cristao-2026-12-31-mega-virada | cristao (pedido do Jonas, debate fora da fila, postado agora) | ok 18035487947874878 | ~49 s + CTA, abaixo dos 60-80 s do formato; lousa de giz SIM x NÃO, voz Fish 4
+- 2026-12-31 11:52 | cristao-2026-12-31-mega-virada | cristao | ok 18035487947874878 (publicado antes desta rodada)
+- 2026-12-31 14:53 | cristao-2026-12-31-mega-virada | cristao | DUPLICATA: a rodada da tarefa F reenviou o mesmo Reel por engano (job_ig) e postou de novo, media 18148858354717964; o job_mega reexecutado também postou, media 18020893871979136. Ou seja, 3 cópias no @e_cosdafe. Jonas precisa apagar 2 no app. Jobs marcados como postado para não repetir; fila marcada.
+- 2026-12-31 15:20 | jil-2026-12-31-desenho-geladeira | jesusislove | yt AbVX9CcQIqA (1ª tentativa erro: canal errado no argumento, sem postar)
