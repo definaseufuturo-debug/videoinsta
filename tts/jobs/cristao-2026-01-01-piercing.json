@@ -1,0 +1,41 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Cristão pode colocar piercing? Essa pergunta divide a igreja."
+    },
+    {
+      "id": "c2",
+      "text": "A Bíblia não tem nenhum versículo sobre piercing. Mas tem um caso de furar a orelha."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz que sim: não existe mandamento sobre piercing. Romanos, catorze, vinte e dois: tem a tua fé só para ti, diante de Deus."
+    },
+    {
+      "id": "c4",
+      "text": "Quem diz que não: o vosso corpo é santuário do Espírito Santo. Primeira Coríntios, seis, dezenove."
+    },
+    {
+      "id": "c5",
+      "text": "Uma pausa rápida. Noventa e nove por cento de quem vê esses vídeos não segue a gente. Se você curte debate da fé, segue a arroba e cosdafe. Agora, voltando ao assunto."
+    },
+    {
+      "id": "c6",
+      "text": "Repara no detalhe. Em Êxodo, vinte e um, seis, furar a orelha era a marca do servo que decidia ficar com o senhor. E Levítico, dezenove, vinte e oito, proibia marcas por causa dos mortos, um costume pagão."
+    },
+    {
+      "id": "c7",
+      "text": "A pergunta não é só se o piercing é pecado. Pergunte: isso mostra Deus ou mostra a mim? Primeira Coríntios, dez, trinta e um: fazei tudo para a glória de Deus."
+    },
+    {
+      "id": "c8",
+      "text": "E você: sim ou não? Comenta com a sua resposta e o versículo. Marca quem vai discordar."
+    }
+  ]
+}
