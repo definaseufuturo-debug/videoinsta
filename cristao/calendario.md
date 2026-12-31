@@ -1,5 +1,8 @@
 # Calendário do perfil cristão @e_cosdafe
 
+## FONTE DOS DEBATES A PARTIR DE 31/12/2026 (pedido do Jonas): LISTA OFICIAL
+Os próximos temas do DEBATE DA FÉ (19:00, e 07:00 quando for debate) saem de `cristao/lista-cristao-pode.md` (90 temas, por categoria). Pegue o próximo `[ ]` da lista (sem repetir os `[x]`, e sem repetir temas já cobertos nas filas abaixo). Formato, lousa de giz, voz 4 e regras de debate continuam os mesmos.
+
 ## NOVO ESTILO @e_cosdafe (piloto 25/11/2026, aguarda aprovação do Jonas; não entra na fila até ele aprovar)
 **Pedido do Jonas:** assuntos profundos, nada superficial que criança já sabe. Ideias, pensamentos, explicações de textos bíblicos, doutrinas e curiosidades não convencionais, com animação forte: personagens, mapas, dados e gráficos. Narração, 30 a 45 s. CTA pedindo comentário e marcação, como no debate.
 - **Estrutura (7 cenas):** 1) gancho com pergunta que divide, 2) dado em gráfico ou linha do tempo, 3) personagem/contexto, 4) virada com o detalhe do texto ou do original, 5) cartão do versículo com a palavra-chave destacada, 6) duas leituras lado a lado (sem nome de pessoa nem igreja), 7) CTA: "SIM ou NÃO? Comenta e marca quem vai discordar" + "segue".
