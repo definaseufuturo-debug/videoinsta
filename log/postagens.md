@@ -598,3 +598,4 @@
 - 2026-12-31 11:52 | cristao-2026-12-31-mega-virada | cristao | ok 18035487947874878 (publicado antes desta rodada)
 - 2026-12-31 14:53 | cristao-2026-12-31-mega-virada | cristao | DUPLICATA: a rodada da tarefa F reenviou o mesmo Reel por engano (job_ig) e postou de novo, media 18148858354717964; o job_mega reexecutado também postou, media 18020893871979136. Ou seja, 3 cópias no @e_cosdafe. Jonas precisa apagar 2 no app. Jobs marcados como postado para não repetir; fila marcada.
 - 2026-12-31 15:20 | jil-2026-12-31-desenho-geladeira | jesusislove | yt AbVX9CcQIqA (1ª tentativa erro: canal errado no argumento, sem postar)
+- 2026-12-31 18:58 | 2026-12-31-revisar-com-ia | agendado (19:00) | ok 18086521934744850 | yt 5soO3sHXoJM
