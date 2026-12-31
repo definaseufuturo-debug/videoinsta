@@ -1,0 +1,41 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "A Mega da Virada pode pagar um bilhão de reais. Cristão pode jogar?"
+    },
+    {
+      "id": "c2",
+      "text": "O sorteio é amanhã, primeiro de janeiro, às onze da manhã. Uma aposta de seis reais tem uma chance de uma em cinquenta milhões."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz que sim: jogar não é pecado em si. Paulo escreveu: todas as coisas me são lícitas, mas nem todas convêm."
+    },
+    {
+      "id": "c4",
+      "text": "Quem diz que não: o amor do dinheiro é a raiz de todos os males. Primeira Timóteo, seis e dez."
+    },
+    {
+      "id": "c5",
+      "text": "Uma pausa rápida. Noventa e nove por cento de quem vê esses vídeos não segue a gente. Se você curte debate da fé, segue a arroba e cosdafe. Agora, voltando ao assunto."
+    },
+    {
+      "id": "c6",
+      "text": "Repara no detalhe. Provérbios treze e onze diz que riqueza de vaidade diminui, mas a que se ajunta com trabalho aumenta. O problema não é a loteria. É onde você põe a esperança."
+    },
+    {
+      "id": "c7",
+      "text": "Antes de apostar, pergunte: eu conseguiria perder esse valor sem prejudicar minha família? Se o jogo virou vício, buscar ajuda não é falta de fé."
+    },
+    {
+      "id": "c8",
+      "text": "E você: sim ou não? Comenta com a sua resposta e o versículo. Marca quem vai discordar."
+    }
+  ]
+}
