@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate 19:00 (01/01/2027), próximo da lista-cristao-pode.md (#3 pintar o cabelo). 1Sm 16:7 (o homem olha o exterior, o Senhor o coração), Rt 3:3 (lava-te, unge-te, veste os teus vestidos), 1Pe 3:3-4 (adorno não seja o exterior, no frisado dos cabelos... o homem encoberto do coração), Mt 5:36 (no contexto de juramento: não jures pela tua cabeça, não podes tornar um cabelo branco ou preto), Pv 16:31 (cãs são coroa de honra). Versículos ARC de memória, não consultados online. Sem nome de pessoa nem igreja; não fecha a questão.",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Cristão pode pintar o cabelo? Loiro, preto, ou só esconder os fios brancos. É vaidade ou é só cuidado? Sim ou não?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz sim, lembra que Deus não olha a tintura. Primeiro Samuel dezesseis, sete: o homem olha para o exterior, mas o Senhor olha para o coração. E em Rute três, três, Noemi manda Rute: lava-te, unge-te e veste os teus vestidos. Cuidar da aparência, para esse lado, não é pecado, é zelo."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz não, abre Primeira Pedro três, três e quatro: o vosso adorno não seja o exterior, no frisado dos cabelos. E Mateus cinco, trinta e seis: não podes tornar um só cabelo branco ou preto. Para esse lado, mudar a cor é querer corrigir o que Deus fez, e a vaidade pode tomar o lugar do coração."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E tem um detalhe que pouca gente nota. Mateus cinco, trinta e seis está no meio de um ensino sobre juramento: Jesus diz para não jurar pela cabeça, porque você não controla nem a cor de um fio. Ele não está falando de tintura. E Pedro, no mesmo verso, também fala de ouro e de roupas, e ninguém proíbe roupa. O ponto dele é a prioridade: o coração primeiro. E Provérbios dezesseis, trinta e um diz que as cãs são coroa de honra."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Então a pergunta honesta é outra. Eu pinto para cuidar de mim, ou para esconder quem eu sou, ou para ser aceito? Se o espelho manda mais que o coração, vale rever. Se é só cuidado, vá em paz, sem julgar quem não pinta, e sem julgar quem pinta. Primeiro Samuel dezesseis, sete."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: cristão pode pintar o cabelo? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 3.3,
+ "keywords": []
+}

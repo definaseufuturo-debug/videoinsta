@@ -5,7 +5,7 @@ Fonte dos temas dos próximos debates do @e_cosdafe (formato DEBATE DA FÉ, SIM 
 ## APARÊNCIA E VAIDADE
 - [ ] 1. Cristão pode fazer tatuagem? (já coberto: 22/11)
 - [ ] 2. Cristão pode colocar piercing?
-- [ ] 3. Cristão pode pintar o cabelo?
+- [x] 3. Cristão pode pintar o cabelo? (01/01 19:00, cristao-2027-01-01-pintar-cabelo)
 - [ ] 4. Cristão pode usar maquiagem?
 - [ ] 5. Cristã pode usar calça comprida? (já coberto: 07/12)
 - [ ] 6. Cristã pode cortar o cabelo?
