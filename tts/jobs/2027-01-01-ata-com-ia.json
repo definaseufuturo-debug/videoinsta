@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "b1cab1f57b8d41aeb225d7d8bafc0806",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Reunião de uma hora e ninguém lembra o que ficou combinado? A i á transforma suas anotações em uma ata com tarefas em poucos minutos. Três passos. Veja."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: cole suas anotações ou a transcrição e peça um formato fixo. Decisões, tarefas com responsável e prazo, e dúvidas em aberto."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: proíba a i á de inventar. Se faltar responsável ou prazo, ela escreve não definido, em vez de chutar."
+    },
+    {
+      "id": "c4",
+      "text": "Passo três: você confere. Compare a ata com as suas anotações e corrija o que estiver errado antes de enviar para o grupo."
+    },
+    {
+      "id": "c5",
+      "text": "Olha a diferença. Antes: um bloco de anotações bagunçadas. Depois: decisões, tarefas com nome e prazo, e o que ficou em aberto."
+    },
+    {
+      "id": "c6",
+      "text": "Um erro comum: mandar a ata sem ler. A i á pode trocar um nome ou um prazo. E não cole dados confidenciais da empresa."
+    },
+    {
+      "id": "c7",
+      "text": "Quer o prompt pronto da ata? Comenta a palavra ATA que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
