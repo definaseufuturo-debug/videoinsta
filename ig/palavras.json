@@ -63,5 +63,9 @@
  "PERFIL": {
   "material": "materiais/2026-12-30-perfil-com-ia.md",
   "direct": "Oi! Aqui estão os prompts prontos pra escrever sua apresentação profissional com IA sem parecer robô: {link}\nConfira sempre cada dado antes de publicar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "REVISAR": {
+  "material": "materiais/2026-12-31-revisar-com-ia.md",
+  "direct": "Oi! Aqui estão os prompts prontos pra revisar seu texto com IA sem perder o seu jeito de escrever: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
  }
 }
