@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Cristão pode pintar o cabelo? Loiro, preto, ou só esconder os fios brancos. É vaidade ou é só cuidado? Sim ou não?"
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim, lembra que Deus não olha a tintura. Primeiro Samuel dezesseis, sete: o homem olha para o exterior, mas o Senhor olha para o coração. E em Rute três, três, Noemi manda Rute: lava-te, unge-te e veste os teus vestidos. Cuidar da aparência, para esse lado, não é pecado, é zelo."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não, abre Primeira Pedro três, três e quatro: o vosso adorno não seja o exterior, no frisado dos cabelos. E Mateus cinco, trinta e seis: não podes tornar um só cabelo branco ou preto. Para esse lado, mudar a cor é querer corrigir o que Deus fez, e a vaidade pode tomar o lugar do coração."
+    },
+    {
+      "id": "c4",
+      "text": "E tem um detalhe que pouca gente nota. Mateus cinco, trinta e seis está no meio de um ensino sobre juramento: Jesus diz para não jurar pela cabeça, porque você não controla nem a cor de um fio. Ele não está falando de tintura. E Pedro, no mesmo verso, também fala de ouro e de roupas, e ninguém proíbe roupa. O ponto dele é a prioridade: o coração primeiro. E Provérbios dezesseis, trinta e um diz que as cãs são coroa de honra."
+    },
+    {
+      "id": "c5",
+      "text": "Então a pergunta honesta é outra. Eu pinto para cuidar de mim, ou para esconder quem eu sou, ou para ser aceito? Se o espelho manda mais que o coração, vale rever. Se é só cuidado, vá em paz, sem julgar quem não pinta, e sem julgar quem pinta. Primeiro Samuel dezesseis, sete."
+    },
+    {
+      "id": "c6",
+      "text": "E você: cristão pode pintar o cabelo? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
