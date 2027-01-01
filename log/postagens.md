@@ -602,3 +602,4 @@
 - 2026-12-31 19:19 | cristao-2026-01-01-piercing | cristao (tarefa F) | ok 17984988200924683 (resultado do workflow salvo à mão: o commit automático falhou por conflito em ig/jobs/job.json)
 - 2026-12-31 19:19 | jil-2026-12-31-oracao-antes-de-dormir | jesusislove (tarefa G) | yt VOS2InGu8yo
 - 2026-12-31 19:19 | ALERTA | a execução do workflow ig-post às 22:02 UTC publicou de novo job.json (revisar-com-ia, media 18086718578739869), duplicata da postagem 18086521934744850 do @mindloop_u. Jonas precisa apagar 1 no app. Causa provável: job.json pendente reenviado por outra rodada.
+- 2027-01-01 00:25 | 2027-01-01-ata-com-ia | produzido (IA na prática, palavra ATA) | na fila p/ 19:00 | voz Fish jovem
