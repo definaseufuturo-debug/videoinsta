@@ -609,3 +609,5 @@
 - 2027-01-01 11:53 | cristao-2027-01-01-menino-dos-paes | cristao | ok 17919509820560396
 - 2027-01-01 11:53 | jil-2027-01-01-abraco-rodoviaria | jesusislove | yt QZaGfot_598
 - 2027-01-01 21:51 | 2027-01-01-ata-com-ia | agendado | ok 17964331704020866 | yt VkFj6fFYnBM
+- 2027-01-01 18:53 | cristao-2027-01-01-pintar-cabelo | cristao | ok 18295029127295311 (ig-post rodou às 21:53 UTC; o commit do resultado deu conflito no Actions, então o registro foi feito aqui)
+- 2027-01-01 21:51 | 2027-01-01-ata-com-ia | mindloop | ATENÇÃO: postado de novo pelo ig-post às 22:04 UTC (ok 18117227900179430) porque o commit do resultado falhou no Actions (conflito de rebase); o job ficou 'pendente' no repo. Duplicata no @mindloop_u, verificar.
