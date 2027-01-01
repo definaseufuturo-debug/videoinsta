@@ -606,3 +606,5 @@
 - 2027-01-01 01:55 | jil-2027-01-01-abraco-rodoviaria, jil-2027-01-01-castelo-de-areia, cristao-2027-01-01-pintar-cabelo | produção cristã | YT JesusIsLove 12:00 (abraço na rodoviária) e 19:00 (castelo de areia) em BONEQUINHOS 'MOMENTOS QUE PASSAM' (próximos [ ] da fila; "A geladeira" e "Ele ainda precisa ouvir você orar" pulados por repetirem 31/12; o pôster escuro do prompt segue pausado no calendário); IG 19:00 debate 'pintar o cabelo' (#3 da lista-cristao-pode, lousa de giz, Fish voz 4 + atempo 1.12, ~85 s com cartões). IG 07:00 (menino-dos-paes) já estava na fila; hoje é sexta (prompt pedia ESTUDO) mas o modo debate manda no 19:00. Versículos ARC de memória.
 - 2027-01-01 06:53 | cristao-2026-12-31-simpatia-ano-novo | cristao | ok 18094180601704234 (backlog da fila, 31/12 19:00)
 - 2027-01-01 06:53 | jesusislove | nada (proximo Short 12:00 ainda não venceu)
+- 2027-01-01 11:53 | cristao-2027-01-01-menino-dos-paes | cristao | ok 17919509820560396
+- 2027-01-01 11:53 | jil-2027-01-01-abraco-rodoviaria | jesusislove | yt QZaGfot_598
