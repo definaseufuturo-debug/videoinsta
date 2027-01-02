@@ -1,0 +1,37 @@
+{
+  "status": "pendente",
+  "voice": "c9d3da0bdf61417d929dc67966e4befe",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Toda semana a mesma dúvida: o que vai ter pra comer? A i á monta o cardápio e a lista de compras em poucos minutos. Três passos. Veja."
+    },
+    {
+      "id": "c2",
+      "text": "Passo um: conte a sua realidade. Quantas pessoas, o orçamento da semana, o que não pode faltar e o que ninguém come."
+    },
+    {
+      "id": "c3",
+      "text": "Passo dois: peça o cardápio de segunda a domingo, usando os mesmos ingredientes em mais de uma refeição, para não desperdiçar."
+    },
+    {
+      "id": "c4",
+      "text": "Passo três: peça a lista de compras separada por seção. Hortifrúti, açougue, mercearia. E diga o que você já tem em casa, para riscar."
+    },
+    {
+      "id": "c5",
+      "text": "Olha a diferença. Antes: ir ao mercado sem plano e comprar o que aparece. Depois: uma lista por seção, só com o que vai usar."
+    },
+    {
+      "id": "c6",
+      "text": "Um erro comum: aceitar tudo sem conferir. A i á pode esquecer uma alergia ou errar a quantidade, e o preço é só estimativa. Para dieta de saúde, fale com um nutricionista."
+    },
+    {
+      "id": "c7",
+      "text": "Quer o prompt pronto do cardápio? Comenta a palavra CARDÁPIO que eu te mando de graça. E segue a @mindloop_u."
+    }
+  ]
+}
