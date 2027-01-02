@@ -614,3 +614,5 @@
 - 2027-01-01 19:08 | jil-2027-01-01-castelo-de-areia | jesusislove | yt GybBqYYoAeY
 - 2027-01-02 00:25 | 2027-01-02-cardapio-com-ia | produzido (IA na prática, palavra CARDAPIO) | na fila p/ 20:00 | voz Fish masculina (atempo 1.25, free model sem speed)
 - 2027-01-02 01:58 | produzido (tarefa E cristão) | IG 07:00 já estava na fila (filhos-sao-heranca); CALENDÁRIO/CLAUDE.md prevalecem sobre o prompt (pôster escuro está pausado desde 23/11): YT 12:00 jil-2027-01-02-pipa-do-vovo e 19:00 jil-2027-01-02-primeira-noite-fora (bonequinhos, MOMENTOS QUE PASSAM); IG 19:00 cristao-2027-01-02-danca (debate, lousa de giz, voz Fish 4, 91 s + cartões) | todos na fila
+- 2027-01-02 06:57 | cristao-2027-01-02-filhos-sao-heranca | cristao | ok 17986540884138185
+- 2027-01-02 06:57 | nada nas filas (jesusislove: proximo vazio)
