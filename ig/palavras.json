@@ -67,5 +67,9 @@
  "REVISAR": {
   "material": "materiais/2026-12-31-revisar-com-ia.md",
   "direct": "Oi! Aqui estão os prompts prontos pra revisar seu texto com IA sem perder o seu jeito de escrever: {link}\nConfira sempre o resultado antes de usar. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
+ },
+ "ATA": {
+  "material": "materiais/2027-01-01-ata-com-ia.md",
+  "direct": "Oi! Aqui estão os prompts prontos pra transformar reunião ou aula em ata com tarefas: {link}\nConfira sempre o resultado antes de usar e não cole dados confidenciais. Segue a @mindloop_u: todo dia um jeito prático de usar IA!"
  }
 }
