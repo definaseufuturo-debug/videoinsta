@@ -1,0 +1,58 @@
+{
+ "voice": "pm_alex",
+ "speed": 1.1,
+ "lang": "pt-br",
+ "_comment": "Debate 19:00 (02/01), lista oficial #28 'Cristão pode dançar?'. Êx 15:20 (Miriã, tamboril e danças), 2Sm 6:14 (Davi dançava com todas as suas forças diante do Senhor), Sl 149:3 (louvem o seu nome com danças), Mc 6:22-25 (filha de Herodias dançou e agradou a Herodes; pedido da cabeça de João Batista), Rm 13:13 (andemos honestamente, não em dissoluções), 1Co 6:12 (tudo me é lícito, mas nem tudo convém), Lc 15:25 (o filho mais velho ouviu a música e as danças), Ec 3:4 (tempo de prantear e tempo de dançar), Rm 14:5 (cada um esteja inteiramente seguro no seu ânimo). Versículos ARC de memória, não consultados online. Sem nome de pessoa atual nem igreja; não fecha a questão.",
+ "say": {},
+ "fish": {
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "scene": 1,
+   "minStart": 0.3,
+   "gapAfterPrev": 0,
+   "text": "Cristão pode dançar? Tem gente que diz que dança é coisa do mundo. Outros dançam no louvor. Sim ou não?"
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz sim, lembra que a Bíblia está cheia de dança. Êxodo quinze, vinte: Miriã pegou um tamboril, e todas as mulheres saíram atrás dela com danças. Segunda Samuel seis, catorze: Davi dançava com todas as suas forças diante do Senhor. E o Salmo cento e quarenta e nove, três: louvem o nome dele com danças. Para esse lado, dançar pode ser alegria e gratidão."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Quem diz não, lembra que a Bíblia também mostra uma dança que terminou mal. Em Marcos seis, a filha de Herodias dançou, agradou ao rei, e o prêmio foi a cabeça de João Batista. E Romanos treze, treze manda andar honestamente, não em dissoluções. E Primeira Coríntios seis, doze: tudo me é lícito, mas nem tudo convém. Para esse lado, depende do lugar, da música e do que a dança desperta."
+  },
+  {
+   "id": "c4",
+   "scene": 4,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E tem um detalhe que quase ninguém nota. Na parábola do filho pródigo, Lucas quinze, vinte e cinco, o irmão mais velho chega do campo e ouve a música e as danças: era a festa do perdão na casa do pai. A dança de Herodes e a de Davi são o mesmo movimento com corações diferentes. Eclesiastes três, quatro: tempo de prantear, e tempo de dançar."
+  },
+  {
+   "id": "c5",
+   "scene": 5,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "Então tem lição para os dois lados. Pergunte: essa dança me leva a agradecer a Deus, ou a buscar aplauso? Dançar na alegria de uma festa em família é uma coisa. Uma dança que me faz tropeçar é outra. Romanos catorze, cinco: cada um esteja inteiramente seguro no seu ânimo. E respeite o irmão que pensa diferente."
+  },
+  {
+   "id": "c6",
+   "scene": 6,
+   "minStart": 0,
+   "gapAfterPrev": 0.45,
+   "text": "E você: cristão pode dançar? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+  }
+ ],
+ "tailAfterLastClip": 3.3,
+ "keywords": []
+}
