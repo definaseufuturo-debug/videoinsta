@@ -613,3 +613,4 @@
 - 2027-01-01 21:51 | 2027-01-01-ata-com-ia | mindloop | ATENÇÃO: postado de novo pelo ig-post às 22:04 UTC (ok 18117227900179430) porque o commit do resultado falhou no Actions (conflito de rebase); o job ficou 'pendente' no repo. Duplicata no @mindloop_u, verificar.
 - 2027-01-01 19:08 | jil-2027-01-01-castelo-de-areia | jesusislove | yt GybBqYYoAeY
 - 2027-01-02 00:25 | 2027-01-02-cardapio-com-ia | produzido (IA na prática, palavra CARDAPIO) | na fila p/ 20:00 | voz Fish masculina (atempo 1.25, free model sem speed)
+- 2027-01-02 01:58 | produzido (tarefa E cristão) | IG 07:00 já estava na fila (filhos-sao-heranca); CALENDÁRIO/CLAUDE.md prevalecem sobre o prompt (pôster escuro está pausado desde 23/11): YT 12:00 jil-2027-01-02-pipa-do-vovo e 19:00 jil-2027-01-02-primeira-noite-fora (bonequinhos, MOMENTOS QUE PASSAM); IG 19:00 cristao-2027-01-02-danca (debate, lousa de giz, voz Fish 4, 91 s + cartões) | todos na fila

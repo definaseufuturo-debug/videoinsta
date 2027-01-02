@@ -208,7 +208,7 @@
     shakes.push(s3.cab);
     function scene1(t) {
       txt('CRISTÃO PODE', 540, 200, 96, { color: CHALK, scale: outBack(prog(t, 0.02, 0.35)), stroke: 14 });
-      txt('DANÇAR?', 540, 400, 190, { color: GOLD, scale: outBack(prog(t, 0.1, 0.5)), rot: -0.02, stroke: 20 });
+      txt('DANÇAR?', 540, 400, 170, { color: GOLD, scale: outBack(prog(t, 0.1, 0.5)), rot: -0.02, stroke: 20 });
       man({ x: 230, s: 2.2, pose: DANCE(t), mood: 'smile' }); woman({ x: 850, s: 2.0, dir: -1, pose: DANCE(t, 1.5), mood: 'smile' });
       floatNotes(t, 0.6, 6, [GOLD, BLUE, PINK]);
       label('DANÇA É COISA DO MUNDO?', 540, 1300, 50, RED, t, s1.mun); label('OU É LOUVOR?', 540, 1400, 60, GOLD, t, s1.lou); label('SIM OU NÃO?', 540, 1500, 70, CHALK, t, s1.sm);
@@ -219,15 +219,15 @@
       woman({ x: 120, s: 1.2, pose: DANCE(t, 2), mood: 'smile', a: 0.8 });
       const kg = king({ x: 780, s: 2.1, pose: DANCE(t, 0.7), mood: 'smile' });
       floatNotes(t, s2.mir, 5, [GOLD, PINK]);
-      label('MIRIÃ: TAMBORIL E DANÇAS', 540, 1240, 48, GOLD, t, s2.mir); label('DAVI: COM TODAS AS FORÇAS', 540, 1330, 48, GOLD, t, s2.dav);
-      label('SL 149:3: LOUVEM COM DANÇAS', 540, 1420, 44, CHALK, t, s2.sal); label('ALEGRIA E GRATIDÃO', 540, 1510, 56, GOLD, t, s2.ale);
+      label('MIRIÃ: TAMBORIL E DANÇAS', 540, 1385, 48, GOLD, t, s2.mir); label('DAVI: COM TODAS AS FORÇAS', 540, 1460, 48, GOLD, t, s2.dav);
+      label('SL 149:3: LOUVEM COM DANÇAS', 540, 1535, 44, CHALK, t, s2.sal); label('ALEGRIA E GRATIDÃO', 540, 1610, 56, GOLD, t, s2.ale);
     }
     function scene3(t) {
       write('LADO NÃO: MC 6:22-25, RM 13:13, 1CO 6:12', 540, 190, 38, sm(t, B[2] + 0.2, B[2] + 1.0, x => x), { color: RED, stroke: 10 });
       woman({ x: 230, s: 2.0, pose: t < s3.cab ? DANCE(t) : IDLE, mood: t < s3.cab ? 'smile' : 'sad' }); king({ x: 800, s: 2.1, dir: -1, pose: IDLE, mood: t < s3.cab ? 'smile' : 'shock' });
       if (t > s3.cab) { cross(540, 640, 110, sm(t, s3.cab, s3.cab + 0.6), RED); bolt(540, 420, 1.6, sm(t, s3.cab, s3.cab + 0.3)); }
-      label('A FILHA DE HERODIAS DANÇOU E AGRADOU', 540, 1240, 38, RED, t, s3.her); label('O PRÊMIO: UM PEDIDO TERRÍVEL', 540, 1330, 46, RED, t, s3.cab);
-      label('RM 13:13 — NÃO EM DISSOLUÇÕES', 540, 1420, 42, CHALK, t, s3.rom); label('NEM TUDO CONVÉM (1CO 6:12)', 540, 1510, 52, RED, t, s3.con);
+      label('A FILHA DE HERODIAS DANÇOU E AGRADOU', 540, 1385, 38, RED, t, s3.her); label('O PRÊMIO: UM PEDIDO TERRÍVEL', 540, 1460, 46, RED, t, s3.cab);
+      label('RM 13:13 — NÃO EM DISSOLUÇÕES', 540, 1535, 42, CHALK, t, s3.rom); label('NEM TUDO CONVÉM (1CO 6:12)', 540, 1610, 52, RED, t, s3.con);
     }
     function scene4(t) {
       write('O DETALHE: LC 15:25 E EC 3:4', 540, 190, 52, sm(t, B[3] + 0.2, B[3] + 1.0, x => x), { color: GOLD, stroke: 10 });
@@ -235,15 +235,15 @@
       const wk = Math.min(1, prog(t, s4.det, s4.mus)); const bx = lerp(-60, 170, sm(t, s4.det, s4.mus + 0.2, x => x));
       if (wk < 1 || t < s4.mus + 0.2) { const wp = walkP(t); man({ x: bx, s: 1.9, pose: wp, mood: 'sad' }); } else man({ x: 170, s: 1.9, pose: IDLE, mood: 'shock' });
       if (t > s4.mus) { woman({ x: 460, y: GROUND, s: 1.5, pose: DANCE(t), mood: 'smile' }); king({ x: 930, s: 1.7, dir: -1, pose: DANCE(t, 1), nocrown: true, mood: 'smile' }); floatNotes(t, s4.mus, 6, [GOLD, GREEN]); }
-      label('O IRMÃO OUVE MÚSICA E DANÇAS', 540, 1240, 46, GOLD, t, s4.mus); label('É A FESTA DO PERDÃO NA CASA DO PAI', 540, 1330, 38, CHALK, t, s4.per);
-      label('MESMO MOVIMENTO, CORAÇÕES DIFERENTES', 540, 1430, 38, GOLD, t, s4.ecl - 1.2); label('TEMPO DE DANÇAR (EC 3:4)', 540, 1520, 52, GOLD, t, s4.dan);
+      label('O IRMÃO OUVE MÚSICA E DANÇAS', 540, 1385, 46, GOLD, t, s4.mus); label('É A FESTA DO PERDÃO NA CASA DO PAI', 540, 1460, 38, CHALK, t, s4.per);
+      label('MESMO MOVIMENTO, CORAÇÕES DIFERENTES', 540, 1535, 38, GOLD, t, s4.ecl - 1.2); label('TEMPO DE DANÇAR (EC 3:4)', 540, 1610, 52, GOLD, t, s4.dan);
     }
     function scene5(t) {
       write('UMA LIÇÃO PARA OS DOIS LADOS', 540, 190, 56, sm(t, B[4] + 0.2, B[4] + 1.0, x => x), { color: GOLD, stroke: 10 });
       man({ x: 250, s: 2.0, pose: point, mood: 'smile' });
       scales(760, 780, 1, t < s5.apl ? -0.5 : 0.5);
-      label('DANÇA QUE AGRADECE A DEUS?', 540, 1300, 46, GOLD, t, s5.agr); label('OU QUE BUSCA APLAUSO?', 540, 1390, 50, RED, t, s5.apl);
-      label('RM 14:5: SEGURO NO SEU ÂNIMO', 540, 1480, 42, CHALK, t, s5.rom); label('RESPEITE QUEM PENSA DIFERENTE', 540, 1560, 44, GOLD, t, s5.res);
+      label('DANÇA QUE AGRADECE A DEUS?', 540, 1385, 46, GOLD, t, s5.agr); label('OU QUE BUSCA APLAUSO?', 540, 1460, 50, RED, t, s5.apl);
+      label('RM 14:5: SEGURO NO SEU ÂNIMO', 540, 1535, 42, CHALK, t, s5.rom); label('RESPEITE QUEM PENSA DIFERENTE', 540, 1610, 44, GOLD, t, s5.res);
     }
     function scene6(t) { sceneCTA(t, s6, B[5], 'SIM', 'NÃO', 'É LOUVOR', 'É CUIDADO', 120); }
     cue(0.2, 'impact', { gain: 0.7 }); cue(0.6, 'reveal'); cue(s1.mun, 'pop'); cue(s1.lou, 'pop'); cue(B[1], 'swoosh'); cue(s2.mir, 'pop'); cue(s2.dav, 'pop'); cue(s2.sal, 'pop'); cue(s2.ale, 'success', { gain: 0.5 });

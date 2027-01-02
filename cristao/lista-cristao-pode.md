@@ -32,7 +32,7 @@ Fonte dos temas dos próximos debates do @e_cosdafe (formato DEBATE DA FÉ, SIM 
 - [ ] 25. Cristão pode assistir futebol?
 - [~] 26. Cristão pode jogar na loteria? (já coberto: 04/12 loteria e bet; 31/12 Mega da Virada, v2 em `cristao-2026-12-31-mega-virada-v2`)
 - [ ] 27. Cristão pode assistir reality shows?
-- [ ] 28. Cristão pode dançar?
+- [x] 28. Cristão pode dançar? (02/01 19:00, cristao-2027-01-02-danca)
 
 ## RELACIONAMENTOS E SEXUALIDADE
 - [x] 29. Cristão pode namorar alguém que não é cristão? (11/12, cristao-2026-12-11-namoro)
