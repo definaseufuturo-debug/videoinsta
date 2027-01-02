@@ -18,7 +18,7 @@
 - [x] Como usar IA para escrever uma mensagem de LinkedIn/apresentação profissional sem parecer robô (palavra: PERFIL; produzido 30/12)
 - [x] Como pedir à IA para revisar seu texto sem perder o seu jeito de escrever (palavra: REVISAR; produzido 31/12)
 - [x] Como usar IA para resumir uma reunião ou aula em ata com tarefas (palavra: ATA; produzido 01/01)
-- [ ] Como pedir à IA para montar um cardápio e lista de compras da semana (palavra: CARDAPIO)
+- [x] Como pedir à IA para montar um cardápio e lista de compras da semana (palavra: CARDAPIO; produzido 02/01)
 - [ ] Como usar IA para treinar uma conversa difícil antes dela acontecer (palavra: ENSAIO)
 
 ## ⚡ MODO DEBATE (desde 18/11/2026, decisão do Jonas: "zero comentário, zero compartilhamento, tá tudo informativo")

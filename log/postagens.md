@@ -612,3 +612,4 @@
 - 2027-01-01 18:53 | cristao-2027-01-01-pintar-cabelo | cristao | ok 18295029127295311 (ig-post rodou às 21:53 UTC; o commit do resultado deu conflito no Actions, então o registro foi feito aqui)
 - 2027-01-01 21:51 | 2027-01-01-ata-com-ia | mindloop | ATENÇÃO: postado de novo pelo ig-post às 22:04 UTC (ok 18117227900179430) porque o commit do resultado falhou no Actions (conflito de rebase); o job ficou 'pendente' no repo. Duplicata no @mindloop_u, verificar.
 - 2027-01-01 19:08 | jil-2027-01-01-castelo-de-areia | jesusislove | yt GybBqYYoAeY
+- 2027-01-02 00:25 | 2027-01-02-cardapio-com-ia | produzido (IA na prática, palavra CARDAPIO) | na fila p/ 20:00 | voz Fish masculina (atempo 1.25, free model sem speed)
