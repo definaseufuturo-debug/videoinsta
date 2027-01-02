@@ -1,0 +1,33 @@
+{
+  "status": "pendente",
+  "voice": "a0a26a57cac94ea4918f05a2393b4259",
+  "speed": 1.0,
+  "model": "s2.1-pro-free",
+  "language": "pt",
+  "clips": [
+    {
+      "id": "c1",
+      "text": "Cristão pode dançar? Tem gente que diz que dança é coisa do mundo. Outros dançam no louvor. Sim ou não?"
+    },
+    {
+      "id": "c2",
+      "text": "Quem diz sim, lembra que a Bíblia está cheia de dança. Êxodo quinze, vinte: Miriã pegou um tamboril, e todas as mulheres saíram atrás dela com danças. Segunda Samuel seis, catorze: Davi dançava com todas as suas forças diante do Senhor. E o Salmo cento e quarenta e nove, três: louvem o nome dele com danças. Para esse lado, dançar pode ser alegria e gratidão."
+    },
+    {
+      "id": "c3",
+      "text": "Quem diz não, lembra que a Bíblia também mostra uma dança que terminou mal. Em Marcos seis, a filha de Herodias dançou, agradou ao rei, e o prêmio foi a cabeça de João Batista. E Romanos treze, treze manda andar honestamente, não em dissoluções. E Primeira Coríntios seis, doze: tudo me é lícito, mas nem tudo convém. Para esse lado, depende do lugar, da música e do que a dança desperta."
+    },
+    {
+      "id": "c4",
+      "text": "E tem um detalhe que quase ninguém nota. Na parábola do filho pródigo, Lucas quinze, vinte e cinco, o irmão mais velho chega do campo e ouve a música e as danças: era a festa do perdão na casa do pai. A dança de Herodes e a de Davi são o mesmo movimento com corações diferentes. Eclesiastes três, quatro: tempo de prantear, e tempo de dançar."
+    },
+    {
+      "id": "c5",
+      "text": "Então tem lição para os dois lados. Pergunte: essa dança me leva a agradecer a Deus, ou a buscar aplauso? Dançar na alegria de uma festa em família é uma coisa. Uma dança que me faz tropeçar é outra. Romanos catorze, cinco: cada um esteja inteiramente seguro no seu ânimo. E respeite o irmão que pensa diferente."
+    },
+    {
+      "id": "c6",
+      "text": "E você: cristão pode dançar? Sim ou não? Comenta com a sua resposta e o versículo. Marca aquele irmão que vai discordar. E segue: todo dia um debate da fé."
+    }
+  ]
+}
